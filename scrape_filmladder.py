@@ -33,6 +33,11 @@ KIDS_KEYWORDS = [
     "grinch", "kinderen", "familie",
 ]
 
+DAY_NAMES = [
+    "vandaag", "morgen", "maandag", "dinsdag", "woensdag",
+    "donderdag", "vrijdag", "zaterdag", "zondag"
+]
+
 
 def slugify(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
@@ -44,7 +49,43 @@ def parse_rating(text):
 
 
 def parse_showtimes(text):
-    return re.findall(r"\b([012]\d:\d{2})\b", text)
+    return list(dict.fromkeys(re.findall(r"\b([012]\d:\d{2})\b", text)))
+
+
+def parse_times_by_day(block_text):
+    """Splits a movie row's text by Dutch day headers (vandaag, morgen, zondag, etc.)."""
+    pattern = r"\b(" + "|".join(DAY_NAMES) + r")\b"
+    matches = list(re.finditer(pattern, block_text.lower()))
+    if not matches:
+        return {"today": parse_showtimes(block_text), "tomorrow": [], "weekend": []}
+
+    sections = {}
+    for i, m in enumerate(matches):
+        day_label = m.group(1)
+        start = m.end()
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(block_text)
+        times = parse_showtimes(block_text[start:end])
+        sections[day_label] = list(dict.fromkeys(sections.get(day_label, []) + times))
+
+    # Map Dutch day headers to our app's 3 tabs
+    today_times = sections.get("vandaag", [])
+    tomorrow_times = sections.get("morgen", [])
+
+    # Weekend = zaterdag + zondag (with morgen included if today is Friday)
+    weekend_times = []
+    if "zaterdag" in sections:
+        weekend_times.extend(sections["zaterdag"])
+    if "zondag" in sections:
+        weekend_times.extend(sections["zondag"])
+    if not weekend_times and tomorrow_times:
+        weekend_times = list(tomorrow_times)
+    weekend_times = list(dict.fromkeys(weekend_times))
+
+    return {
+        "today": today_times,
+        "tomorrow": tomorrow_times,
+        "weekend": weekend_times,
+    }
 
 
 def scrape_theater(theater, movies_map):
@@ -80,8 +121,7 @@ def scrape_theater(theater, movies_map):
         is_ov = "(OV)" in title or " OV " in f" {block_text} "
         is_kids = is_nl or any(k in title.lower() for k in KIDS_KEYWORDS)
 
-        times = parse_showtimes(block_text)
-        unique_times = list(dict.fromkeys(times))[:12]
+        day_times = parse_times_by_day(block_text)
 
         if movie_id not in movies_map:
             movies_map[movie_id] = {
@@ -104,11 +144,13 @@ def scrape_theater(theater, movies_map):
         if rating and not movies_map[movie_id]["ratings"]["imdb"]:
             movies_map[movie_id]["ratings"]["imdb"] = rating
 
-        movies_map[movie_id]["showtimes"].append({
-            "theaterId": theater["id"],
-            "times": unique_times if unique_times else ["Check site"],
-            "day": "today",
-        })
+        for day_key, times in day_times.items():
+            if times:
+                movies_map[movie_id]["showtimes"].append({
+                    "theaterId": theater["id"],
+                    "times": times[:12],
+                    "day": day_key,
+                })
 
 
 def main():
