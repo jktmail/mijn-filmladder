@@ -578,7 +578,7 @@
     }
 
     // =========================================================================
-    // FILTERING & RENDERING (Supports BOTH array & object showtimes formats)
+    // FILTERING & RENDERING (Exact day matching for today/tomorrow/weekend)
     // =========================================================================
     function getFilteredMovies() {
       const q = state.search.trim().toLowerCase();
@@ -605,7 +605,7 @@
           movie.showtimes.forEach(entry => {
             if (!entry || !entry.theaterId) return;
             const entryDay = entry.day || 'today';
-            if (entryDay === state.date || (state.date === 'tomorrow' && entryDay === 'today') || (state.date === 'weekend' && entryDay === 'today')) {
+            if (entryDay === state.date) {
               const existing = dayShowtimes[entry.theaterId] || [];
               dayShowtimes[entry.theaterId] = [...new Set([...existing, ...(entry.times || [])])];
             }
