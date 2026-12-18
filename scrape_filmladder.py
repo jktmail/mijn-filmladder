@@ -26,16 +26,26 @@ HEADERS = {
     "Accept-Language": "nl-NL,nl;q=0.9,en;q=0.8",
 }
 
+KIDS_KEYWORDS = [
+    "disney", "pixar", "dikkie dik", "paddington", "angry birds",
+    "cat in the hat", "asterix", "wilde robot", "buurman", "peppa",
+    "juf braaksel", "ernest", "magische jungle", "muizenjacht", "muppet",
+    "grinch", "kinderen", "familie",
+]
+
+
 def slugify(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
 
 def parse_rating(text):
     m = re.search(r"(\d\.\d)\s*★", text)
     return float(m.group(1)) if m else None
 
+
 def parse_showtimes(text):
-    # Extract times like 13:30, 20:45
     return re.findall(r"\b([012]\d:\d{2})\b", text)
+
 
 def scrape_theater(theater, movies_map):
     print(f"Fetching {theater['name']}...")
@@ -50,23 +60,27 @@ def scrape_theater(theater, movies_map):
     links = soup.select("a.movie-link")
     print(f"  Found {len(links)} movie links at {theater['name']}")
 
+    seen_movie_ids = set()
+
     for link in links:
         title = link.get("title") or link.get_text(" ", strip=True)
         if not title:
             continue
 
-        # Walk up to the row/card container that holds the title, rating, and showtimes
+        movie_id = slugify(title)
+        if movie_id in seen_movie_ids:
+            continue
+        seen_movie_ids.add(movie_id)
+
         container = link.find_parent(["li", "tr", "article", "div"], class_=True) or link.parent
         block_text = container.get_text(" ", strip=True) if container else ""
 
-        movie_id = slugify(title)
         rating = parse_rating(block_text)
         is_nl = "(NL)" in title or " NL " in f" {block_text} "
         is_ov = "(OV)" in title or " OV " in f" {block_text} "
-        is_kids = is_nl or any(k in title.lower() for k in ["disney", "pixar", "dikkie dik", "paddington", "angry birds", "cat in the hat", "asterix", "wilde robot", "buurman"])
+        is_kids = is_nl or any(k in title.lower() for k in KIDS_KEYWORDS)
 
         times = parse_showtimes(block_text)
-        # Keep unique times in order, up to 12 per theater
         unique_times = list(dict.fromkeys(times))[:12]
 
         if movie_id not in movies_map:
@@ -87,7 +101,6 @@ def scrape_theater(theater, movies_map):
                 "showtimes": [],
             }
 
-        # Update rating if we didn't have one yet
         if rating and not movies_map[movie_id]["ratings"]["imdb"]:
             movies_map[movie_id]["ratings"]["imdb"] = rating
 
@@ -96,6 +109,7 @@ def scrape_theater(theater, movies_map):
             "times": unique_times if unique_times else ["Check site"],
             "day": "today",
         })
+
 
 def main():
     movies_map = {}
@@ -113,6 +127,7 @@ def main():
         json.dump(output, f, ensure_ascii=False, indent=2)
 
     print(f"Done! Saved {len(movies)} movies to schedule.json.")
+
 
 if __name__ == "__main__":
     main()
