@@ -54,10 +54,10 @@
   <!-- Header -->
   <header class="sticky top-0 z-30 bg-cinema-950/85 backdrop-blur-md border-b border-cinema-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         
         <!-- Logo & Title -->
-        <div class="flex items-center justify-between">
+        <div class="flex items-center justify-between shrink-0">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center shadow-lg shadow-amber-500/20">
               <svg class="w-6 h-6 text-zinc-950" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -73,16 +73,16 @@
           </div>
 
           <!-- Mobile Data Button -->
-          <button onclick="openDataModal()" class="md:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-cinema-850 hover:bg-cinema-800 border border-cinema-700 text-xs font-medium text-zinc-300 transition">
+          <button onclick="openDataModal()" class="lg:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-cinema-850 hover:bg-cinema-800 border border-cinema-700 text-xs font-medium text-zinc-300 transition">
             <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
             Data
           </button>
         </div>
 
-        <!-- Search & Date Controls -->
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 flex-1 md:max-w-2xl md:justify-end">
+        <!-- Search & 7-Day Date Controls -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 flex-1 lg:max-w-4xl lg:justify-end">
           <!-- Search Bar -->
-          <div class="relative flex-1">
+          <div class="relative flex-1 min-w-[180px]">
             <svg class="w-4 h-4 text-zinc-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
             </svg>
@@ -97,15 +97,11 @@
             </button>
           </div>
 
-          <!-- Date Selector -->
-          <div class="flex items-center bg-cinema-900 border border-cinema-700 rounded-xl p-1 overflow-x-auto no-scrollbar shrink-0">
-            <button data-date="today" class="date-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap">Today</button>
-            <button data-date="tomorrow" class="date-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap">Tomorrow</button>
-            <button data-date="weekend" class="date-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap">Weekend</button>
-          </div>
+          <!-- Dynamic 7-Day Date Selector -->
+          <div id="dateSelector" class="flex items-center bg-cinema-900 border border-cinema-700 rounded-xl p-1 overflow-x-auto no-scrollbar shrink-0 gap-0.5"></div>
 
           <!-- Desktop Data Button -->
-          <button onclick="openDataModal()" class="hidden md:inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-cinema-900 hover:bg-cinema-800 border border-cinema-700 text-xs font-medium text-zinc-300 transition shrink-0" title="About sample data & JSON import">
+          <button onclick="openDataModal()" class="hidden lg:inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-cinema-900 hover:bg-cinema-800 border border-cinema-700 text-xs font-medium text-zinc-300 transition shrink-0" title="About sample data & JSON import">
             <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
             Data
           </button>
@@ -179,7 +175,7 @@
 
   <!-- Main Content -->
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
-    <!-- Session-only Storage Fallback Banner (shown if localStorage is blocked, e.g. Google Sites iframe) -->
+    <!-- Session-only Storage Fallback Banner -->
     <div id="storageFallbackBanner" class="hidden mb-4 px-4 py-2.5 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-between gap-3 text-xs text-amber-200">
       <div class="flex items-center gap-2">
         <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
@@ -227,7 +223,6 @@
     <div class="relative min-h-full flex items-center justify-center p-4">
       <div class="w-full max-w-2xl bg-cinema-900 border border-cinema-700 rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[85vh]">
         
-        <!-- Modal Header -->
         <div class="px-6 py-4 border-b border-cinema-800 flex items-center justify-between">
           <div>
             <h2 class="text-lg font-bold text-white flex items-center gap-2">
@@ -241,7 +236,6 @@
           </button>
         </div>
 
-        <!-- Modal Toolbar -->
         <div class="px-6 py-3 bg-cinema-950/60 border-b border-cinema-800 flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center justify-between">
           <div class="relative flex-1">
             <svg class="w-4 h-4 text-zinc-500 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
@@ -253,10 +247,8 @@
           </div>
         </div>
 
-        <!-- Theater List -->
         <div id="theaterModalList" class="p-6 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
 
-        <!-- Modal Footer -->
         <div class="px-6 py-4 border-t border-cinema-800 bg-cinema-950/60 flex items-center justify-between">
           <span id="modalFavSummary" class="text-xs text-zinc-400 font-medium"></span>
           <button onclick="closeTheaterModal()" class="px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-semibold text-sm transition">
@@ -313,6 +305,50 @@
 
   <script>
     // =========================================================================
+    // 7-DAY DATE GENERATOR (Today through +6 days)
+    // =========================================================================
+    function toLocalIsoDate(date) {
+      const y = date.getFullYear();
+      const m = String(date.getMonth() + 1).padStart(2, '0');
+      const d = String(date.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    function buildDateOptions() {
+      const base = new Date();
+      base.setHours(12, 0, 0, 0);
+      const opts = [];
+      for (let i = 0; i < 7; i++) {
+        const d = new Date(base);
+        d.setDate(base.getDate() + i);
+        const iso = toLocalIsoDate(d);
+        let label;
+        if (i === 0) label = 'Today';
+        else if (i === 1) label = 'Tomorrow';
+        else label = d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric' });
+        const fullLabel = d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+        opts.push({ iso, label, fullLabel });
+      }
+      return opts;
+    }
+
+    const DATE_OPTIONS = buildDateOptions();
+
+    function renderDateButtons() {
+      const container = document.getElementById('dateSelector');
+      container.innerHTML = DATE_OPTIONS.map(opt =>
+        `<button data-date="${opt.iso}" title="${opt.fullLabel}" class="date-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap">${opt.label}</button>`
+      ).join('');
+
+      container.querySelectorAll('.date-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.date = btn.dataset.date;
+          render();
+        });
+      });
+    }
+
+    // =========================================================================
     // DEFAULT DATA (Fallback Sample Schedule)
     // =========================================================================
     const DEFAULT_THEATERS = [
@@ -343,48 +379,15 @@
         genres: ['Animation', 'Family', 'Adventure'],
         synopsis: 'Na een schipbreuk spoelt robot Roz aan op een onbewoond eiland en leert samen te leven met de dieren.',
         ratings: { imdb: 8.2, rt: 97, metacritic: 85, moviemeter: 4.1 },
-        showtimes: {
-          today:    { 'pathe-arena': ['13:15', '15:45'], 'pathe-noord': ['13:30', '16:00'], 'vue-hilversum': ['14:00', '16:30'], 'kinepolis-almere': ['13:45'] },
-          tomorrow: { 'pathe-arena': ['12:45', '15:15'], 'filmhallen': ['13:00'], 'vue-hilversum': ['13:30', '16:00'] },
-          weekend:  { 'pathe-arena': ['11:00', '13:30', '16:00'], 'pathe-noord': ['11:30', '14:00'], 'filmhuis-bussum': ['11:00'], 'vue-hilversum': ['10:45', '13:15', '15:45'], 'kinepolis-almere': ['11:15', '13:45'] }
-        }
-      },
-      {
-        id: 'dikkie-dik-2',
-        title: 'Dikkie Dik 2: Een Nieuwe Vriend voor Dikkie Dik',
-        duration: 67,
-        kijkwijzer: 'AL',
-        language: 'NL',
-        isKids: true,
-        genres: ['Kids', 'Animation', 'Family'],
-        synopsis: 'Dikkie Dik gaat op een vrolijk avontuur in het bos op zoek naar zijn nieuwe vriend.',
-        ratings: { imdb: 6.4, moviemeter: 3.3 },
-        showtimes: {
-          today:    { 'filmhuis-bussum': ['13:30'], 'pathe-arena': ['11:30', '14:00'], 'vue-hilversum': ['11:15'] },
-          tomorrow: { 'filmhallen': ['10:45'], 'filmhuis-bussum': ['14:00'], 'kinepolis-almere': ['11:30'] },
-          weekend:  { 'filmhuis-bussum': ['10:30', '12:30'], 'filmhallen': ['10:15', '12:15'], 'pathe-noord': ['10:30'], 'pathe-arena': ['10:00', '12:00'] }
-        }
-      },
-      {
-        id: 'flow',
-        title: 'Flow',
-        duration: 85,
-        kijkwijzer: '6',
-        language: 'AL',
-        isKids: true,
-        genres: ['Animation', 'Adventure', 'Family'],
-        synopsis: 'A courageous cat navigates a flooded world alongside a capybara, a lemur, a dog, and a bird — no dialogue needed.',
-        ratings: { imdb: 7.9, rt: 97, metacritic: 87, moviemeter: 4.0 },
-        showtimes: {
-          today:    { 'eye': ['15:00', '18:30'], 'rialto-de-pijp': ['16:15'], 'filmhuis-bussum': ['16:00'] },
-          tomorrow: { 'eye': ['14:30', '19:00'], 'filmhallen': ['16:45'], 'rialto-de-pijp': ['17:00'] },
-          weekend:  { 'eye': ['11:30', '14:00', '16:30'], 'filmhuis-bussum': ['13:45', '16:15'], 'rialto-de-pijp': ['14:15'], 'filmtheater-hilversum': ['13:30'] }
-        }
+        showtimes: [
+          { theaterId: 'pathe-arena', times: ['13:15', '15:45'], day: DATE_OPTIONS[0].iso },
+          { theaterId: 'vue-hilversum', times: ['14:00', '16:30'], day: DATE_OPTIONS[1].iso },
+        ]
       }
     ];
 
     // =========================================================================
-    // STATE & SAFE LOCAL STORAGE (Iframe / Google Sites Safe)
+    // STATE & SAFE LOCAL STORAGE
     // =========================================================================
     const STORAGE_KEY_FAVS = 'mijn_filmladder_favorites_v1';
     const STORAGE_KEY_DATA = 'mijn_filmladder_custom_data_v1';
@@ -444,12 +447,12 @@
 
     const state = {
       search: '',
-      date: 'today',       // 'today' | 'tomorrow' | 'weekend'
+      date: DATE_OPTIONS[0].iso,
       kidsOnly: false,
-      language: 'ALL',     // 'ALL' | 'NL' | 'OV'
+      language: 'ALL',
       favsOnly: false,
-      sortBy: 'rating',    // 'rating' | 'showtimes' | 'title'
-      view: 'movie',       // 'movie' | 'theater'
+      sortBy: 'rating',
+      view: 'movie',
     };
 
     function getTheaterById(id) {
@@ -573,12 +576,11 @@
 
     function formatDateLabel() {
       const now = new Date();
-      const opts = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' };
-      return now.toLocaleDateString('en-GB', opts);
+      return now.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
     }
 
     // =========================================================================
-    // FILTERING & RENDERING (Exact day matching for today/tomorrow/weekend)
+    // FILTERING & RENDERING
     // =========================================================================
     function getFilteredMovies() {
       const q = state.search.trim().toLowerCase();
@@ -599,13 +601,12 @@
         if (state.language === 'NL' && movie.language !== 'NL' && movie.language !== 'AL') return null;
         if (state.language === 'OV' && movie.language !== 'OV' && movie.language !== 'AL') return null;
 
-        // 3. Showtimes for selected date
+        // 3. Showtimes for selected ISO date
         let dayShowtimes = {};
         if (Array.isArray(movie.showtimes)) {
           movie.showtimes.forEach(entry => {
             if (!entry || !entry.theaterId) return;
-            const entryDay = entry.day || 'today';
-            if (entryDay === state.date) {
+            if (entry.day === state.date) {
               const existing = dayShowtimes[entry.theaterId] || [];
               dayShowtimes[entry.theaterId] = [...new Set([...existing, ...(entry.times || [])])];
             }
@@ -621,10 +622,8 @@
           const theater = getTheaterById(theaterId);
           if (!theater) continue;
 
-          // Favorite theaters only filter
           if (state.favsOnly && !favoriteTheaterIds.has(theaterId)) continue;
 
-          // Search match on movie OR theater
           if (q) {
             const movieMatch =
               movie.title.toLowerCase().includes(q) ||
@@ -660,7 +659,7 @@
 
       document.querySelectorAll('.date-btn').forEach(btn => {
         const active = btn.dataset.date === state.date;
-        btn.className = `date-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap ${
+        btn.className = `date-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap ${
           active ? 'bg-amber-500 text-zinc-950 shadow' : 'text-zinc-400 hover:text-white'
         }`;
       });
@@ -1058,6 +1057,7 @@
 
     function init() {
       loadPersistedState();
+      renderDateButtons();
       document.getElementById('currentDateLabel').textContent = formatDateLabel();
 
       document.getElementById('searchInput').addEventListener('input', e => {
@@ -1066,13 +1066,6 @@
       });
 
       document.getElementById('theaterSearchInput').addEventListener('input', renderTheaterModalList);
-
-      document.querySelectorAll('.date-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          state.date = btn.dataset.date;
-          render();
-        });
-      });
 
       document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.addEventListener('click', () => {
