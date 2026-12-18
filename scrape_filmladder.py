@@ -1,6 +1,7 @@
 import json
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
 
@@ -33,10 +34,30 @@ KIDS_KEYWORDS = [
     "grinch", "kinderen", "familie",
 ]
 
-DAY_NAMES = [
-    "vandaag", "morgen", "maandag", "dinsdag", "woensdag",
-    "donderdag", "vrijdag", "zaterdag", "zondag"
+DUTCH_WEEKDAYS = [
+    "maandag", "dinsdag", "woensdag", "donderdag",
+    "vrijdag", "zaterdag", "zondag"
 ]
+
+DAY_NAMES = ["vandaag", "morgen"] + DUTCH_WEEKDAYS
+
+
+def build_label_to_date_map():
+    """Maps Dutch day labels (vandaag, morgen, zondag, etc.) to YYYY-MM-DD in Amsterdam time."""
+    today = datetime.now(ZoneInfo("Europe/Amsterdam")).date()
+    mapping = {
+        "vandaag": today.isoformat(),
+        "morgen": (today + timedelta(days=1)).isoformat(),
+    }
+    for offset in range(7):
+        d = today + timedelta(days=offset)
+        nl_name = DUTCH_WEEKDAYS[d.weekday()]
+        if nl_name not in mapping:
+            mapping[nl_name] = d.isoformat()
+    return mapping
+
+
+LABEL_TO_DATE = build_label_to_date_map()
 
 
 def slugify(text):
@@ -52,40 +73,28 @@ def parse_showtimes(text):
     return list(dict.fromkeys(re.findall(r"\b([012]\d:\d{2})\b", text)))
 
 
-def parse_times_by_day(block_text):
-    """Splits a movie row's text by Dutch day headers (vandaag, morgen, zondag, etc.)."""
+def parse_times_by_date(block_text):
+    """Splits a movie row's text by Dutch day headers and maps each to YYYY-MM-DD."""
     pattern = r"\b(" + "|".join(DAY_NAMES) + r")\b"
     matches = list(re.finditer(pattern, block_text.lower()))
     if not matches:
-        return {"today": parse_showtimes(block_text), "tomorrow": [], "weekend": []}
+        today_iso = LABEL_TO_DATE["vandaag"]
+        return {today_iso: parse_showtimes(block_text)}
 
-    sections = {}
+    by_date = {}
     for i, m in enumerate(matches):
         day_label = m.group(1)
+        date_iso = LABEL_TO_DATE.get(day_label)
+        if not date_iso:
+            continue
         start = m.end()
         end = matches[i + 1].start() if i + 1 < len(matches) else len(block_text)
         times = parse_showtimes(block_text[start:end])
-        sections[day_label] = list(dict.fromkeys(sections.get(day_label, []) + times))
+        if times:
+            existing = by_date.get(date_iso, [])
+            by_date[date_iso] = list(dict.fromkeys(existing + times))
 
-    # Map Dutch day headers to our app's 3 tabs
-    today_times = sections.get("vandaag", [])
-    tomorrow_times = sections.get("morgen", [])
-
-    # Weekend = zaterdag + zondag (with morgen included if today is Friday)
-    weekend_times = []
-    if "zaterdag" in sections:
-        weekend_times.extend(sections["zaterdag"])
-    if "zondag" in sections:
-        weekend_times.extend(sections["zondag"])
-    if not weekend_times and tomorrow_times:
-        weekend_times = list(tomorrow_times)
-    weekend_times = list(dict.fromkeys(weekend_times))
-
-    return {
-        "today": today_times,
-        "tomorrow": tomorrow_times,
-        "weekend": weekend_times,
-    }
+    return by_date
 
 
 def scrape_theater(theater, movies_map):
@@ -121,7 +130,7 @@ def scrape_theater(theater, movies_map):
         is_ov = "(OV)" in title or " OV " in f" {block_text} "
         is_kids = is_nl or any(k in title.lower() for k in KIDS_KEYWORDS)
 
-        day_times = parse_times_by_day(block_text)
+        date_times = parse_times_by_date(block_text)
 
         if movie_id not in movies_map:
             movies_map[movie_id] = {
@@ -144,12 +153,12 @@ def scrape_theater(theater, movies_map):
         if rating and not movies_map[movie_id]["ratings"]["imdb"]:
             movies_map[movie_id]["ratings"]["imdb"] = rating
 
-        for day_key, times in day_times.items():
+        for date_iso, times in date_times.items():
             if times:
                 movies_map[movie_id]["showtimes"].append({
                     "theaterId": theater["id"],
                     "times": times[:12],
-                    "day": day_key,
+                    "day": date_iso,
                 })
 
 
