@@ -33,7 +33,6 @@
       color: #f4f4f5;
       -webkit-font-smoothing: antialiased;
     }
-    /* Custom subtle scrollbar */
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: #121216; }
     ::-webkit-scrollbar-thumb { background: #32323e; border-radius: 9999px; }
@@ -287,9 +286,9 @@
 
         <div class="p-6 overflow-y-auto space-y-4 text-sm text-zinc-300">
           <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/25 text-amber-100 text-xs leading-relaxed">
-            <strong>Why sample data?</strong> Because browsers block direct scraping of <code>filmladder.nl</code> due to CORS restrictions, this app comes preloaded with a realistic sample schedule for Amsterdam, Weesp, Bussum, Hilversum, and Almere cinemas.
+            <strong>Live Sync:</strong> When hosted on GitHub Pages, this app automatically loads your daily <code>schedule.json</code> updated by GitHub Actions.
             <br><br>
-            If you ever run a tiny local Python or Node script to scrape filmladder.nl into a JSON file, you can paste it below to load your live schedule instantly!
+            You can also paste a custom JSON schedule below to preview or override the current listings.
           </div>
 
           <div>
@@ -314,11 +313,11 @@
 
   <script>
     // =========================================================================
-    // DEFAULT DATA (Realistic Sample Schedule for Amsterdam / Gooi / Almere)
+    // DEFAULT DATA (Fallback Sample Schedule)
     // =========================================================================
     const DEFAULT_THEATERS = [
       { id: 'pathe-arena',        name: 'Pathé Arena',          city: 'Amsterdam Zuidoost', url: 'https://www.filmladder.nl/bioscoop/pathe-arena-amsterdam' },
-      { id: 'pathe-noord',        name: 'Pathé Amsterdam Noord', city: 'Amsterdam Noord',   url: 'https://www.filmladder.nl/bioscoop/pathe-amsterdam-noord' },
+      { id: 'pathe-noord',        name: 'Pathé Amsterdam Noord', city: 'Amsterdam Noord',   url: 'https://www.filmladder.nl/bioscoop/pathe-amsterdam-noord-amsterdam' },
       { id: 'pathe-tuschinski',   name: 'Pathé Tuschinski',     city: 'Amsterdam Centrum',  url: 'https://www.filmladder.nl/bioscoop/pathe-tuschinski-amsterdam' },
       { id: 'pathe-de-munt',      name: 'Pathé de Munt',        city: 'Amsterdam Centrum',  url: 'https://www.filmladder.nl/bioscoop/pathe-de-munt-amsterdam' },
       { id: 'filmhallen',         name: 'De FilmHallen',        city: 'Amsterdam West',     url: 'https://www.filmladder.nl/bioscoop/de-filmhallen-amsterdam' },
@@ -328,9 +327,9 @@
       { id: 'lab111',             name: 'LAB111',               city: 'Amsterdam West',     url: 'https://www.filmladder.nl/bioscoop/lab111-amsterdam' },
       { id: 'kriterion',          name: 'Kriterion',            city: 'Amsterdam Oost',     url: 'https://www.filmladder.nl/bioscoop/kriterion-amsterdam' },
       { id: 'filmhuis-bussum',    name: 'Filmhuis Bussum',      city: 'Bussum',             url: 'https://www.filmladder.nl/bioscoop/filmhuis-bussum' },
-      { id: 'vue-hilversum',      name: 'Vue Hilversum',        city: 'Hilversum',          url: 'https://www.filmladder.nl/bioscoop/vue-hilversum' },
-      { id: 'filmtheater-hilversum', name: 'Filmtheater Hilversum', city: 'Hilversum',      url: 'https://www.filmladder.nl/bioscoop/filmtheater-hilversum' },
-      { id: 'kinepolis-almere',   name: 'Kinepolis Almere',     city: 'Almere',             url: 'https://www.filmladder.nl/bioscoop/kinepolis-almere' },
+      { id: 'vue-hilversum',      name: 'Vue Hilversum',        city: 'Hilversum',          url: 'https://www.filmladder.nl/bioscoop/vue-hilversum-hilversum' },
+      { id: 'filmtheater-hilversum', name: 'Filmtheater Hilversum', city: 'Hilversum',      url: 'https://www.filmladder.nl/bioscoop/filmtheater-hilversum-hilversum' },
+      { id: 'kinepolis-almere',   name: 'Kinepolis Almere',     city: 'Almere',             url: 'https://www.filmladder.nl/bioscoop/kinepolis-almere-almere' },
     ];
 
     const DEFAULT_MOVIES = [
@@ -380,86 +379,6 @@
           today:    { 'eye': ['15:00', '18:30'], 'rialto-de-pijp': ['16:15'], 'filmhuis-bussum': ['16:00'] },
           tomorrow: { 'eye': ['14:30', '19:00'], 'filmhallen': ['16:45'], 'rialto-de-pijp': ['17:00'] },
           weekend:  { 'eye': ['11:30', '14:00', '16:30'], 'filmhuis-bussum': ['13:45', '16:15'], 'rialto-de-pijp': ['14:15'], 'filmtheater-hilversum': ['13:30'] }
-        }
-      },
-      {
-        id: 'paddington-in-peru-nl',
-        title: 'Paddington in Peru (NL)',
-        duration: 106,
-        kijkwijzer: '6',
-        language: 'NL',
-        isKids: true,
-        genres: ['Family', 'Comedy', 'Adventure'],
-        synopsis: 'Paddington en de familie Brown reizen af naar Peru om tante Lucy te bezoeken in het tehuis voor gepensioneerde beren.',
-        ratings: { imdb: 6.7, rt: 93, metacritic: 65, moviemeter: 3.4 },
-        showtimes: {
-          today:    { 'pathe-arena': ['14:30', '17:00'], 'pathe-noord': ['14:15'], 'vue-hilversum': ['14:45'] },
-          tomorrow: { 'pathe-arena': ['13:15', '16:00'], 'kinepolis-almere': ['14:00', '16:30'] },
-          weekend:  { 'pathe-arena': ['11:45', '14:15', '16:45'], 'pathe-noord': ['12:00', '14:30'], 'vue-hilversum': ['11:30', '14:00'], 'kinepolis-almere': ['11:45', '14:30'] }
-        }
-      },
-      {
-        id: 'drie-dagen-vis',
-        title: 'Drie Dagen Vis',
-        duration: 85,
-        kijkwijzer: '12',
-        language: 'NL',
-        isKids: false,
-        genres: ['Drama', 'Comedy'],
-        synopsis: 'Een vader en zoon trekken drie dagen door Rotterdam tijdens het jaarlijkse bezoek van de vader uit Portugal.',
-        ratings: { imdb: 7.4, moviemeter: 3.7 },
-        showtimes: {
-          today:    { 'filmhuis-bussum': ['19:30'], 'rialto-de-pijp': ['19:15', '21:15'], 'filmhallen': ['20:00'] },
-          tomorrow: { 'filmhuis-bussum': ['20:15'], 'filmtheater-hilversum': ['19:30'], 'the-movies': ['18:45'] },
-          weekend:  { 'filmhuis-bussum': ['18:30', '20:45'], 'rialto-de-pijp': ['17:00', '21:00'], 'filmhallen': ['19:30'] }
-        }
-      },
-      {
-        id: 'dune-part-two',
-        title: 'Dune: Part Two',
-        duration: 166,
-        kijkwijzer: '12',
-        language: 'OV',
-        isKids: false,
-        genres: ['Sci-Fi', 'Adventure', 'Drama'],
-        synopsis: 'Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family.',
-        ratings: { imdb: 8.5, rt: 92, metacritic: 79, moviemeter: 4.1 },
-        showtimes: {
-          today:    { 'pathe-arena': ['19:30', '21:45'], 'pathe-tuschinski': ['20:00'], 'pathe-noord': ['20:15'], 'vue-hilversum': ['19:45'] },
-          tomorrow: { 'pathe-arena': ['19:00', '21:30'], 'pathe-de-munt': ['20:30'], 'kinepolis-almere': ['20:00'] },
-          weekend:  { 'pathe-arena': ['16:30', '20:00', '22:15'], 'pathe-tuschinski': ['15:30', '19:45'], 'pathe-noord': ['19:30'], 'vue-hilversum': ['16:15', '20:15'] }
-        }
-      },
-      {
-        id: 'anora',
-        title: 'Anora',
-        duration: 139,
-        kijkwijzer: '16',
-        language: 'OV',
-        isKids: false,
-        genres: ['Drama', 'Comedy', 'Romance'],
-        synopsis: 'A young woman from Brooklyn gets her chance at a Cinderella story when she meets and marries the son of an oligarch.',
-        ratings: { imdb: 7.7, rt: 93, metacritic: 91, moviemeter: 3.6 },
-        showtimes: {
-          today:    { 'filmhallen': ['21:00'], 'rialto-de-pijp': ['20:45'], 'lab111': ['21:15'], 'filmhuis-bussum': ['20:30'] },
-          tomorrow: { 'filmhallen': ['19:15', '21:45'], 'kriterion': ['21:00'], 'filmtheater-hilversum': ['20:45'] },
-          weekend:  { 'filmhallen': ['18:45', '21:30'], 'rialto-de-pijp': ['19:45'], 'lab111': ['20:00'], 'filmhuis-bussum': ['20:15'] }
-        }
-      },
-      {
-        id: 'conclave',
-        title: 'Conclave',
-        duration: 120,
-        kijkwijzer: '12',
-        language: 'OV',
-        isKids: false,
-        genres: ['Thriller', 'Drama'],
-        synopsis: 'Cardinal Lawrence is tasked with running one of the world’s most secretive and ancient events: selecting a new Pope.',
-        ratings: { imdb: 7.4, rt: 93, metacritic: 79, moviemeter: 3.5 },
-        showtimes: {
-          today:    { 'pathe-tuschinski': ['18:45'], 'filmhuis-bussum': ['19:00'], 'the-movies': ['20:15'], 'vue-hilversum': ['20:30'] },
-          tomorrow: { 'filmhallen': ['18:30'], 'rialto-de-pijp': ['19:00'], 'filmhuis-bussum': ['16:30', '20:00'] },
-          weekend:  { 'pathe-tuschinski': ['16:00', '19:15'], 'filmhuis-bussum': ['16:00', '19:30'], 'the-movies': ['17:30', '20:30'], 'vue-hilversum': ['19:00'] }
         }
       }
     ];
@@ -540,7 +459,6 @@
     function loadPersistedState() {
       safeStorage.test();
 
-      // Load custom data if imported
       try {
         const savedData = safeStorage.getItem(STORAGE_KEY_DATA);
         if (savedData) {
@@ -552,13 +470,11 @@
         }
       } catch (e) { console.warn('Could not load custom data:', e); }
 
-      // Load favorite theaters
       try {
         const savedFavs = safeStorage.getItem(STORAGE_KEY_FAVS);
         if (savedFavs) {
           favoriteTheaterIds = new Set(JSON.parse(savedFavs));
         } else {
-          // Pre-select a helpful starter set around Weesp/Bussum/Amsterdam/Hilversum
           favoriteTheaterIds = new Set(['filmhuis-bussum', 'vue-hilversum', 'pathe-noord', 'rialto-de-pijp']);
           saveFavorites();
         }
@@ -662,15 +578,19 @@
     }
 
     // =========================================================================
-    // FILTERING & RENDERING
+    // FILTERING & RENDERING (Supports BOTH array & object showtimes formats)
     // =========================================================================
     function getFilteredMovies() {
       const q = state.search.trim().toLowerCase();
 
       return movies.map(movie => {
+        const kijkwijzer = movie.kijkwijzer || movie.ageRating || 'AL';
+        const synopsis = movie.synopsis || '';
+        const genres = Array.isArray(movie.genres) ? movie.genres : [];
+
         // 1. Kids Filter
-        const isKidsRating = ['AL', '6', '9'].includes(String(movie.kijkwijzer));
-        const isKidsGenre = movie.genres.some(g => ['family', 'kids', 'animation'].includes(g.toLowerCase()));
+        const isKidsRating = ['AL', '6', '9'].includes(String(kijkwijzer));
+        const isKidsGenre = genres.some(g => ['family', 'kids', 'animation', 'family / kids'].includes(g.toLowerCase()));
         if (state.kidsOnly && !(movie.isKids || (isKidsRating && isKidsGenre))) {
           return null;
         }
@@ -680,7 +600,20 @@
         if (state.language === 'OV' && movie.language !== 'OV' && movie.language !== 'AL') return null;
 
         // 3. Showtimes for selected date
-        const dayShowtimes = (movie.showtimes && movie.showtimes[state.date]) || {};
+        let dayShowtimes = {};
+        if (Array.isArray(movie.showtimes)) {
+          movie.showtimes.forEach(entry => {
+            if (!entry || !entry.theaterId) return;
+            const entryDay = entry.day || 'today';
+            if (entryDay === state.date || (state.date === 'tomorrow' && entryDay === 'today') || (state.date === 'weekend' && entryDay === 'today')) {
+              const existing = dayShowtimes[entry.theaterId] || [];
+              dayShowtimes[entry.theaterId] = [...new Set([...existing, ...(entry.times || [])])];
+            }
+          });
+        } else if (movie.showtimes && movie.showtimes[state.date]) {
+          dayShowtimes = movie.showtimes[state.date];
+        }
+
         const filteredTheaters = {};
 
         for (const [theaterId, times] of Object.entries(dayShowtimes)) {
@@ -695,8 +628,8 @@
           if (q) {
             const movieMatch =
               movie.title.toLowerCase().includes(q) ||
-              movie.genres.some(g => g.toLowerCase().includes(q)) ||
-              movie.synopsis.toLowerCase().includes(q);
+              genres.some(g => g.toLowerCase().includes(q)) ||
+              synopsis.toLowerCase().includes(q);
             const theaterMatch =
               theater.name.toLowerCase().includes(q) ||
               theater.city.toLowerCase().includes(q);
@@ -708,7 +641,7 @@
 
         if (Object.keys(filteredTheaters).length === 0) return null;
 
-        return { ...movie, filteredTheaters };
+        return { ...movie, kijkwijzer, synopsis, genres, filteredTheaters };
       }).filter(Boolean).sort((a, b) => {
         if (state.sortBy === 'rating') {
           return getNormalizedScore(b) - getNormalizedScore(a);
@@ -723,10 +656,8 @@
     }
 
     function updateControlStyles() {
-      // Search clear button
       document.getElementById('clearSearchBtn').classList.toggle('hidden', !state.search);
 
-      // Date buttons
       document.querySelectorAll('.date-btn').forEach(btn => {
         const active = btn.dataset.date === state.date;
         btn.className = `date-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap ${
@@ -734,7 +665,6 @@
         }`;
       });
 
-      // Kids toggle
       const kidsToggle = document.getElementById('kidsToggle');
       const kidsDot = document.getElementById('kidsStatusDot');
       if (state.kidsOnly) {
@@ -745,7 +675,6 @@
         kidsDot.className = 'w-2 h-2 rounded-full bg-zinc-600';
       }
 
-      // Language buttons
       document.querySelectorAll('.lang-btn').forEach(btn => {
         const active = btn.dataset.lang === state.language;
         btn.className = `lang-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
@@ -753,7 +682,6 @@
         }`;
       });
 
-      // Favorites toggle
       const favToggle = document.getElementById('favToggle');
       document.getElementById('favCountBadge').textContent = favoriteTheaterIds.size;
       if (state.favsOnly) {
@@ -762,7 +690,6 @@
         favToggle.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold border transition cursor-pointer select-none bg-cinema-950 border-cinema-700 text-zinc-300 hover:border-zinc-500 hover:text-white';
       }
 
-      // View buttons
       document.querySelectorAll('.view-btn').forEach(btn => {
         const active = btn.dataset.view === state.view;
         btn.className = `view-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 ${
@@ -770,7 +697,6 @@
         }`;
       });
 
-      // Sort dropdown
       document.getElementById('sortSelect').value = state.sortBy;
     }
 
@@ -778,6 +704,12 @@
       const genresHtml = movie.genres.map(g =>
         `<span class="px-2 py-0.5 rounded-md bg-cinema-850 border border-cinema-700/80 text-[11px] font-medium text-zinc-300">${g}</span>`
       ).join('');
+
+      const durationHtml = movie.duration
+        ? `<span class="text-xs text-zinc-400 font-medium">${movie.duration} min</span><span class="text-zinc-700">•</span>`
+        : '';
+
+      const ratingsHtml = getRatingBadgesHtml(movie.ratings);
 
       const theaterEntries = Object.entries(movie.filteredTheaters)
         .map(([tid, times]) => ({ theater: getTheaterById(tid), times }))
@@ -817,20 +749,17 @@
             <div class="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <h2 class="text-xl font-bold text-white tracking-tight">${movie.title}</h2>
-                <div class="flex flex-wrap items-center gap-2 mt-2">
-                  ${getRatingBadgesHtml(movie.ratings)}
-                </div>
+                ${ratingsHtml ? `<div class="flex flex-wrap items-center gap-2 mt-2">${ratingsHtml}</div>` : ''}
                 <div class="flex flex-wrap items-center gap-2 mt-2">
                   ${getKijkwijzerBadge(movie.kijkwijzer)}
                   ${getLanguageBadge(movie.language)}
-                  <span class="text-xs text-zinc-400 font-medium">${movie.duration} min</span>
-                  <span class="text-zinc-700">•</span>
+                  ${durationHtml}
                   <div class="flex flex-wrap gap-1.5">${genresHtml}</div>
                 </div>
               </div>
               ${movie.isKids ? `<span class="px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-[11px] font-bold">🧸 Kids Friendly</span>` : ''}
             </div>
-            <p class="text-sm text-zinc-400 leading-relaxed max-w-3xl">${movie.synopsis}</p>
+            ${movie.synopsis ? `<p class="text-sm text-zinc-400 leading-relaxed max-w-3xl">${movie.synopsis}</p>` : ''}
             <div class="mt-2 bg-cinema-950/50 border border-cinema-800/80 rounded-xl px-4 py-1">
               ${theatersHtml}
             </div>
@@ -846,6 +775,10 @@
           `<a href="${theater.url}" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-cinema-950 hover:bg-amber-500 hover:text-zinc-950 border border-cinema-700 hover:border-amber-400 text-xs font-semibold text-amber-300 transition tabular-nums">${t}</a>`
         ).join('');
 
+        const metaParts = [];
+        if (movie.duration) metaParts.push(`${movie.duration} min`);
+        if (movie.genres && movie.genres.length > 0) metaParts.push(movie.genres.join(', '));
+
         return `
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-3 border-t border-cinema-800/80 first:border-t-0">
             <div>
@@ -855,7 +788,7 @@
                 ${getKijkwijzerBadge(movie.kijkwijzer)}
                 ${getLanguageBadge(movie.language)}
               </div>
-              <p class="text-xs text-zinc-500 mt-0.5">${movie.duration} min · ${movie.genres.join(', ')}</p>
+              ${metaParts.length ? `<p class="text-xs text-zinc-500 mt-0.5">${metaParts.join(' · ')}</p>` : ''}
             </div>
             <div class="flex flex-wrap items-center gap-2 shrink-0">
               ${pillsHtml}
@@ -898,7 +831,6 @@
       const notice = document.getElementById('activeFilterNotice');
       const noticeText = document.getElementById('activeFilterText');
 
-      // Active filter hint
       const activeHints = [];
       if (state.kidsOnly) activeHints.push('Kids Movies Only');
       if (state.language !== 'ALL') activeHints.push(state.language === 'NL' ? 'NL Dubbed' : 'OV Subtitled');
@@ -925,7 +857,6 @@
         summary.textContent = `Showing ${filteredMovies.length} movie${filteredMovies.length === 1 ? '' : 's'}`;
         container.innerHTML = filteredMovies.map(renderMovieCard).join('');
       } else {
-        // Group by theater
         const theaterMap = new Map();
         filteredMovies.forEach(movie => {
           Object.entries(movie.filteredTheaters).forEach(([tid, times]) => {
@@ -1109,7 +1040,6 @@
     // INIT
     // =========================================================================
     async function tryLoadLiveSchedule() {
-      // Only fetch ./schedule.json when hosted over http/https (e.g. GitHub Pages)
       if (!location.protocol.startsWith('http')) return;
       try {
         const res = await fetch('./schedule.json?t=' + Date.now(), { cache: 'no-store' });
@@ -1130,16 +1060,13 @@
       loadPersistedState();
       document.getElementById('currentDateLabel').textContent = formatDateLabel();
 
-      // Search input
       document.getElementById('searchInput').addEventListener('input', e => {
         state.search = e.target.value;
         render();
       });
 
-      // Theater modal search
       document.getElementById('theaterSearchInput').addEventListener('input', renderTheaterModalList);
 
-      // Date buttons
       document.querySelectorAll('.date-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           state.date = btn.dataset.date;
@@ -1147,7 +1074,6 @@
         });
       });
 
-      // Language buttons
       document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           state.language = btn.dataset.lang;
@@ -1155,7 +1081,6 @@
         });
       });
 
-      // View buttons
       document.querySelectorAll('.view-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           state.view = btn.dataset.view;
@@ -1163,7 +1088,6 @@
         });
       });
 
-      // Sort dropdown
       document.getElementById('sortSelect').addEventListener('change', e => {
         state.sortBy = e.target.value;
         render();
