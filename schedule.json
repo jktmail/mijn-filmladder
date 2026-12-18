@@ -1,0 +1,90 @@
+{
+  "updatedAt": "2026-12-18T11:52:56.800760Z",
+  "theaters": [
+    {
+      "id": "pathe-arena",
+      "name": "Pathé Arena",
+      "city": "Amsterdam Zuidoost",
+      "url": "https://www.filmladder.nl/bioscoop/pathe-arena-amsterdam"
+    },
+    {
+      "id": "pathe-noord",
+      "name": "Pathé Amsterdam Noord",
+      "city": "Amsterdam Noord",
+      "url": "https://www.filmladder.nl/bioscoop/pathe-amsterdam-noord"
+    },
+    {
+      "id": "pathe-tuschinski",
+      "name": "Pathé Tuschinski",
+      "city": "Amsterdam Centrum",
+      "url": "https://www.filmladder.nl/bioscoop/pathe-tuschinski-amsterdam"
+    },
+    {
+      "id": "pathe-de-munt",
+      "name": "Pathé de Munt",
+      "city": "Amsterdam Centrum",
+      "url": "https://www.filmladder.nl/bioscoop/pathe-de-munt-amsterdam"
+    },
+    {
+      "id": "filmhallen",
+      "name": "De FilmHallen",
+      "city": "Amsterdam West",
+      "url": "https://www.filmladder.nl/bioscoop/de-filmhallen-amsterdam"
+    },
+    {
+      "id": "eye",
+      "name": "Eye Filmmuseum",
+      "city": "Amsterdam Noord",
+      "url": "https://www.filmladder.nl/bioscoop/eye-amsterdam"
+    },
+    {
+      "id": "rialto-de-pijp",
+      "name": "Rialto De Pijp",
+      "city": "Amsterdam Zuid",
+      "url": "https://www.filmladder.nl/bioscoop/rialto-de-pijp-amsterdam"
+    },
+    {
+      "id": "the-movies",
+      "name": "The Movies",
+      "city": "Amsterdam Centrum",
+      "url": "https://www.filmladder.nl/bioscoop/the-movies-amsterdam"
+    },
+    {
+      "id": "lab111",
+      "name": "LAB111",
+      "city": "Amsterdam West",
+      "url": "https://www.filmladder.nl/bioscoop/lab111-amsterdam"
+    },
+    {
+      "id": "kriterion",
+      "name": "Kriterion",
+      "city": "Amsterdam Oost",
+      "url": "https://www.filmladder.nl/bioscoop/kriterion-amsterdam"
+    },
+    {
+      "id": "filmhuis-bussum",
+      "name": "Filmhuis Bussum",
+      "city": "Bussum",
+      "url": "https://www.filmladder.nl/bioscoop/filmhuis-bussum"
+    },
+    {
+      "id": "vue-hilversum",
+      "name": "Vue Hilversum",
+      "city": "Hilversum",
+      "url": "https://www.filmladder.nl/bioscoop/vue-hilversum"
+    },
+    {
+      "id": "filmtheater-hilversum",
+      "name": "Filmtheater Hilversum",
+      "city": "Hilversum",
+      "url": "https://www.filmladder.nl/bioscoop/filmtheater-hilversum"
+    },
+    {
+      "id": "kinepolis-almere",
+      "name": "Kinepolis Almere",
+      "city": "Almere",
+      "url": "https://www.filmladder.nl/bioscoop/kinepolis-almere"
+    }
+  ],
+  "movies": []
+}
