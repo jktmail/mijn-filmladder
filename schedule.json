@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:07:37.409323Z",
+  "updatedAt": "2026-12-18T12:11:39.212579Z",
   "theaters": [
     {
       "id": "pathe-arena",
@@ -113,16 +113,6 @@
             "22:15"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "16:45",
-            "22:25",
-            "19:00",
-            "22:15"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -161,48 +151,12 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:40",
-            "13:15",
-            "13:40",
-            "16:00",
-            "09:10",
-            "11:30",
-            "14:00",
-            "10:10",
-            "15:30",
-            "10:00",
-            "13:10"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "10:40",
             "15:40",
             "10:10",
             "18:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:40",
-            "15:40",
-            "10:10",
-            "18:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "13:20",
-            "10:00",
-            "13:50"
           ],
           "day": "today"
         },
@@ -228,18 +182,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:15",
-            "12:40",
-            "12:35",
-            "10:30",
-            "14:20",
-            "10:40"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "vue-hilversum",
           "times": [
             "13:20",
@@ -248,28 +190,6 @@
             "10:40",
             "08:05",
             "12:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "13:20",
-            "09:40",
-            "09:30",
-            "10:40",
-            "08:05",
-            "12:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "13:30",
-            "16:00",
-            "11:00",
-            "12:50"
           ],
           "day": "today"
         },
@@ -314,67 +234,9 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:30",
-            "12:30",
-            "09:20",
-            "11:45",
-            "12:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:30",
-            "12:30",
-            "09:20",
-            "11:45",
-            "12:20"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "13:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "13:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "13:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:30",
-            "12:30",
-            "10:20",
-            "10:00",
-            "12:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:30",
-            "12:30",
-            "10:20",
-            "10:00",
-            "12:20"
           ],
           "day": "today"
         },
@@ -396,46 +258,6 @@
             "08:30",
             "08:20",
             "09:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "08:40",
-            "08:30",
-            "08:20",
-            "09:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "08:40",
-            "08:30",
-            "08:20",
-            "09:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "13:40",
-            "10:50",
-            "13:10",
-            "14:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "13:40",
-            "10:50",
-            "13:10",
-            "14:00"
           ],
           "day": "today"
         },
@@ -487,60 +309,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:40",
-            "10:45",
-            "13:20",
-            "15:45",
-            "17:00",
-            "18:15",
-            "19:00",
-            "19:15",
-            "19:35",
-            "20:05",
-            "20:20",
-            "22:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:00",
-            "12:10",
-            "12:30",
-            "14:30",
-            "16:00",
-            "19:30",
-            "20:40",
-            "22:50",
-            "09:30",
-            "13:00",
-            "16:30",
-            "20:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:00",
-            "12:10",
-            "12:30",
-            "14:30",
-            "16:00",
-            "19:30",
-            "20:40",
-            "22:50",
-            "09:30",
-            "13:00",
-            "16:30",
-            "20:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "10:00",
@@ -555,62 +323,6 @@
             "19:30",
             "20:30",
             "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:00",
-            "11:00",
-            "13:00",
-            "13:45",
-            "14:40",
-            "16:45",
-            "17:30",
-            "18:15",
-            "19:10",
-            "19:30",
-            "20:30",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "12:30",
-            "16:00",
-            "19:30",
-            "20:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "12:30",
-            "16:00",
-            "19:30",
-            "20:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "11:20",
-            "14:00",
-            "15:30",
-            "17:20",
-            "20:00",
-            "21:10",
-            "11:30",
-            "13:10",
-            "14:20",
-            "15:50",
-            "17:40",
-            "19:50"
           ],
           "day": "today"
         },
@@ -651,60 +363,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:00",
-            "10:50",
-            "12:00",
-            "16:20",
-            "19:30",
-            "20:40",
-            "21:00",
-            "17:20",
-            "20:00",
-            "12:30",
-            "15:40",
-            "17:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "11:10",
-            "12:40",
-            "13:40",
-            "14:50",
-            "15:20",
-            "16:00",
-            "17:20",
-            "20:00",
-            "21:55",
-            "21:00",
-            "10:40",
-            "12:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "11:10",
-            "12:40",
-            "13:40",
-            "14:50",
-            "15:20",
-            "16:00",
-            "17:20",
-            "20:00",
-            "21:55",
-            "21:00",
-            "10:40",
-            "12:10"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "vue-hilversum",
           "times": [
             "09:00",
@@ -719,42 +377,6 @@
             "20:00",
             "21:00",
             "22:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "09:00",
-            "10:00",
-            "11:20",
-            "12:00",
-            "14:00",
-            "15:10",
-            "16:00",
-            "18:00",
-            "19:00",
-            "20:00",
-            "21:00",
-            "22:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "11:20",
-            "12:30",
-            "15:10",
-            "16:30",
-            "19:00",
-            "19:40",
-            "20:30",
-            "11:00",
-            "14:40",
-            "16:00",
-            "18:20",
-            "19:30"
           ],
           "day": "today"
         },
@@ -802,22 +424,6 @@
             "17:50"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "17:30",
-            "17:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "17:30",
-            "17:50"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -847,41 +453,12 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:00",
-            "12:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "10:00",
             "12:20",
             "10:10",
             "12:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:00",
-            "12:20",
-            "10:10",
-            "12:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:15",
-            "11:40",
-            "10:40",
-            "12:25",
-            "10:45"
           ],
           "day": "today"
         },
@@ -905,24 +482,6 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:00",
-            "12:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:30",
-            "10:30",
-            "10:45",
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "eye",
           "times": [
             "14:30",
@@ -938,23 +497,6 @@
             "11:00",
             "12:45",
             "11:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "11:00",
-            "12:45",
-            "11:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "10:45",
-            "15:15"
           ],
           "day": "today"
         },
@@ -982,28 +524,6 @@
           "day": "today"
         },
         {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "08:50",
-            "11:10",
-            "08:30",
-            "11:40",
-            "08:00",
-            "11:45",
-            "11:00",
-            "08:05",
-            "13:25"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "10:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmtheater-hilversum",
           "times": [
             "10:30"
@@ -1014,31 +534,6 @@
           "theaterId": "kinepolis-almere",
           "times": [
             "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "10:50",
-            "10:40",
-            "13:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "10:50",
-            "10:40",
-            "13:10"
           ],
           "day": "today"
         }
@@ -1076,34 +571,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "10:00",
-            "14:00",
-            "16:30",
-            "11:05",
-            "13:30",
-            "09:15",
-            "13:15",
-            "09:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "10:00",
-            "14:00",
-            "16:30",
-            "11:05",
-            "13:30",
-            "09:15",
-            "13:15",
-            "09:50"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "10:20",
@@ -1112,50 +579,6 @@
             "19:00",
             "10:00",
             "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:20",
-            "12:30",
-            "15:10",
-            "19:00",
-            "10:00",
-            "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:20",
-            "12:30",
-            "15:10",
-            "19:00",
-            "10:00",
-            "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "14:00",
-            "14:10",
-            "13:20",
-            "15:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "14:00",
-            "14:10",
-            "13:20",
-            "15:45"
           ],
           "day": "today"
         },
@@ -1183,56 +606,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:00",
-            "12:10",
-            "15:00",
-            "10:10",
-            "12:50",
-            "16:20",
-            "13:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:00",
-            "12:10",
-            "15:00",
-            "10:10",
-            "12:50",
-            "16:20",
-            "13:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "12:45",
-            "13:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "12:45",
-            "13:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "12:45",
-            "13:40"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "vue-hilversum",
           "times": [
             "15:20",
@@ -1243,62 +616,6 @@
             "08:20",
             "09:55",
             "15:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "15:20",
-            "08:50",
-            "14:50",
-            "16:20",
-            "15:40",
-            "08:20",
-            "09:55",
-            "15:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "15:20",
-            "08:50",
-            "14:50",
-            "16:20",
-            "15:40",
-            "08:20",
-            "09:55",
-            "15:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "12:30",
-            "15:40",
-            "10:50",
-            "13:15",
-            "16:00",
-            "15:30",
-            "10:40",
-            "13:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "12:30",
-            "15:40",
-            "10:50",
-            "13:15",
-            "16:00",
-            "15:30",
-            "10:40",
-            "13:00"
           ],
           "day": "today"
         },
@@ -1349,69 +666,9 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "11:45",
-            "16:00",
-            "17:45",
-            "11:30",
-            "14:00",
-            "18:00",
-            "15:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "11:45",
-            "16:00",
-            "17:45",
-            "11:30",
-            "14:00",
-            "18:00",
-            "15:45"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "13:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "13:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "13:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "12:30",
-            "12:50",
-            "10:00",
-            "12:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "12:30",
-            "12:50",
-            "10:00",
-            "12:00"
           ],
           "day": "today"
         },
@@ -1436,87 +693,9 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "13:20",
-            "18:50",
-            "10:25",
-            "18:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "13:20",
-            "18:50",
-            "10:25",
-            "18:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "18:20",
-            "13:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "18:20",
-            "13:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "18:20",
-            "13:40"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhallen",
           "times": [
             "14:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "18:20",
-            "18:50",
-            "19:00",
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "18:20",
-            "18:50",
-            "19:00",
-            "16:50"
           ],
           "day": "today"
         },
@@ -1568,46 +747,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "10:00",
-            "16:15",
-            "19:30",
-            "21:15",
-            "14:00",
-            "19:15",
-            "22:40",
-            "21:20",
-            "19:10",
-            "21:00",
-            "23:00",
-            "19:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:00",
-            "12:15",
-            "15:30",
-            "18:45",
-            "22:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:00",
-            "12:15",
-            "15:30",
-            "18:45",
-            "22:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "11:00",
@@ -1622,42 +761,6 @@
             "11:45",
             "15:00",
             "16:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "11:00",
-            "14:30",
-            "15:40",
-            "18:00",
-            "18:45",
-            "20:50",
-            "21:30",
-            "22:15",
-            "16:30",
-            "11:45",
-            "15:00",
-            "16:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "11:00",
-            "14:30",
-            "17:50",
-            "20:45",
-            "09:50",
-            "16:30",
-            "20:15",
-            "10:40",
-            "15:40",
-            "21:10",
-            "10:10",
-            "14:15"
           ],
           "day": "today"
         },
@@ -1698,37 +801,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "12:50",
-            "15:40",
-            "17:30",
-            "18:30",
-            "19:00",
-            "20:30",
-            "21:20",
-            "22:20",
-            "10:10",
-            "11:20",
-            "10:20",
-            "11:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "12:15",
-            "15:30",
-            "18:15",
-            "21:00",
-            "11:00",
-            "16:00",
-            "19:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhallen",
           "times": [
             "12:15",
@@ -1754,27 +826,6 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "12:45",
-            "16:30",
-            "20:15",
-            "12:15",
-            "16:00",
-            "19:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "15:15",
-            "21:00",
-            "18:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "the-movies",
           "times": [
             "15:15",
@@ -1795,35 +846,6 @@
             "15:30",
             "17:15",
             "13:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:05",
-            "18:30",
-            "20:45",
-            "11:45",
-            "20:30",
-            "10:00",
-            "15:30",
-            "17:15",
-            "13:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "15:15",
-            "20:20",
-            "12:50",
-            "18:20",
-            "18:30",
-            "21:30",
-            "12:10",
-            "20:30"
           ],
           "day": "today"
         },
@@ -1860,24 +882,6 @@
           "day": "today"
         },
         {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "09:10",
-            "11:00",
-            "14:40",
-            "16:30",
-            "18:30",
-            "20:20",
-            "22:15",
-            "08:10",
-            "12:10",
-            "14:00",
-            "15:50",
-            "17:50"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmtheater-hilversum",
           "times": [
             "15:00",
@@ -1888,33 +892,6 @@
             "20:45",
             "19:45",
             "16:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "15:00",
-            "20:30",
-            "16:45",
-            "15:45",
-            "20:00",
-            "20:45",
-            "19:45",
-            "16:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "11:00",
-            "14:30",
-            "18:00",
-            "21:20",
-            "14:10",
-            "17:40",
-            "21:10"
           ],
           "day": "today"
         },
@@ -1966,64 +943,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "13:10",
-            "16:45",
-            "19:45",
-            "19:40",
-            "14:20",
-            "14:15",
-            "16:40",
-            "22:20",
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "13:10",
-            "16:45",
-            "19:45",
-            "19:40",
-            "14:20",
-            "14:15",
-            "16:40",
-            "22:20",
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:40",
-            "16:20",
-            "10:15",
-            "16:15",
-            "18:30",
-            "21:10",
-            "21:40",
-            "21:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:40",
-            "16:20",
-            "10:15",
-            "16:15",
-            "18:30",
-            "21:10",
-            "21:40",
-            "21:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "10:40",
@@ -2052,75 +971,11 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:20",
-            "14:40",
-            "18:40",
-            "20:20",
-            "12:05",
-            "15:30",
-            "19:30",
-            "12:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:20",
-            "14:40",
-            "18:40",
-            "20:20",
-            "12:05",
-            "15:30",
-            "19:30",
-            "12:10"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "vue-hilversum",
           "times": [
             "09:30",
             "22:30",
             "17:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "09:30",
-            "22:30",
-            "17:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "09:30",
-            "22:30",
-            "17:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "21:10",
-            "17:10",
-            "21:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "21:10",
-            "17:10",
-            "21:30"
           ],
           "day": "today"
         },
@@ -2139,10 +994,10 @@
       "id": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis",
       "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
       "genres": [
-        "Feature"
+        "Family / Kids"
       ],
-      "ageRating": "12",
-      "isKids": false,
+      "ageRating": "AL",
+      "isKids": true,
       "language": "OV",
       "duration": "",
       "ratings": {
@@ -2161,34 +1016,10 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:00",
-            "09:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "10:00",
             "10:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:00",
-            "10:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:00",
-            "10:10"
           ],
           "day": "today"
         },
@@ -2229,28 +1060,6 @@
             "22:20"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "10:40",
-            "10:45",
-            "10:00",
-            "10:15",
-            "22:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "10:40",
-            "10:45",
-            "10:00",
-            "10:15",
-            "22:20"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -2277,13 +1086,6 @@
             "18:30"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -2291,10 +1093,10 @@
       "id": "juf-braaksel-en-het-meesterbrein",
       "title": "Juf Braaksel en het Meesterbrein",
       "genres": [
-        "Feature"
+        "Family / Kids"
       ],
-      "ageRating": "12",
-      "isKids": false,
+      "ageRating": "AL",
+      "isKids": true,
       "language": "OV",
       "duration": "",
       "ratings": {
@@ -2322,40 +1124,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:30",
-            "11:30",
-            "13:30",
-            "15:30",
-            "09:15",
-            "12:00",
-            "14:00",
-            "16:00",
-            "09:00",
-            "10:00",
-            "09:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:30",
-            "11:30",
-            "13:30",
-            "15:30",
-            "09:15",
-            "12:00",
-            "14:00",
-            "16:00",
-            "09:00",
-            "10:00",
-            "09:10"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "10:10",
@@ -2364,64 +1132,6 @@
             "10:00",
             "12:00",
             "14:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:10",
-            "14:20",
-            "16:30",
-            "10:00",
-            "12:00",
-            "14:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:10",
-            "14:20",
-            "16:30",
-            "10:00",
-            "12:00",
-            "14:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:40",
-            "14:10",
-            "16:10",
-            "10:10",
-            "12:40",
-            "14:50",
-            "09:55",
-            "12:45",
-            "15:00",
-            "15:55",
-            "10:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:40",
-            "14:10",
-            "16:10",
-            "10:10",
-            "12:40",
-            "14:50",
-            "09:55",
-            "12:45",
-            "15:00",
-            "15:55",
-            "10:05"
           ],
           "day": "today"
         },
@@ -2456,64 +1166,6 @@
             "16:00",
             "08:00",
             "14:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "12:50",
-            "09:10",
-            "16:15",
-            "08:30",
-            "13:45",
-            "09:20",
-            "15:50",
-            "08:10",
-            "16:00",
-            "08:00",
-            "14:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "12:50",
-            "09:10",
-            "16:15",
-            "08:30",
-            "13:45",
-            "09:20",
-            "15:50",
-            "08:10",
-            "16:00",
-            "08:00",
-            "14:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "10:50",
-            "12:50",
-            "14:50",
-            "13:00",
-            "15:10",
-            "13:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "10:50",
-            "12:50",
-            "14:50",
-            "13:00",
-            "15:10",
-            "13:10"
           ],
           "day": "today"
         },
@@ -2556,20 +1208,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "18:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "18:00"
@@ -2584,27 +1222,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "18:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "vue-hilversum",
           "times": [
             "10:30",
@@ -2612,24 +1229,6 @@
             "16:30",
             "18:40",
             "20:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "10:30",
-            "14:50",
-            "16:30",
-            "18:40",
-            "20:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "21:40"
           ],
           "day": "today"
         },
@@ -2667,36 +1266,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "10:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "10:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:10",
-            "17:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:10",
-            "17:45"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "10:10",
@@ -2713,57 +1282,9 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "16:10",
-            "21:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "16:10",
-            "21:10"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "18:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "18:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "18:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "10:30",
-            "18:45",
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "10:30",
-            "18:45",
-            "16:00"
           ],
           "day": "today"
         },
@@ -2806,46 +1327,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "13:20",
-            "19:15",
-            "19:20",
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "13:20",
-            "19:15",
-            "19:20",
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:00",
-            "17:45",
-            "21:40",
-            "20:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:00",
-            "17:45",
-            "21:40",
-            "20:20"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "10:00",
@@ -2871,74 +1352,10 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "13:00",
-            "18:20",
-            "19:50",
-            "14:30",
-            "17:30",
-            "21:35",
-            "18:25",
-            "21:30",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "13:00",
-            "18:20",
-            "19:50",
-            "14:30",
-            "17:30",
-            "21:35",
-            "18:25",
-            "21:30",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "vue-hilversum",
           "times": [
             "17:40",
             "10:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "17:40",
-            "10:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "17:40",
-            "10:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "19:00",
-            "21:30",
-            "21:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "19:00",
-            "21:30",
-            "21:20"
           ],
           "day": "today"
         },
@@ -2984,32 +1401,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:00",
-            "14:40",
-            "11:00",
-            "13:45",
-            "11:10",
-            "14:35",
-            "14:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:45",
-            "14:50",
-            "12:15",
-            "14:20",
-            "10:00",
-            "14:30",
-            "18:25"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "10:45",
@@ -3032,31 +1423,6 @@
             "13:10",
             "13:15",
             "12:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "16:10",
-            "13:45",
-            "12:20",
-            "13:50",
-            "13:10",
-            "13:15",
-            "12:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "16:00",
-            "11:00",
-            "13:30",
-            "10:50",
-            "14:30",
-            "12:20"
           ],
           "day": "today"
         },
@@ -3110,74 +1476,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:20",
-            "11:40",
-            "13:45",
-            "16:00",
-            "18:15",
-            "20:30",
-            "22:45",
-            "14:35",
-            "10:15",
-            "13:00",
-            "15:20",
-            "17:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:20",
-            "11:40",
-            "13:45",
-            "16:00",
-            "18:15",
-            "20:30",
-            "22:45",
-            "14:35",
-            "10:15",
-            "13:00",
-            "15:20",
-            "17:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:00",
-            "12:30",
-            "19:50",
-            "16:15",
-            "18:00",
-            "20:00",
-            "12:15",
-            "20:10",
-            "22:30",
-            "18:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:00",
-            "12:30",
-            "19:50",
-            "16:15",
-            "18:00",
-            "20:00",
-            "12:15",
-            "20:10",
-            "22:30",
-            "18:20"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "10:00",
@@ -3206,74 +1504,10 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "15:30",
-            "20:15",
-            "23:00",
-            "17:05",
-            "22:10",
-            "18:35"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "15:30",
-            "20:15",
-            "23:00",
-            "17:05",
-            "22:10",
-            "18:35"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "vue-hilversum",
           "times": [
             "22:40",
             "22:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "22:40",
-            "22:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "22:40",
-            "22:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "18:40",
-            "18:50",
-            "19:50",
-            "12:20",
-            "21:30",
-            "14:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "18:40",
-            "18:50",
-            "19:50",
-            "12:20",
-            "21:30",
-            "14:30"
           ],
           "day": "today"
         },
@@ -3319,39 +1553,12 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "16:40",
-            "17:00",
-            "18:30",
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-de-munt",
           "times": [
             "09:55",
             "17:25",
             "10:00",
             "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "09:55",
-            "17:25",
-            "10:00",
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "13:45"
           ],
           "day": "today"
         },
@@ -3392,38 +1599,10 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:30",
-            "11:00",
-            "13:30",
-            "11:10"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "13:30",
             "10:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "13:30",
-            "10:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "15:40",
-            "13:10",
-            "11:00",
-            "12:20"
           ],
           "day": "today"
         },
@@ -3449,17 +1628,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:05",
-            "14:45",
-            "09:55",
-            "15:50",
-            "09:50"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "vue-hilversum",
           "times": [
             "12:20",
@@ -3467,27 +1635,6 @@
             "11:20",
             "13:20",
             "11:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "12:20",
-            "11:30",
-            "11:20",
-            "13:20",
-            "11:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "10:50",
-            "15:30",
-            "13:10",
-            "11:00"
           ],
           "day": "today"
         },
@@ -3528,20 +1675,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "13:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhallen",
           "times": [
             "14:00"
@@ -3571,34 +1704,6 @@
           "theaterId": "pathe-arena",
           "times": [
             "18:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "18:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "18:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "21:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "21:10"
           ],
           "day": "today"
         },
@@ -3646,40 +1751,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "10:00",
-            "14:20",
-            "15:50",
-            "21:45",
-            "09:40",
-            "20:30",
-            "13:00",
-            "16:30",
-            "22:15",
-            "09:50",
-            "13:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "10:00",
-            "14:20",
-            "15:50",
-            "21:45",
-            "09:40",
-            "20:30",
-            "13:00",
-            "16:30",
-            "22:15",
-            "09:50",
-            "13:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "11:40",
@@ -3690,70 +1761,6 @@
             "15:40",
             "21:50",
             "20:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "11:40",
-            "15:15",
-            "20:15",
-            "21:40",
-            "12:00",
-            "15:40",
-            "21:50",
-            "20:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "11:40",
-            "15:15",
-            "20:15",
-            "21:40",
-            "12:00",
-            "15:40",
-            "21:50",
-            "20:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "10:30",
-            "12:30",
-            "20:20",
-            "10:00",
-            "15:10",
-            "20:30",
-            "10:50",
-            "16:45",
-            "20:15",
-            "10:15",
-            "16:40",
-            "20:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "10:30",
-            "12:30",
-            "20:20",
-            "10:00",
-            "15:10",
-            "20:30",
-            "10:50",
-            "16:45",
-            "20:15",
-            "10:15",
-            "16:40",
-            "20:10"
           ],
           "day": "today"
         },
@@ -3793,54 +1800,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "13:25",
-            "16:50",
-            "20:50",
-            "10:50",
-            "14:50",
-            "17:00",
-            "20:00",
-            "17:10",
-            "17:35",
-            "15:00",
-            "20:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "13:25",
-            "16:50",
-            "20:50",
-            "10:50",
-            "14:50",
-            "17:00",
-            "20:00",
-            "17:10",
-            "17:35",
-            "15:00",
-            "20:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhallen",
           "times": [
             "21:00"
@@ -3857,54 +1816,6 @@
             "21:40",
             "13:50",
             "20:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "12:40",
-            "18:40",
-            "10:10",
-            "21:30",
-            "21:40",
-            "13:50",
-            "20:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "12:40",
-            "18:40",
-            "10:10",
-            "21:30",
-            "21:40",
-            "13:50",
-            "20:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "15:10",
-            "20:50",
-            "16:10",
-            "20:10",
-            "16:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "15:10",
-            "20:50",
-            "16:10",
-            "20:10",
-            "16:30"
           ],
           "day": "today"
         },
@@ -3947,63 +1858,11 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "23:50",
-            "22:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "23:50",
-            "22:45"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "17:10",
             "23:00",
             "22:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "17:10",
-            "23:00",
-            "22:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "17:10",
-            "23:00",
-            "22:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "22:50",
-            "10:00",
-            "22:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "22:50",
-            "10:00",
-            "22:00"
           ],
           "day": "today"
         },
@@ -4044,40 +1903,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-arena",
-          "times": [
-            "23:15",
-            "23:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "23:15",
-            "23:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "22:10",
-            "22:20",
-            "22:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "22:10",
-            "22:20",
-            "22:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-noord",
           "times": [
             "22:10",
@@ -4095,55 +1920,9 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "22:40",
-            "21:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "22:40",
-            "21:40"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "vue-hilversum",
           "times": [
             "21:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "21:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "21:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "21:40",
-            "22:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "21:40",
-            "22:00"
           ],
           "day": "today"
         },
@@ -4174,24 +1953,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:10",
-            "23:00",
-            "22:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:10",
-            "23:00",
-            "22:50"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "pathe-noord",
           "times": [
@@ -4233,27 +1994,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-noord",
-          "times": [
-            "11:20",
-            "16:00",
-            "19:10",
-            "18:20",
-            "19:20",
-            "19:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "17:50",
-            "18:40",
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-de-munt",
           "times": [
             "17:50",
@@ -4271,31 +2011,6 @@
             "19:20",
             "18:40",
             "17:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "18:20",
-            "18:10",
-            "17:40",
-            "19:20",
-            "18:40",
-            "17:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "11:00",
-            "13:20",
-            "16:50",
-            "19:20",
-            "15:40",
-            "18:40",
-            "16:40"
           ],
           "day": "today"
         },
@@ -4339,34 +2054,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-noord",
-          "times": [
-            "18:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "18:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "11:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "11:20"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "kinepolis-almere",
           "times": [
             "11:20"
@@ -4403,44 +2090,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "16:00",
-            "18:10",
-            "18:00",
-            "16:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "16:00",
-            "18:10",
-            "18:00",
-            "16:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "12:45",
-            "21:15",
-            "13:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "12:45",
-            "21:15",
-            "13:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhallen",
           "times": [
             "12:45",
@@ -4457,62 +2106,10 @@
           "day": "today"
         },
         {
-          "theaterId": "the-movies",
-          "times": [
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "13:20",
             "18:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "13:20",
-            "18:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "13:20",
-            "18:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:15",
-            "10:30",
-            "20:15",
-            "16:00",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:15",
-            "10:30",
-            "20:15",
-            "16:00",
-            "21:15"
           ],
           "day": "today"
         },
@@ -4560,56 +2157,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "10:10",
-            "17:30",
-            "21:30",
-            "10:20",
-            "20:50",
-            "21:20",
-            "16:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "10:10",
-            "17:30",
-            "21:30",
-            "10:20",
-            "20:50",
-            "21:20",
-            "16:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "17:40",
-            "21:30",
-            "11:15",
-            "18:50",
-            "21:00",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "17:40",
-            "21:30",
-            "11:15",
-            "18:50",
-            "21:00",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-de-munt",
           "times": [
             "17:40",
@@ -4633,61 +2180,9 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhallen",
-          "times": [
-            "15:30",
-            "18:40",
-            "20:45",
-            "13:15",
-            "20:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "15:30",
-            "18:40",
-            "20:45",
-            "13:15",
-            "20:50"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "eye",
           "times": [
             "16:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "16:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "16:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "13:30",
-            "20:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "13:30",
-            "20:45"
           ],
           "day": "today"
         },
@@ -4706,40 +2201,6 @@
             "18:30",
             "13:20",
             "13:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "21:45",
-            "18:30",
-            "13:20",
-            "13:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "21:45",
-            "18:30",
-            "13:20",
-            "13:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "16:00"
           ],
           "day": "today"
         },
@@ -4787,89 +2248,11 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "10:00",
-            "13:00",
-            "10:20",
-            "18:20",
-            "09:50",
-            "12:00",
-            "12:10",
-            "18:50",
-            "14:30",
-            "19:15",
-            "18:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "10:00",
-            "13:00",
-            "10:20",
-            "18:20",
-            "09:50",
-            "12:00",
-            "12:10",
-            "18:50",
-            "14:30",
-            "19:15",
-            "18:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhallen",
           "times": [
             "14:30",
             "11:15",
             "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:30",
-            "11:15",
-            "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:30",
-            "11:15",
-            "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "21:15",
-            "10:15",
-            "16:00",
-            "12:00",
-            "10:45",
-            "21:00",
-            "19:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "21:15",
-            "10:15",
-            "16:00",
-            "12:00",
-            "10:45",
-            "21:00",
-            "19:30"
           ],
           "day": "today"
         },
@@ -4900,74 +2283,10 @@
           "day": "today"
         },
         {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "12:00",
-            "18:45",
-            "16:30",
-            "19:00",
-            "14:45",
-            "13:30",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "12:00",
-            "18:45",
-            "16:30",
-            "19:00",
-            "14:45",
-            "13:30",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "the-movies",
           "times": [
             "14:00",
             "19:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "14:00",
-            "19:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "14:00",
-            "19:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:20",
-            "12:25",
-            "12:35",
-            "12:10",
-            "14:25"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:20",
-            "12:25",
-            "12:35",
-            "12:10",
-            "14:25"
           ],
           "day": "today"
         },
@@ -4995,76 +2314,10 @@
           "day": "today"
         },
         {
-          "theaterId": "kriterion",
-          "times": [
-            "14:50",
-            "14:25",
-            "21:30",
-            "16:30",
-            "16:00",
-            "18:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "14:50",
-            "14:25",
-            "21:30",
-            "16:30",
-            "16:00",
-            "18:10"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "18:45",
             "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "18:45",
-            "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "18:45",
-            "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:00",
-            "18:35",
-            "18:30",
-            "13:45",
-            "14:00",
-            "14:45",
-            "10:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:00",
-            "18:35",
-            "18:30",
-            "13:45",
-            "14:00",
-            "14:45",
-            "10:40"
           ],
           "day": "today"
         },
@@ -5115,80 +2368,10 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "12:05",
-            "21:00",
-            "10:45",
-            "15:50",
-            "10:10",
-            "16:40",
-            "15:00",
-            "20:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "12:05",
-            "21:00",
-            "10:45",
-            "15:50",
-            "10:10",
-            "16:40",
-            "15:00",
-            "20:50"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhallen",
           "times": [
             "12:00",
             "18:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "12:00",
-            "18:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "12:00",
-            "18:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "11:15",
-            "18:00",
-            "16:30",
-            "15:30",
-            "13:00",
-            "20:30",
-            "16:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "11:15",
-            "18:00",
-            "16:30",
-            "15:30",
-            "13:00",
-            "20:30",
-            "16:15"
           ],
           "day": "today"
         },
@@ -5220,73 +2403,11 @@
           "day": "today"
         },
         {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "15:45",
-            "20:45",
-            "14:45",
-            "13:00",
-            "14:15",
-            "20:15",
-            "15:30",
-            "20:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "15:45",
-            "20:45",
-            "14:45",
-            "13:00",
-            "14:15",
-            "20:15",
-            "15:30",
-            "20:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "the-movies",
           "times": [
             "12:00",
             "21:00",
             "01:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "12:00",
-            "21:00",
-            "01:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "12:00",
-            "21:00",
-            "01:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:05",
-            "18:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:05",
-            "18:10"
           ],
           "day": "today"
         },
@@ -5311,30 +2432,6 @@
           "day": "today"
         },
         {
-          "theaterId": "kriterion",
-          "times": [
-            "18:55",
-            "21:00",
-            "18:00",
-            "20:30",
-            "20:40",
-            "15:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "18:55",
-            "21:00",
-            "18:00",
-            "20:30",
-            "20:40",
-            "15:20"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "20:45",
@@ -5342,60 +2439,6 @@
             "14:35",
             "15:30",
             "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "20:45",
-            "16:05",
-            "14:35",
-            "15:30",
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "20:45",
-            "16:05",
-            "14:35",
-            "15:30",
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "18:00",
-            "20:45",
-            "15:30",
-            "11:00",
-            "15:15",
-            "19:00",
-            "13:45",
-            "20:50",
-            "16:00",
-            "11:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "18:00",
-            "20:45",
-            "15:30",
-            "11:00",
-            "15:15",
-            "19:00",
-            "13:45",
-            "20:50",
-            "16:00",
-            "11:45"
           ],
           "day": "today"
         },
@@ -5452,62 +2495,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "15:00",
-            "18:50",
-            "16:30",
-            "19:00",
-            "10:10",
-            "15:30",
-            "09:50",
-            "13:40",
-            "16:00",
-            "18:35",
-            "12:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "15:00",
-            "18:50",
-            "16:30",
-            "19:00",
-            "10:10",
-            "15:30",
-            "09:50",
-            "13:40",
-            "16:00",
-            "18:35",
-            "12:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:30",
-            "16:15",
-            "18:40",
-            "16:00",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:30",
-            "16:15",
-            "18:40",
-            "16:00",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhallen",
           "times": [
             "11:30",
@@ -5523,48 +2510,6 @@
           "times": [
             "11:30",
             "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "11:30",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "11:30",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:10",
-            "19:05",
-            "14:20",
-            "14:05",
-            "21:35",
-            "19:15",
-            "18:55"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:10",
-            "19:05",
-            "14:20",
-            "14:05",
-            "21:35",
-            "19:15",
-            "18:55"
           ],
           "day": "today"
         },
@@ -5600,96 +2545,12 @@
           "day": "today"
         },
         {
-          "theaterId": "kriterion",
-          "times": [
-            "13:00",
-            "18:10",
-            "00:10",
-            "12:10",
-            "15:50",
-            "19:00",
-            "16:50",
-            "21:25",
-            "16:20",
-            "18:40",
-            "12:30",
-            "18:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "13:00",
-            "18:10",
-            "00:10",
-            "12:10",
-            "15:50",
-            "19:00",
-            "16:50",
-            "21:25",
-            "16:20",
-            "18:40",
-            "12:30",
-            "18:50"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "18:30",
             "21:15",
             "12:25",
             "13:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "18:30",
-            "21:15",
-            "12:25",
-            "13:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "18:30",
-            "21:15",
-            "12:25",
-            "13:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:00",
-            "18:45",
-            "16:15",
-            "18:50",
-            "15:45",
-            "18:30",
-            "14:00",
-            "20:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:00",
-            "18:45",
-            "16:15",
-            "18:50",
-            "15:45",
-            "18:30",
-            "14:00",
-            "20:50"
           ],
           "day": "today"
         },
@@ -5739,46 +2600,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "15:15",
-            "21:20",
-            "21:15",
-            "10:50",
-            "21:00",
-            "18:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "15:15",
-            "21:20",
-            "21:15",
-            "10:50",
-            "21:00",
-            "18:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "15:30",
-            "20:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "15:30",
-            "20:45"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhallen",
           "times": [
             "15:30",
@@ -5792,52 +2613,6 @@
             "18:20",
             "11:00",
             "13:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "18:20",
-            "11:00",
-            "13:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "18:20",
-            "11:00",
-            "13:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "15:45",
-            "21:00",
-            "12:30",
-            "20:45",
-            "20:00",
-            "15:15",
-            "18:45",
-            "16:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "15:45",
-            "21:00",
-            "12:30",
-            "20:45",
-            "20:00",
-            "15:15",
-            "18:45",
-            "16:15"
           ],
           "day": "today"
         },
@@ -5886,65 +2661,9 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "09:50",
-            "18:30",
-            "21:30",
-            "16:00",
-            "21:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "09:50",
-            "18:30",
-            "21:30",
-            "16:00",
-            "21:20"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "pathe-de-munt",
           "times": [
             "10:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "10:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "12:00",
-            "16:00",
-            "18:30",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "12:00",
-            "16:00",
-            "18:30",
-            "21:15"
           ],
           "day": "today"
         },
@@ -5967,40 +2686,6 @@
           "day": "today"
         },
         {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "13:00",
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "13:00",
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "11:00",
-            "21:15",
-            "21:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "11:00",
-            "21:15",
-            "21:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "the-movies",
           "times": [
             "11:00",
@@ -6019,64 +2704,10 @@
           "day": "today"
         },
         {
-          "theaterId": "kriterion",
-          "times": [
-            "16:35",
-            "20:50",
-            "16:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "16:35",
-            "20:50",
-            "16:40"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "11:00",
             "20:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "11:00",
-            "20:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "11:00",
-            "20:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:00",
-            "19:00",
-            "21:20",
-            "17:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:00",
-            "19:00",
-            "21:20",
-            "17:15"
           ],
           "day": "today"
         },
@@ -6116,22 +2747,6 @@
             "21:15"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "22:25",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "22:25",
-            "21:15"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -6152,24 +2767,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "22:40",
-            "19:20",
-            "21:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "22:40",
-            "19:20",
-            "21:40"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "pathe-de-munt",
           "times": [
@@ -6208,40 +2805,6 @@
           "day": "today"
         },
         {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "15:50",
-            "12:55",
-            "10:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "15:50",
-            "12:55",
-            "10:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:15",
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:15",
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhallen",
           "times": [
             "11:15",
@@ -6274,20 +2837,6 @@
             "21:05"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:05"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -6308,20 +2857,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "filmhallen",
           "times": [
@@ -6356,34 +2891,6 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "14:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "14:45"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "14:45"
@@ -6394,36 +2901,6 @@
           "theaterId": "filmhuis-bussum",
           "times": [
             "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "14:30",
-            "10:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "14:30",
-            "10:45"
           ],
           "day": "today"
         },
@@ -6460,20 +2937,6 @@
             "21:15"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:15"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -6494,20 +2957,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "filmhallen",
           "times": [
@@ -6540,13 +2989,6 @@
             "14:30"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:30"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -6569,34 +3011,6 @@
       "showtimes": [
         {
           "theaterId": "filmhallen",
-          "times": [
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
           "times": [
             "11:00"
           ],
@@ -6638,61 +3052,11 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhallen",
-          "times": [
-            "15:45",
-            "11:45",
-            "12:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "15:45",
-            "11:45",
-            "12:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "eye",
           "times": [
             "12:00",
             "13:30",
             "11:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "12:00",
-            "13:30",
-            "11:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "12:00",
-            "13:30",
-            "11:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "16:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "16:15"
           ],
           "day": "today"
         },
@@ -6712,61 +3076,11 @@
           "day": "today"
         },
         {
-          "theaterId": "lab111",
-          "times": [
-            "11:40",
-            "16:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "11:40",
-            "16:05"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "11:00",
             "17:40",
             "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "11:00",
-            "17:40",
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "11:00",
-            "17:40",
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "11:15",
-            "10:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "11:15",
-            "10:45"
           ],
           "day": "today"
         },
@@ -6804,22 +3118,6 @@
             "21:15"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:00",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:00",
-            "21:15"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -6849,44 +3147,6 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhallen",
-          "times": [
-            "15:00",
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "15:00",
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "12:30",
-            "17:00",
-            "13:30",
-            "20:45",
-            "20:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "12:30",
-            "17:00",
-            "13:30",
-            "20:45",
-            "20:50"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "eye",
           "times": [
             "12:30",
@@ -6914,77 +3174,9 @@
           "day": "today"
         },
         {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "13:15",
-            "18:30",
-            "12:00",
-            "17:30",
-            "20:30",
-            "11:15",
-            "17:15",
-            "15:30",
-            "20:45",
-            "18:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "13:15",
-            "18:30",
-            "12:00",
-            "17:30",
-            "20:30",
-            "11:15",
-            "17:15",
-            "15:30",
-            "20:45",
-            "18:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "the-movies",
           "times": [
             "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:20",
-            "21:00",
-            "18:20",
-            "16:30",
-            "16:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:20",
-            "21:00",
-            "18:20",
-            "16:30",
-            "16:10"
           ],
           "day": "today"
         },
@@ -7008,70 +3200,12 @@
           "day": "today"
         },
         {
-          "theaterId": "kriterion",
-          "times": [
-            "15:40",
-            "16:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "15:40",
-            "16:10"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "21:00",
             "15:30",
             "20:45",
             "21:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "21:00",
-            "15:30",
-            "20:45",
-            "21:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "21:00",
-            "15:30",
-            "20:45",
-            "21:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "12:45",
-            "21:00",
-            "10:45",
-            "13:30",
-            "13:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "12:45",
-            "21:00",
-            "10:45",
-            "13:30",
-            "13:15"
           ],
           "day": "today"
         },
@@ -7114,48 +3248,6 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhallen",
-          "times": [
-            "13:15",
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "13:15",
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "20:30",
-            "21:00",
-            "20:00",
-            "20:45",
-            "18:30",
-            "18:00",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "20:30",
-            "21:00",
-            "20:00",
-            "20:45",
-            "18:30",
-            "18:00",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "eye",
           "times": [
             "20:30",
@@ -7184,76 +3276,10 @@
           "day": "today"
         },
         {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "14:00",
-            "21:00",
-            "11:15",
-            "20:30",
-            "16:30",
-            "12:00",
-            "18:30",
-            "12:45",
-            "18:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "14:00",
-            "21:00",
-            "11:15",
-            "20:30",
-            "16:30",
-            "12:00",
-            "18:30",
-            "12:45",
-            "18:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "the-movies",
           "times": [
             "13:30",
             "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "13:30",
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "13:30",
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "21:15",
-            "21:20",
-            "21:05",
-            "21:25"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "21:15",
-            "21:20",
-            "21:05",
-            "21:25"
           ],
           "day": "today"
         },
@@ -7283,88 +3309,12 @@
           "day": "today"
         },
         {
-          "theaterId": "kriterion",
-          "times": [
-            "12:25",
-            "18:30",
-            "15:45",
-            "21:20",
-            "12:35",
-            "21:10",
-            "18:05",
-            "18:15",
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "12:25",
-            "18:30",
-            "15:45",
-            "21:20",
-            "12:35",
-            "21:10",
-            "18:05",
-            "18:15",
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "20:30",
             "20:50",
             "20:55",
             "16:55"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "20:30",
-            "20:50",
-            "20:55",
-            "16:55"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "20:30",
-            "20:50",
-            "20:55",
-            "16:55"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:30",
-            "18:45",
-            "21:00",
-            "18:00",
-            "20:35",
-            "20:45",
-            "21:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:30",
-            "18:45",
-            "21:00",
-            "18:00",
-            "20:35",
-            "20:45",
-            "21:20"
           ],
           "day": "today"
         },
@@ -7406,20 +3356,6 @@
             "21:15"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:15"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -7440,20 +3376,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:15"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "filmhallen",
           "times": [
@@ -7487,22 +3409,6 @@
             "18:30"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "18:15",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "18:15",
-            "18:30"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -7523,20 +3429,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "13:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "13:15"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "filmhallen",
           "times": [
@@ -7569,20 +3461,6 @@
             "21:20"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:20"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -7609,20 +3487,6 @@
             "15:15"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "15:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "15:15"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -7643,20 +3507,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "filmhallen",
           "times": [
@@ -7693,55 +3543,9 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:00",
-            "13:15",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:00",
-            "13:15",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "13:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "13:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "13:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "12:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "12:00"
           ],
           "day": "today"
         },
@@ -7779,44 +3583,6 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhallen",
-          "times": [
-            "16:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "16:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "18:15",
-            "17:45",
-            "21:20",
-            "18:30",
-            "21:15",
-            "10:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "18:15",
-            "17:45",
-            "21:20",
-            "18:30",
-            "21:15",
-            "10:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "eye",
           "times": [
             "18:15",
@@ -7840,73 +3606,11 @@
           "day": "today"
         },
         {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "16:30",
-            "14:15",
-            "14:30",
-            "14:45",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "16:30",
-            "14:15",
-            "14:30",
-            "14:45",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "19:00",
             "14:00",
             "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "19:00",
-            "14:00",
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "19:00",
-            "14:00",
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "18:30",
-            "18:00",
-            "16:15",
-            "12:45",
-            "16:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "18:30",
-            "18:00",
-            "16:15",
-            "12:45",
-            "16:45"
           ],
           "day": "today"
         },
@@ -7946,20 +3650,6 @@
             "18:45"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "18:45"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -7980,20 +3670,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:00"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "filmhallen",
           "times": [
@@ -8030,66 +3706,10 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:00",
-            "18:45",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:00",
-            "18:45",
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "the-movies",
           "times": [
             "11:30",
             "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "11:30",
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "11:30",
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:45",
-            "21:25",
-            "12:35",
-            "21:35",
-            "12:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:45",
-            "21:25",
-            "12:35",
-            "21:35",
-            "12:00"
           ],
           "day": "today"
         },
@@ -8131,40 +3751,6 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhallen",
-          "times": [
-            "16:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "16:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "17:45",
-            "15:00",
-            "19:00",
-            "16:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "17:45",
-            "15:00",
-            "19:00",
-            "16:45"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "17:45",
@@ -8181,44 +3767,6 @@
             "14:35",
             "13:00",
             "18:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "16:25",
-            "14:35",
-            "13:00",
-            "18:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "16:25",
-            "14:35",
-            "13:00",
-            "18:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "21:15",
-            "14:30",
-            "13:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "21:15",
-            "14:30",
-            "13:30"
           ],
           "day": "today"
         },
@@ -8257,22 +3805,6 @@
             "11:45"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:00",
-            "11:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:00",
-            "11:45"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -8301,49 +3833,7 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhallen",
-          "times": [
-            "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "19:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "eye",
-          "times": [
-            "20:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "20:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "20:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "20:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
           "times": [
             "20:00"
           ],
@@ -8365,58 +3855,10 @@
           "day": "today"
         },
         {
-          "theaterId": "the-movies",
-          "times": [
-            "19:15",
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "19:15",
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "lab111",
           "times": [
             "17:10",
             "20:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "17:10",
-            "20:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "17:10",
-            "20:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "15:00",
-            "20:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "15:00",
-            "20:00"
           ],
           "day": "today"
         },
@@ -8437,55 +3879,9 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "10:45",
-            "10:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "10:45",
-            "10:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "vue-hilversum",
           "times": [
             "13:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "13:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "13:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "19:30",
-            "15:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "19:30",
-            "15:15"
           ],
           "day": "today"
         },
@@ -8524,51 +3920,9 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "14:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "13:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "13:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "13:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:00"
           ],
           "day": "today"
         },
@@ -8605,22 +3959,6 @@
             "11:00"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "10:30",
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "10:30",
-            "11:00"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -8641,13 +3979,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "eye",
-          "times": [
-            "16:45"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "eye",
           "times": [
@@ -8680,13 +4011,6 @@
             "19:15"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "19:15"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -8713,20 +4037,6 @@
             "17:00"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "17:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "17:00"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -8734,10 +4044,10 @@
       "id": "de-kerst-van-ernest-c-lestine",
       "title": "De Kerst van Ernest & Célestine",
       "genres": [
-        "Feature"
+        "Family / Kids"
       ],
-      "ageRating": "12",
-      "isKids": false,
+      "ageRating": "AL",
+      "isKids": true,
       "language": "OV",
       "duration": "",
       "ratings": {
@@ -8757,25 +4067,6 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "11:00",
-            "12:15",
-            "12:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "12:30",
-            "13:15",
-            "13:00",
-            "11:15"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "12:30",
@@ -8793,24 +4084,6 @@
             "10:15",
             "13:05",
             "10:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "12:55",
-            "13:40",
-            "10:15",
-            "13:05",
-            "10:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "09:45"
           ],
           "day": "today"
         },
@@ -8846,20 +4119,6 @@
             "14:15"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:15"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -8889,36 +4148,6 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "14:15",
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:15",
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "15:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "15:45"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "15:45"
@@ -8931,44 +4160,6 @@
             "16:15",
             "18:40",
             "14:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:15",
-            "18:40",
-            "14:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:15",
-            "18:40",
-            "14:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "23:35",
-            "12:30",
-            "00:20",
-            "16:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "23:35",
-            "12:30",
-            "00:20",
-            "16:30"
           ],
           "day": "today"
         },
@@ -9009,51 +4200,9 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "21:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "21:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "18:45"
           ],
           "day": "today"
         },
@@ -9094,44 +4243,6 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "13:00",
-            "13:15",
-            "19:45",
-            "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "13:00",
-            "13:15",
-            "19:45",
-            "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "20:30",
-            "10:30",
-            "18:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "20:30",
-            "10:30",
-            "18:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "lab111",
           "times": [
             "20:30",
@@ -9146,42 +4257,6 @@
             "12:05",
             "14:50",
             "12:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "12:05",
-            "14:50",
-            "12:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "12:05",
-            "14:50",
-            "12:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "10:30",
-            "14:45",
-            "19:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "10:30",
-            "14:45",
-            "19:45"
           ],
           "day": "today"
         },
@@ -9219,20 +4294,6 @@
             "14:00"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:00"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -9259,20 +4320,6 @@
             "18:45"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "18:45"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -9293,20 +4340,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "eye",
-          "times": [
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "18:45"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "eye",
           "times": [
@@ -9343,42 +4376,6 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "18:30",
-            "11:30",
-            "11:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "18:30",
-            "11:30",
-            "11:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "18:15",
-            "17:15",
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "18:15",
-            "17:15",
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "18:15",
@@ -9394,42 +4391,6 @@
             "20:45",
             "16:20",
             "12:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "18:35",
-            "20:45",
-            "16:20",
-            "12:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "18:35",
-            "20:45",
-            "16:20",
-            "12:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:00",
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:00",
-            "21:00"
           ],
           "day": "today"
         },
@@ -9460,24 +4421,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "eye",
-          "times": [
-            "10:15",
-            "13:45",
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "10:15",
-            "13:45",
-            "16:00"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "eye",
           "times": [
@@ -9517,59 +4460,9 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "16:45",
-            "18:45",
-            "21:15",
-            "13:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "16:45",
-            "18:45",
-            "21:15",
-            "13:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "lab111",
           "times": [
             "10:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "16:10",
-            "14:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "16:10",
-            "14:45"
           ],
           "day": "today"
         },
@@ -9587,10 +4480,10 @@
       "id": "magische-jungle",
       "title": "Magische Jungle",
       "genres": [
-        "Feature"
+        "Family / Kids"
       ],
-      "ageRating": "12",
-      "isKids": false,
+      "ageRating": "AL",
+      "isKids": true,
       "language": "OV",
       "duration": "",
       "ratings": {
@@ -9607,40 +4500,6 @@
             "15:15",
             "13:15",
             "14:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "12:45",
-            "15:15",
-            "13:15",
-            "14:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "12:45",
-            "15:15",
-            "13:15",
-            "14:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "15:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "15:00"
           ],
           "day": "today"
         },
@@ -9676,13 +4535,6 @@
             "18:45"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "18:45"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -9707,20 +4559,6 @@
           "theaterId": "eye",
           "times": [
             "17:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "17:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "18:45"
           ],
           "day": "today"
         },
@@ -9759,38 +4597,6 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "16:45",
-            "11:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "16:45",
-            "11:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "11:30",
-            "12:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "11:30",
-            "12:45"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "11:30",
@@ -9823,20 +4629,6 @@
             "11:30"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "11:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "11:30"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -9863,20 +4655,6 @@
             "11:30"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "11:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "11:30"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -9897,20 +4675,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "eye",
-          "times": [
-            "10:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "10:30"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "eye",
           "times": [
@@ -9952,48 +4716,6 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "13:15",
-            "21:20",
-            "10:45",
-            "15:45",
-            "10:15",
-            "19:30",
-            "19:00",
-            "14:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "13:15",
-            "21:20",
-            "10:45",
-            "15:45",
-            "10:15",
-            "19:30",
-            "19:00",
-            "14:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "11:00"
@@ -10013,61 +4735,9 @@
           "day": "today"
         },
         {
-          "theaterId": "lab111",
-          "times": [
-            "14:15",
-            "19:00",
-            "10:00",
-            "10:15",
-            "13:00",
-            "16:25"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:15",
-            "19:00",
-            "10:00",
-            "10:15",
-            "13:00",
-            "16:25"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "11:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "11:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "11:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "14:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "14:15"
           ],
           "day": "today"
         },
@@ -10105,34 +4775,6 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "10:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "10:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "14:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "14:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "14:30"
@@ -10158,20 +4800,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "eye",
-          "times": [
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "18:45"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "eye",
           "times": [
@@ -10204,20 +4832,6 @@
             "20:45"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "20:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "20:45"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -10238,20 +4852,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "eye",
-          "times": [
-            "16:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "16:45"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "eye",
           "times": [
@@ -10284,20 +4884,6 @@
             "14:00"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:00"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -10318,22 +4904,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "eye",
-          "times": [
-            "10:45",
-            "16:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "10:45",
-            "16:15"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "eye",
           "times": [
@@ -10369,34 +4939,6 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "15:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "15:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "the-movies",
           "times": [
             "21:00"
@@ -10407,36 +4949,6 @@
           "theaterId": "lab111",
           "times": [
             "19:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "19:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "19:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "14:00",
-            "13:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "14:00",
-            "13:30"
           ],
           "day": "today"
         },
@@ -10473,20 +4985,6 @@
             "21:00"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -10515,34 +5013,6 @@
           "day": "today"
         },
         {
-          "theaterId": "eye",
-          "times": [
-            "14:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "16:00"
@@ -10553,34 +5023,6 @@
           "theaterId": "filmhuis-bussum",
           "times": [
             "14:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "14:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "14:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "14:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "14:45"
           ],
           "day": "today"
         },
@@ -10619,36 +5061,6 @@
           "day": "today"
         },
         {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "19:00",
-            "17:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "19:00",
-            "17:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "12:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "12:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "12:00"
@@ -10683,56 +5095,8 @@
           "day": "today"
         },
         {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "20:45",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "20:45",
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
-            "13:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "13:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "13:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:30",
-            "19:00",
-            "13:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:30",
-            "19:00",
             "13:45"
           ],
           "day": "today"
@@ -10777,28 +5141,6 @@
           "day": "today"
         },
         {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "16:00",
-            "18:30",
-            "17:00",
-            "21:00",
-            "19:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "16:00",
-            "18:30",
-            "17:00",
-            "21:00",
-            "19:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "14:20",
@@ -10806,56 +5148,6 @@
             "21:00",
             "18:35",
             "14:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "14:20",
-            "19:10",
-            "21:00",
-            "18:35",
-            "14:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "14:20",
-            "19:10",
-            "21:00",
-            "18:35",
-            "14:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "18:30",
-            "14:00",
-            "18:35",
-            "13:00",
-            "10:30",
-            "20:30",
-            "10:45",
-            "21:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "18:30",
-            "14:00",
-            "18:35",
-            "13:00",
-            "10:30",
-            "20:30",
-            "10:45",
-            "21:05"
           ],
           "day": "today"
         },
@@ -10901,36 +5193,6 @@
           "day": "today"
         },
         {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "11:15",
-            "13:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "11:15",
-            "13:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:30"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmtheater-hilversum",
           "times": [
             "13:30"
@@ -10956,20 +5218,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "20:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "20:00"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "rialto-de-pijp",
           "times": [
@@ -11002,20 +5250,6 @@
             "21:15"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "21:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "21:15"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11036,20 +5270,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "19:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "19:30"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "the-movies",
           "times": [
@@ -11082,20 +5302,6 @@
             "16:30"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:30"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11116,20 +5322,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:05"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -11162,20 +5354,6 @@
             "14:45"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:45"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11202,20 +5380,6 @@
             "19:15"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "19:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "19:15"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11236,20 +5400,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:55"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:55"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -11284,24 +5434,6 @@
             "13:55"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:15",
-            "21:30",
-            "13:55"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:15",
-            "21:30",
-            "13:55"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11322,24 +5454,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:00",
-            "16:35",
-            "12:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:00",
-            "16:35",
-            "12:00"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -11377,26 +5491,6 @@
             "16:50"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:00",
-            "16:05",
-            "10:15",
-            "16:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:00",
-            "16:05",
-            "10:15",
-            "16:50"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11417,22 +5511,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "18:00",
-            "21:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "18:00",
-            "21:30"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -11466,20 +5544,6 @@
             "10:35"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:35"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:35"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11500,22 +5564,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:00",
-            "16:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:00",
-            "16:15"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -11549,20 +5597,6 @@
             "21:00"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11583,32 +5617,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:00",
-            "21:25",
-            "14:40",
-            "21:10",
-            "13:00",
-            "14:45",
-            "13:55"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:00",
-            "21:25",
-            "14:40",
-            "21:10",
-            "13:00",
-            "14:45",
-            "13:55"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -11649,24 +5657,6 @@
             "15:05"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:05",
-            "16:50",
-            "15:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:05",
-            "16:50",
-            "15:05"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11693,20 +5683,6 @@
             "12:05"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "12:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "12:05"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11727,20 +5703,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:05"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -11774,22 +5736,6 @@
             "12:05"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:05",
-            "12:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:05",
-            "12:05"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11815,36 +5761,6 @@
           "times": [
             "21:05",
             "14:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "21:05",
-            "14:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "21:05",
-            "14:10"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "11:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "11:00"
           ],
           "day": "today"
         },
@@ -11882,24 +5798,6 @@
             "10:20"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "18:25",
-            "14:15",
-            "10:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "18:25",
-            "14:15",
-            "10:20"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -11907,10 +5805,10 @@
       "id": "the-muppet-christmas-carol",
       "title": "The Muppet Christmas Carol",
       "genres": [
-        "Feature"
+        "Family / Kids"
       ],
-      "ageRating": "12",
-      "isKids": false,
+      "ageRating": "AL",
+      "isKids": true,
       "language": "OV",
       "duration": "",
       "ratings": {
@@ -11927,42 +5825,6 @@
             "12:25",
             "17:15",
             "12:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "18:55",
-            "12:25",
-            "17:15",
-            "12:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "18:55",
-            "12:25",
-            "17:15",
-            "12:05"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "15:15",
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "15:15",
-            "16:00"
           ],
           "day": "today"
         },
@@ -11999,20 +5861,6 @@
             "12:00"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "12:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "12:00"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -12033,13 +5881,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:35"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -12072,20 +5913,6 @@
             "21:40"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "21:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "21:40"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -12106,20 +5933,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:45"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -12152,20 +5965,6 @@
             "18:30"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -12186,20 +5985,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "21:00"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "kriterion",
           "times": [
@@ -12232,20 +6017,6 @@
             "00:00"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "00:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "00:00"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -12266,20 +6037,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "10:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "10:00"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "filmhuis-bussum",
           "times": [
@@ -12310,36 +6067,6 @@
           "theaterId": "filmhuis-bussum",
           "times": [
             "16:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "16:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "16:20"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "14:00",
-            "18:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "14:00",
-            "18:45"
           ],
           "day": "today"
         },
@@ -12378,34 +6105,6 @@
           "day": "today"
         },
         {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "12:35"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "12:35"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "19:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "19:00"
-          ],
-          "day": "today"
-        },
-        {
           "theaterId": "filmtheater-hilversum",
           "times": [
             "19:00"
@@ -12435,36 +6134,6 @@
           "theaterId": "filmhuis-bussum",
           "times": [
             "10:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "10:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "10:40"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:30",
-            "16:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "16:30",
-            "16:00"
           ],
           "day": "today"
         },
@@ -12501,20 +6170,6 @@
             "17:00"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "17:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "17:00"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -12522,10 +6177,10 @@
       "id": "missie-muizenjacht",
       "title": "Missie Muizenjacht",
       "genres": [
-        "Feature"
+        "Family / Kids"
       ],
-      "ageRating": "12",
-      "isKids": false,
+      "ageRating": "AL",
+      "isKids": true,
       "language": "OV",
       "duration": "",
       "ratings": {
@@ -12543,46 +6198,6 @@
             "08:50",
             "08:40",
             "10:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "08:45",
-            "09:10",
-            "08:50",
-            "08:40",
-            "10:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "08:45",
-            "09:10",
-            "08:50",
-            "08:40",
-            "10:50"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "10:45",
-            "13:00",
-            "11:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "10:45",
-            "13:00",
-            "11:15"
           ],
           "day": "today"
         },
@@ -12620,20 +6235,6 @@
             "20:30"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "20:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "20:30"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -12660,20 +6261,6 @@
             "18:30"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "18:30"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -12681,10 +6268,10 @@
       "id": "how-the-grinch-stole-christmas",
       "title": "How the Grinch Stole Christmas",
       "genres": [
-        "Feature"
+        "Family / Kids"
       ],
-      "ageRating": "12",
-      "isKids": false,
+      "ageRating": "AL",
+      "isKids": true,
       "language": "OV",
       "duration": "",
       "ratings": {
@@ -12694,20 +6281,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:45"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:45"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "filmtheater-hilversum",
           "times": [
@@ -12740,20 +6313,6 @@
             "19:00"
           ],
           "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "19:00"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "19:00"
-          ],
-          "day": "today"
         }
       ]
     },
@@ -12774,20 +6333,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "11:15"
-          ],
-          "day": "today"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "11:15"
-          ],
-          "day": "today"
-        },
         {
           "theaterId": "filmtheater-hilversum",
           "times": [
