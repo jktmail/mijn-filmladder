@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 # Theaters matching your mijn-filmladder.html list
 THEATERS = [
     {"id": "pathe-arena", "name": "Pathé Arena", "city": "Amsterdam Zuidoost", "url": "https://www.filmladder.nl/bioscoop/pathe-arena-amsterdam"},
-    {"id": "pathe-noord", "name": "Pathé Amsterdam Noord", "city": "Amsterdam Noord", "url": "https://www.filmladder.nl/bioscoop/pathe-amsterdam-noord"},
+    {"id": "pathe-noord", "name": "Pathé Amsterdam Noord", "city": "Amsterdam Noord", "url": "https://www.filmladder.nl/bioscoop/pathe-amsterdam-noord-amsterdam"},
     {"id": "pathe-tuschinski", "name": "Pathé Tuschinski", "city": "Amsterdam Centrum", "url": "https://www.filmladder.nl/bioscoop/pathe-tuschinski-amsterdam"},
     {"id": "pathe-de-munt", "name": "Pathé de Munt", "city": "Amsterdam Centrum", "url": "https://www.filmladder.nl/bioscoop/pathe-de-munt-amsterdam"},
     {"id": "filmhallen", "name": "De FilmHallen", "city": "Amsterdam West", "url": "https://www.filmladder.nl/bioscoop/de-filmhallen-amsterdam"},
@@ -26,9 +26,9 @@ THEATERS = [
     {"id": "lab111", "name": "LAB111", "city": "Amsterdam West", "url": "https://www.filmladder.nl/bioscoop/lab111-amsterdam"},
     {"id": "kriterion", "name": "Kriterion", "city": "Amsterdam Oost", "url": "https://www.filmladder.nl/bioscoop/kriterion-amsterdam"},
     {"id": "filmhuis-bussum", "name": "Filmhuis Bussum", "city": "Bussum", "url": "https://www.filmladder.nl/bioscoop/filmhuis-bussum"},
-    {"id": "vue-hilversum", "name": "Vue Hilversum", "city": "Hilversum", "url": "https://www.filmladder.nl/bioscoop/vue-hilversum"},
-    {"id": "filmtheater-hilversum", "name": "Filmtheater Hilversum", "city": "Hilversum", "url": "https://www.filmladder.nl/bioscoop/filmtheater-hilversum"},
-    {"id": "kinepolis-almere", "name": "Kinepolis Almere", "city": "Almere", "url": "https://www.filmladder.nl/bioscoop/kinepolis-almere"},
+    {"id": "vue-hilversum", "name": "Vue Hilversum", "city": "Hilversum", "url": "https://www.filmladder.nl/bioscoop/vue-hilversum-hilversum"},
+    {"id": "filmtheater-hilversum", "name": "Filmtheater Hilversum", "city": "Hilversum", "url": "https://www.filmladder.nl/bioscoop/filmtheater-hilversum-hilversum"},
+    {"id": "kinepolis-almere", "name": "Kinepolis Almere", "city": "Almere", "url": "https://www.filmladder.nl/bioscoop/kinepolis-almere-almere"},
 ]
 
 HEADERS = {
