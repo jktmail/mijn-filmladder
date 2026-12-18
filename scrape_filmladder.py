@@ -80,3 +80,39 @@ def scrape_theater(theater, movies_map):
                 "duration": "",
                 "ratings": {
                     "imdb": rating,
+                    "rt": None,
+                    "metacritic": None,
+                    "moviemeter": None,
+                },
+                "showtimes": [],
+            }
+
+        # Update rating if we didn't have one yet
+        if rating and not movies_map[movie_id]["ratings"]["imdb"]:
+            movies_map[movie_id]["ratings"]["imdb"] = rating
+
+        movies_map[movie_id]["showtimes"].append({
+            "theaterId": theater["id"],
+            "times": unique_times if unique_times else ["Check site"],
+            "day": "today",
+        })
+
+def main():
+    movies_map = {}
+    for theater in THEATERS:
+        scrape_theater(theater, movies_map)
+
+    movies = list(movies_map.values())
+    output = {
+        "updatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        "theaters": THEATERS,
+        "movies": movies,
+    }
+
+    with open("schedule.json", "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=2)
+
+    print(f"Done! Saved {len(movies)} movies to schedule.json.")
+
+if __name__ == "__main__":
+    main()
