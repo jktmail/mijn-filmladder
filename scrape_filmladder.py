@@ -1,19 +1,9 @@
-"""
-scrape_filmladder.py
-Fetches cinema showtimes from filmladder.nl for the configured theaters
-and outputs schedule.json in the exact format expected by mijn-filmladder.html.
-
-Note: Requires `requests` and `beautifulsoup4`:
-    pip install requests beautifulsoup4
-"""
-
 import json
 import re
-from datetime import datetime, timedelta
+from datetime import datetime, timezone
 import requests
 from bs4 import BeautifulSoup
 
-# Theaters matching your mijn-filmladder.html list
 THEATERS = [
     {"id": "pathe-arena", "name": "Pathé Arena", "city": "Amsterdam Zuidoost", "url": "https://www.filmladder.nl/bioscoop/pathe-arena-amsterdam"},
     {"id": "pathe-noord", "name": "Pathé Amsterdam Noord", "city": "Amsterdam Noord", "url": "https://www.filmladder.nl/bioscoop/pathe-amsterdam-noord-amsterdam"},
@@ -32,34 +22,23 @@ THEATERS = [
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; MijnFilmLadderBot/1.0; +https://github.com)"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Accept-Language": "nl-NL,nl;q=0.9,en;q=0.8",
 }
 
-
-def slugify(text: str) -> str:
+def slugify(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
+def parse_rating(text):
+    m = re.search(r"(\d\.\d)\s*★", text)
+    return float(m.group(1)) if m else None
 
-def detect_language(title: str) -> str:
-    upper = title.upper()
-    if "(NL)" in upper or "NEDERLANDS" in upper or "(N.G.)" in upper:
-        return "NL"
-    return "OV"
+def parse_showtimes(text):
+    # Extract times like 13:30, 20:45
+    return re.findall(r"\b([012]\d:\d{2})\b", text)
 
-
-def detect_is_kids(title: str, genres: list, kijkwijzer: str) -> bool:
-    if kijkwijzer in ("AL", "6"):
-        return True
-    lower_genres = [g.lower() for g in genres]
-    if any(g in lower_genres for g in ("familie", "family", "kids", "animatie", "animation")):
-        return True
-    if any(k in title.lower() for k in ("(nl)", "dikkie dik", "buurman", "peppa", "paw patrol", "wilde robot", "paddington")):
-        return True
-    return False
-
-
-def scrape_theater(theater: dict, movies_map: dict):
-    """Fetches a single theater page from filmladder.nl and merges showtimes into movies_map."""
+def scrape_theater(theater, movies_map):
+    print(f"Fetching {theater['name']}...")
     try:
         resp = requests.get(theater["url"], headers=HEADERS, timeout=15)
         resp.raise_for_status()
@@ -68,68 +47,36 @@ def scrape_theater(theater: dict, movies_map: dict):
         return
 
     soup = BeautifulSoup(resp.text, "html.parser")
+    links = soup.select("a.movie-link")
+    print(f"  Found {len(links)} movie links at {theater['name']}")
 
-    # Filmladder lists movies inside sections/articles with time tags.
-    # Because HTML structure can change, we look for movie links paired with HH:MM times.
-    for block in soup.select(".movie-item, .film, article, .screening-group"):
-        title_el = block.select_one("h2, h3, .title, a[href*='/film/']")
-        if not title_el:
-            continue
-
-        title = title_el.get_text(" ", strip=True)
+    for link in links:
+        title = link.get("title") or link.get_text(" ", strip=True)
         if not title:
             continue
 
-        times = []
-        for time_el in block.select("time, .time, .showtime"):
-            match = re.search(r"\b([0-2]?\d:[0-5]\d)\b", time_el.get_text(" ", strip=True))
-            if match:
-                t = match.group(1)
-                if t not in times:
-                    times.append(t)
-
-        if not times:
-            continue
+        # Walk up to the row/card container that holds the title, rating, and showtimes
+        container = link.find_parent(["li", "tr", "article", "div"], class_=True) or link.parent
+        block_text = container.get_text(" ", strip=True) if container else ""
 
         movie_id = slugify(title)
+        rating = parse_rating(block_text)
+        is_nl = "(NL)" in title or " NL " in f" {block_text} "
+        is_ov = "(OV)" in title or " OV " in f" {block_text} "
+        is_kids = is_nl or any(k in title.lower() for k in ["disney", "pixar", "dikkie dik", "paddington", "angry birds", "cat in the hat", "asterix", "wilde robot", "buurman"])
+
+        times = parse_showtimes(block_text)
+        # Keep unique times in order, up to 12 per theater
+        unique_times = list(dict.fromkeys(times))[:12]
+
         if movie_id not in movies_map:
-            lang = detect_language(title)
-            kijkwijzer = "6" if lang == "NL" else "12"
-            genres = ["Family", "Animation"] if lang == "NL" else ["Drama"]
             movies_map[movie_id] = {
                 "id": movie_id,
                 "title": title,
-                "duration": 100,
-                "kijkwijzer": kijkwijzer,
-                "language": lang,
-                "isKids": detect_is_kids(title, genres, kijkwijzer),
-                "genres": genres,
-                "synopsis": f"Now playing at {theater['name']}. Click a showtime to view details on filmladder.nl.",
-                "ratings": {},
-                "showtimes": {"today": {}, "tomorrow": {}, "weekend": {}},
-            }
-
-        # Add scraped times to today's bucket (can be extended per-day if filmladder URL date params are added)
-        movies_map[movie_id]["showtimes"]["today"][theater["id"]] = sorted(times)
-
-
-def main():
-    movies_map = {}
-    for theater in THEATERS:
-        print(f"Fetching {theater['name']}...")
-        scrape_theater(theater, movies_map)
-
-    output = {
-        "updatedAt": datetime.utcnow().isoformat() + "Z",
-        "theaters": THEATERS,
-        "movies": sorted(movies_map.values(), key=lambda m: m["title"]),
-    }
-
-    with open("schedule.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
-
-    print(f"Done! Saved {len(output['movies'])} movies to schedule.json.")
-
-
-if __name__ == "__main__":
-    main()
+                "genres": ["Family / Kids"] if is_kids else ["Feature"],
+                "ageRating": "AL" if is_kids else "12",
+                "isKids": is_kids,
+                "language": "NL" if is_nl else ("OV" if is_ov else "OV"),
+                "duration": "",
+                "ratings": {
+                    "imdb": rating,
