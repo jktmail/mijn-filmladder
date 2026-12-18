@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mijn FilmLadder — Personal Cinema & Kids Filter</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            cinema: {
+              950: '#09090b',
+              900: '#121216',
+              850: '#18181f',
+              800: '#22222b',
+              700: '#32323e',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #09090b;
+      color: #f4f4f5;
+      -webkit-font-smoothing: antialiased;
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #121216; }
+    ::-webkit-scrollbar-thumb { background: #32323e; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #f59e0b; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0">
+    <div class="bg-amber-500 text-zinc-950 font-semibold px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2 text-sm">
+      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+      <span id="toastText">Saved!</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-cinema-950/85 backdrop-blur-md border-b border-cinema-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        
+        <!-- Logo & Title -->
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center shadow-lg shadow-amber-500/20">
+              <svg class="w-6 h-6 text-zinc-950" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z"/>
+              </svg>
+            </div>
+            <div>
+              <h1 class="text-xl font-extrabold tracking-tight text-white flex items-center gap-2">
+                Mijn <span class="text-amber-400">FilmLadder</span>
+              </h1>
+              <p class="text-xs text-zinc-400">Amsterdam · Weesp · Bussum · Hilversum · Almere</p>
+            </div>
+          </div>
+
+          <!-- Mobile Data Button -->
+          <button onclick="openDataModal()" class="md:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-cinema-850 hover:bg-cinema-800 border border-cinema-700 text-xs font-medium text-zinc-300 transition">
+            <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+            Data
+          </button>
+        </div>
+
+        <!-- Search & Date Controls -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 flex-1 md:max-w-2xl md:justify-end">
+          <!-- Search Bar -->
+          <div class="relative flex-1">
+            <svg class="w-4 h-4 text-zinc-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
+            </svg>
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Search movies, theaters, genres..."
+              class="w-full pl-10 pr-8 py-2.5 rounded-xl bg-cinema-900 border border-cinema-700 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition"
+            />
+            <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-zinc-500 hover:text-white p-1">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+          </div>
+
+          <!-- Date Selector -->
+          <div class="flex items-center bg-cinema-900 border border-cinema-700 rounded-xl p-1 overflow-x-auto no-scrollbar shrink-0">
+            <button data-date="today" class="date-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap">Today</button>
+            <button data-date="tomorrow" class="date-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap">Tomorrow</button>
+            <button data-date="weekend" class="date-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap">Weekend</button>
+          </div>
+
+          <!-- Desktop Data Button -->
+          <button onclick="openDataModal()" class="hidden md:inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-cinema-900 hover:bg-cinema-800 border border-cinema-700 text-xs font-medium text-zinc-300 transition shrink-0" title="About sample data & JSON import">
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+            Data
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Prominent Filter Bar -->
+  <section class="bg-cinema-900/70 border-b border-cinema-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        
+        <!-- Primary Toggles -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <!-- Kids Movies Only Toggle -->
+          <button id="kidsToggle" onclick="toggleKidsFilter()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold border transition cursor-pointer select-none">
+            <span class="text-base leading-none">🧸</span>
+            <span>Kids Movies Only</span>
+            <span id="kidsStatusDot" class="w-2 h-2 rounded-full bg-zinc-600 transition"></span>
+          </button>
+
+          <!-- Language Filter Pills -->
+          <div class="inline-flex items-center bg-cinema-950 border border-cinema-700 rounded-xl p-1">
+            <button data-lang="ALL" class="lang-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition">All</button>
+            <button data-lang="NL" class="lang-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition" title="Dutch dubbed">NL Dubbed</button>
+            <button data-lang="OV" class="lang-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition" title="Original version with Dutch subtitles">OV Subtitled</button>
+          </div>
+
+          <!-- Favorite Theaters Only Toggle -->
+          <button id="favToggle" onclick="toggleFavFilter()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold border transition cursor-pointer select-none">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <span>Favorite Theaters</span>
+            <span id="favCountBadge" class="px-2 py-0.5 text-xs rounded-full bg-cinema-800 text-amber-400 font-bold">0</span>
+          </button>
+
+          <!-- Manage Favorites Button -->
+          <button onclick="openTheaterModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-cinema-850 hover:bg-cinema-800 border border-cinema-700 text-xs sm:text-sm font-medium text-zinc-200 transition">
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+            Manage Theaters
+          </button>
+        </div>
+
+        <!-- View Switcher & Count -->
+        <div class="flex items-center gap-3 w-full sm:w-auto justify-between sm:justify-end">
+          <div class="flex items-center gap-2">
+            <label for="sortSelect" class="sr-only">Sort movies by</label>
+            <select id="sortSelect" class="bg-cinema-950 border border-cinema-700 text-zinc-200 text-xs font-semibold rounded-xl px-2.5 py-2 focus:outline-none focus:border-amber-400 cursor-pointer">
+              <option value="rating">Sort: Highest Rated</option>
+              <option value="showtimes">Sort: Showtime Count</option>
+              <option value="title">Sort: Title (A–Z)</option>
+            </select>
+            <span id="resultSummary" class="text-xs text-zinc-400 font-medium hidden sm:inline">Showing 0 movies</span>
+          </div>
+          <div class="inline-flex items-center bg-cinema-950 border border-cinema-700 rounded-xl p-1">
+            <button data-view="movie" class="view-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4"/></svg>
+              By Movie
+            </button>
+            <button data-view="theater" class="view-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              By Theater
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <!-- Session-only Storage Fallback Banner (shown if localStorage is blocked, e.g. Google Sites iframe) -->
+    <div id="storageFallbackBanner" class="hidden mb-4 px-4 py-2.5 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-between gap-3 text-xs text-amber-200">
+      <div class="flex items-center gap-2">
+        <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+        <span><strong>Session-only mode:</strong> Browser storage is restricted in this embedded view (e.g. Google Sites), so favorite theaters are saved for this session only.</span>
+      </div>
+      <button onclick="document.getElementById('storageFallbackBanner').classList.add('hidden')" class="px-2 py-1 rounded-lg hover:bg-amber-500/20 text-amber-300 font-semibold shrink-0 transition" aria-label="Dismiss notice">Dismiss</button>
+    </div>
+
+    <!-- Quick Active Filter Hint -->
+    <div id="activeFilterNotice" class="hidden mb-5 px-4 py-2.5 rounded-xl bg-amber-500/10 border border-amber-500/25 flex flex-wrap items-center justify-between gap-2 text-xs text-amber-200">
+      <div class="flex items-center gap-2">
+        <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <span id="activeFilterText"></span>
+      </div>
+      <button onclick="resetAllFilters()" class="underline hover:text-white font-semibold">Reset filters</button>
+    </div>
+
+    <!-- Dynamic Grid / List -->
+    <div id="contentContainer" class="space-y-5"></div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden py-20 text-center">
+      <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-cinema-900 border border-cinema-800 flex items-center justify-center text-3xl">
+        🎬
+      </div>
+      <h3 class="text-lg font-bold text-white mb-1">No showtimes match your filters</h3>
+      <p class="text-sm text-zinc-400 max-w-md mx-auto mb-5">Try turning off the Kids or Language filter, selecting more favorite theaters, or switching to another day.</p>
+      <button onclick="resetAllFilters()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-semibold text-sm transition">
+        Show All Movies
+      </button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-cinema-800/80 py-6 text-center text-xs text-zinc-500">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <p>Personal prototype inspired by <a href="https://www.filmladder.nl" target="_blank" rel="noopener" class="text-amber-400 hover:underline">filmladder.nl</a>. Favorites are saved locally in your browser.</p>
+      <p id="currentDateLabel" class="text-zinc-400 font-medium"></p>
+    </div>
+  </footer>
+
+  <!-- Theater Manager Modal -->
+  <div id="theaterModal" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-black/75 backdrop-blur-sm" onclick="closeTheaterModal()"></div>
+    <div class="relative min-h-full flex items-center justify-center p-4">
+      <div class="w-full max-w-2xl bg-cinema-900 border border-cinema-700 rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[85vh]">
+        
+        <!-- Modal Header -->
+        <div class="px-6 py-4 border-b border-cinema-800 flex items-center justify-between">
+          <div>
+            <h2 class="text-lg font-bold text-white flex items-center gap-2">
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              Manage Favorite Theaters
+            </h2>
+            <p class="text-xs text-zinc-400 mt-0.5">Select the cinemas you visit most. Saved automatically to localStorage.</p>
+          </div>
+          <button onclick="closeTheaterModal()" class="p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-cinema-800 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <!-- Modal Toolbar -->
+        <div class="px-6 py-3 bg-cinema-950/60 border-b border-cinema-800 flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center justify-between">
+          <div class="relative flex-1">
+            <svg class="w-4 h-4 text-zinc-500 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+            <input id="theaterSearchInput" type="text" placeholder="Filter theaters by name or city..." class="w-full pl-9 pr-3 py-2 rounded-lg bg-cinema-900 border border-cinema-700 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-amber-400">
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="selectAllTheaters()" class="px-3 py-2 rounded-lg bg-cinema-800 hover:bg-cinema-700 text-xs font-semibold text-zinc-200 transition">Select All</button>
+            <button onclick="clearAllTheaters()" class="px-3 py-2 rounded-lg bg-cinema-850 hover:bg-cinema-800 border border-cinema-700 text-xs font-semibold text-zinc-400 hover:text-white transition">Clear</button>
+          </div>
+        </div>
+
+        <!-- Theater List -->
+        <div id="theaterModalList" class="p-6 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+
+        <!-- Modal Footer -->
+        <div class="px-6 py-4 border-t border-cinema-800 bg-cinema-950/60 flex items-center justify-between">
+          <span id="modalFavSummary" class="text-xs text-zinc-400 font-medium"></span>
+          <button onclick="closeTheaterModal()" class="px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-semibold text-sm transition">
+            Done
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Data Note & JSON Import Modal -->
+  <div id="dataModal" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-black/75 backdrop-blur-sm" onclick="closeDataModal()"></div>
+    <div class="relative min-h-full flex items-center justify-center p-4">
+      <div class="w-full max-w-2xl bg-cinema-900 border border-cinema-700 rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[85vh]">
+        
+        <div class="px-6 py-4 border-b border-cinema-800 flex items-center justify-between">
+          <h2 class="text-lg font-bold text-white flex items-center gap-2">
+            <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+            Schedule Data &amp; JSON Import
+          </h2>
+          <button onclick="closeDataModal()" class="p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-cinema-800 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <div class="p-6 overflow-y-auto space-y-4 text-sm text-zinc-300">
+          <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/25 text-amber-100 text-xs leading-relaxed">
+            <strong>Why sample data?</strong> Because browsers block direct scraping of <code>filmladder.nl</code> due to CORS restrictions, this app comes preloaded with a realistic sample schedule for Amsterdam, Weesp, Bussum, Hilversum, and Almere cinemas.
+            <br><br>
+            If you ever run a tiny local Python or Node script to scrape filmladder.nl into a JSON file, you can paste it below to load your live schedule instantly!
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-zinc-300 mb-2">Paste JSON Schedule (optional)</label>
+            <textarea id="jsonImportInput" rows="8" placeholder='{"theaters": [...], "movies": [...]}' class="w-full p-3 rounded-xl bg-cinema-950 border border-cinema-700 text-xs font-mono text-zinc-200 focus:outline-none focus:border-amber-400"></textarea>
+          </div>
+
+          <div id="importError" class="hidden text-xs text-red-400 font-medium"></div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+            <div class="flex items-center gap-2">
+              <button onclick="copySampleJson()" class="px-3.5 py-2 rounded-xl bg-cinema-800 hover:bg-cinema-700 text-xs font-semibold text-zinc-200 transition">Copy Current JSON Schema</button>
+              <button onclick="resetToDefaultData()" class="px-3.5 py-2 rounded-xl bg-cinema-850 hover:bg-cinema-800 border border-cinema-700 text-xs font-semibold text-zinc-400 hover:text-white transition">Restore Default</button>
+            </div>
+            <button onclick="importJsonSchedule()" class="px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-semibold text-sm transition">Import Schedule</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // DEFAULT DATA (Realistic Sample Schedule for Amsterdam / Gooi / Almere)
+    // =========================================================================
+    const DEFAULT_THEATERS = [
+      { id: 'pathe-arena',        name: 'Pathé Arena',          city: 'Amsterdam Zuidoost', url: 'https://www.filmladder.nl/bioscoop/pathe-arena-amsterdam' },
+      { id: 'pathe-noord',        name: 'Pathé Amsterdam Noord', city: 'Amsterdam Noord',   url: 'https://www.filmladder.nl/bioscoop/pathe-amsterdam-noord' },
+      { id: 'pathe-tuschinski',   name: 'Pathé Tuschinski',     city: 'Amsterdam Centrum',  url: 'https://www.filmladder.nl/bioscoop/pathe-tuschinski-amsterdam' },
+      { id: 'pathe-de-munt',      name: 'Pathé de Munt',        city: 'Amsterdam Centrum',  url: 'https://www.filmladder.nl/bioscoop/pathe-de-munt-amsterdam' },
+      { id: 'filmhallen',         name: 'De FilmHallen',        city: 'Amsterdam West',     url: 'https://www.filmladder.nl/bioscoop/de-filmhallen-amsterdam' },
+      { id: 'eye',                name: 'Eye Filmmuseum',       city: 'Amsterdam Noord',    url: 'https://www.filmladder.nl/bioscoop/eye-amsterdam' },
+      { id: 'rialto-de-pijp',     name: 'Rialto De Pijp',       city: 'Amsterdam Zuid',     url: 'https://www.filmladder.nl/bioscoop/rialto-de-pijp-amsterdam' },
+      { id: 'the-movies',         name: 'The Movies',           city: 'Amsterdam Centrum',  url: 'https://www.filmladder.nl/bioscoop/the-movies-amsterdam' },
+      { id: 'lab111',             name: 'LAB111',               city: 'Amsterdam West',     url: 'https://www.filmladder.nl/bioscoop/lab111-amsterdam' },
+      { id: 'kriterion',          name: 'Kriterion',            city: 'Amsterdam Oost',     url: 'https://www.filmladder.nl/bioscoop/kriterion-amsterdam' },
+      { id: 'filmhuis-bussum',    name: 'Filmhuis Bussum',      city: 'Bussum',             url: 'https://www.filmladder.nl/bioscoop/filmhuis-bussum' },
+      { id: 'vue-hilversum',      name: 'Vue Hilversum',        city: 'Hilversum',          url: 'https://www.filmladder.nl/bioscoop/vue-hilversum' },
+      { id: 'filmtheater-hilversum', name: 'Filmtheater Hilversum', city: 'Hilversum',      url: 'https://www.filmladder.nl/bioscoop/filmtheater-hilversum' },
+      { id: 'kinepolis-almere',   name: 'Kinepolis Almere',     city: 'Almere',             url: 'https://www.filmladder.nl/bioscoop/kinepolis-almere' },
+    ];
+
+    const DEFAULT_MOVIES = [
+      {
+        id: 'de-wilde-robot-nl',
+        title: 'De Wilde Robot (NL)',
+        duration: 102,
+        kijkwijzer: '6',
+        language: 'NL',
+        isKids: true,
+        genres: ['Animation', 'Family', 'Adventure'],
+        synopsis: 'Na een schipbreuk spoelt robot Roz aan op een onbewoond eiland en leert samen te leven met de dieren.',
+        ratings: { imdb: 8.2, rt: 97, metacritic: 85, moviemeter: 4.1 },
+        showtimes: {
+          today:    { 'pathe-arena': ['13:15', '15:45'], 'pathe-noord': ['13:30', '16:00'], 'vue-hilversum': ['14:00', '16:30'], 'kinepolis-almere': ['13:45'] },
+          tomorrow: { 'pathe-arena': ['12:45', '15:15'], 'filmhallen': ['13:00'], 'vue-hilversum': ['13:30', '16:00'] },
+          weekend:  { 'pathe-arena': ['11:00', '13:30', '16:00'], 'pathe-noord': ['11:30', '14:00'], 'filmhuis-bussum': ['11:00'], 'vue-hilversum': ['10:45', '13:15', '15:45'], 'kinepolis-almere': ['11:15', '13:45'] }
+        }
+      },
+      {
+        id: 'dikkie-dik-2',
+        title: 'Dikkie Dik 2: Een Nieuwe Vriend voor Dikkie Dik',
+        duration: 67,
+        kijkwijzer: 'AL',
+        language: 'NL',
+        isKids: true,
+        genres: ['Kids', 'Animation', 'Family'],
+        synopsis: 'Dikkie Dik gaat op een vrolijk avontuur in het bos op zoek naar zijn nieuwe vriend.',
+        ratings: { imdb: 6.4, moviemeter: 3.3 },
+        showtimes: {
+          today:    { 'filmhuis-bussum': ['13:30'], 'pathe-arena': ['11:30', '14:00'], 'vue-hilversum': ['11:15'] },
+          tomorrow: { 'filmhallen': ['10:45'], 'filmhuis-bussum': ['14:00'], 'kinepolis-almere': ['11:30'] },
+          weekend:  { 'filmhuis-bussum': ['10:30', '12:30'], 'filmhallen': ['10:15', '12:15'], 'pathe-noord': ['10:30'], 'pathe-arena': ['10:00', '12:00'] }
+        }
+      },
+      {
+        id: 'flow',
+        title: 'Flow',
+        duration: 85,
+        kijkwijzer: '6',
+        language: 'AL',
+        isKids: true,
+        genres: ['Animation', 'Adventure', 'Family'],
+        synopsis: 'A courageous cat navigates a flooded world alongside a capybara, a lemur, a dog, and a bird — no dialogue needed.',
+        ratings: { imdb: 7.9, rt: 97, metacritic: 87, moviemeter: 4.0 },
+        showtimes: {
+          today:    { 'eye': ['15:00', '18:30'], 'rialto-de-pijp': ['16:15'], 'filmhuis-bussum': ['16:00'] },
+          tomorrow: { 'eye': ['14:30', '19:00'], 'filmhallen': ['16:45'], 'rialto-de-pijp': ['17:00'] },
+          weekend:  { 'eye': ['11:30', '14:00', '16:30'], 'filmhuis-bussum': ['13:45', '16:15'], 'rialto-de-pijp': ['14:15'], 'filmtheater-hilversum': ['13:30'] }
+        }
+      },
+      {
+        id: 'paddington-in-peru-nl',
+        title: 'Paddington in Peru (NL)',
+        duration: 106,
+        kijkwijzer: '6',
+        language: 'NL',
+        isKids: true,
+        genres: ['Family', 'Comedy', 'Adventure'],
+        synopsis: 'Paddington en de familie Brown reizen af naar Peru om tante Lucy te bezoeken in het tehuis voor gepensioneerde beren.',
+        ratings: { imdb: 6.7, rt: 93, metacritic: 65, moviemeter: 3.4 },
+        showtimes: {
+          today:    { 'pathe-arena': ['14:30', '17:00'], 'pathe-noord': ['14:15'], 'vue-hilversum': ['14:45'] },
+          tomorrow: { 'pathe-arena': ['13:15', '16:00'], 'kinepolis-almere': ['14:00', '16:30'] },
+          weekend:  { 'pathe-arena': ['11:45', '14:15', '16:45'], 'pathe-noord': ['12:00', '14:30'], 'vue-hilversum': ['11:30', '14:00'], 'kinepolis-almere': ['11:45', '14:30'] }
+        }
+      },
+      {
+        id: 'drie-dagen-vis',
+        title: 'Drie Dagen Vis',
+        duration: 85,
+        kijkwijzer: '12',
+        language: 'NL',
+        isKids: false,
+        genres: ['Drama', 'Comedy'],
+        synopsis: 'Een vader en zoon trekken drie dagen door Rotterdam tijdens het jaarlijkse bezoek van de vader uit Portugal.',
+        ratings: { imdb: 7.4, moviemeter: 3.7 },
+        showtimes: {
+          today:    { 'filmhuis-bussum': ['19:30'], 'rialto-de-pijp': ['19:15', '21:15'], 'filmhallen': ['20:00'] },
+          tomorrow: { 'filmhuis-bussum': ['20:15'], 'filmtheater-hilversum': ['19:30'], 'the-movies': ['18:45'] },
+          weekend:  { 'filmhuis-bussum': ['18:30', '20:45'], 'rialto-de-pijp': ['17:00', '21:00'], 'filmhallen': ['19:30'] }
+        }
+      },
+      {
+        id: 'dune-part-two',
+        title: 'Dune: Part Two',
+        duration: 166,
+        kijkwijzer: '12',
+        language: 'OV',
+        isKids: false,
+        genres: ['Sci-Fi', 'Adventure', 'Drama'],
+        synopsis: 'Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family.',
+        ratings: { imdb: 8.5, rt: 92, metacritic: 79, moviemeter: 4.1 },
+        showtimes: {
+          today:    { 'pathe-arena': ['19:30', '21:45'], 'pathe-tuschinski': ['20:00'], 'pathe-noord': ['20:15'], 'vue-hilversum': ['19:45'] },
+          tomorrow: { 'pathe-arena': ['19:00', '21:30'], 'pathe-de-munt': ['20:30'], 'kinepolis-almere': ['20:00'] },
+          weekend:  { 'pathe-arena': ['16:30', '20:00', '22:15'], 'pathe-tuschinski': ['15:30', '19:45'], 'pathe-noord': ['19:30'], 'vue-hilversum': ['16:15', '20:15'] }
+        }
+      },
+      {
+        id: 'anora',
+        title: 'Anora',
+        duration: 139,
+        kijkwijzer: '16',
+        language: 'OV',
+        isKids: false,
+        genres: ['Drama', 'Comedy', 'Romance'],
+        synopsis: 'A young woman from Brooklyn gets her chance at a Cinderella story when she meets and marries the son of an oligarch.',
+        ratings: { imdb: 7.7, rt: 93, metacritic: 91, moviemeter: 3.6 },
+        showtimes: {
+          today:    { 'filmhallen': ['21:00'], 'rialto-de-pijp': ['20:45'], 'lab111': ['21:15'], 'filmhuis-bussum': ['20:30'] },
+          tomorrow: { 'filmhallen': ['19:15', '21:45'], 'kriterion': ['21:00'], 'filmtheater-hilversum': ['20:45'] },
+          weekend:  { 'filmhallen': ['18:45', '21:30'], 'rialto-de-pijp': ['19:45'], 'lab111': ['20:00'], 'filmhuis-bussum': ['20:15'] }
+        }
+      },
+      {
+        id: 'conclave',
+        title: 'Conclave',
+        duration: 120,
+        kijkwijzer: '12',
+        language: 'OV',
+        isKids: false,
+        genres: ['Thriller', 'Drama'],
+        synopsis: 'Cardinal Lawrence is tasked with running one of the world’s most secretive and ancient events: selecting a new Pope.',
+        ratings: { imdb: 7.4, rt: 93, metacritic: 79, moviemeter: 3.5 },
+        showtimes: {
+          today:    { 'pathe-tuschinski': ['18:45'], 'filmhuis-bussum': ['19:00'], 'the-movies': ['20:15'], 'vue-hilversum': ['20:30'] },
+          tomorrow: { 'filmhallen': ['18:30'], 'rialto-de-pijp': ['19:00'], 'filmhuis-bussum': ['16:30', '20:00'] },
+          weekend:  { 'pathe-tuschinski': ['16:00', '19:15'], 'filmhuis-bussum': ['16:00', '19:30'], 'the-movies': ['17:30', '20:30'], 'vue-hilversum': ['19:00'] }
+        }
+      }
+    ];
+
+    // =========================================================================
+    // STATE & SAFE LOCAL STORAGE (Iframe / Google Sites Safe)
+    // =========================================================================
+    const STORAGE_KEY_FAVS = 'mijn_filmladder_favorites_v1';
+    const STORAGE_KEY_DATA = 'mijn_filmladder_custom_data_v1';
+
+    const memoryStorage = {};
+    let usingMemoryStorage = false;
+
+    const safeStorage = {
+      test() {
+        try {
+          const testKey = '__mijn_filmladder_test__';
+          window.localStorage.setItem(testKey, '1');
+          window.localStorage.removeItem(testKey);
+          return true;
+        } catch (e) {
+          usingMemoryStorage = true;
+          return false;
+        }
+      },
+      getItem(key) {
+        if (!usingMemoryStorage) {
+          try {
+            return window.localStorage.getItem(key);
+          } catch (e) {
+            usingMemoryStorage = true;
+          }
+        }
+        return Object.prototype.hasOwnProperty.call(memoryStorage, key) ? memoryStorage[key] : null;
+      },
+      setItem(key, value) {
+        if (!usingMemoryStorage) {
+          try {
+            window.localStorage.setItem(key, value);
+            return;
+          } catch (e) {
+            usingMemoryStorage = true;
+          }
+        }
+        memoryStorage[key] = String(value);
+      },
+      removeItem(key) {
+        if (!usingMemoryStorage) {
+          try {
+            window.localStorage.removeItem(key);
+            return;
+          } catch (e) {
+            usingMemoryStorage = true;
+          }
+        }
+        delete memoryStorage[key];
+      }
+    };
+
+    let theaters = [...DEFAULT_THEATERS];
+    let movies = [...DEFAULT_MOVIES];
+    let favoriteTheaterIds = new Set();
+
+    const state = {
+      search: '',
+      date: 'today',       // 'today' | 'tomorrow' | 'weekend'
+      kidsOnly: false,
+      language: 'ALL',     // 'ALL' | 'NL' | 'OV'
+      favsOnly: false,
+      sortBy: 'rating',    // 'rating' | 'showtimes' | 'title'
+      view: 'movie',       // 'movie' | 'theater'
+    };
+
+    function getTheaterById(id) {
+      return theaters.find(t => t.id === id);
+    }
+
+    function loadPersistedState() {
+      safeStorage.test();
+
+      // Load custom data if imported
+      try {
+        const savedData = safeStorage.getItem(STORAGE_KEY_DATA);
+        if (savedData) {
+          const parsed = JSON.parse(savedData);
+          if (Array.isArray(parsed.theaters) && Array.isArray(parsed.movies)) {
+            theaters = parsed.theaters;
+            movies = parsed.movies;
+          }
+        }
+      } catch (e) { console.warn('Could not load custom data:', e); }
+
+      // Load favorite theaters
+      try {
+        const savedFavs = safeStorage.getItem(STORAGE_KEY_FAVS);
+        if (savedFavs) {
+          favoriteTheaterIds = new Set(JSON.parse(savedFavs));
+        } else {
+          // Pre-select a helpful starter set around Weesp/Bussum/Amsterdam/Hilversum
+          favoriteTheaterIds = new Set(['filmhuis-bussum', 'vue-hilversum', 'pathe-noord', 'rialto-de-pijp']);
+          saveFavorites();
+        }
+      } catch (e) {
+        favoriteTheaterIds = new Set(['filmhuis-bussum', 'vue-hilversum', 'pathe-noord', 'rialto-de-pijp']);
+      }
+
+      if (usingMemoryStorage) {
+        const banner = document.getElementById('storageFallbackBanner');
+        if (banner) banner.classList.remove('hidden');
+      }
+    }
+
+    function saveFavorites() {
+      safeStorage.setItem(STORAGE_KEY_FAVS, JSON.stringify([...favoriteTheaterIds]));
+    }
+
+    // =========================================================================
+    // UI HELPERS
+    // =========================================================================
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      toast.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-4', 'opacity-0');
+      });
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('translate-y-4', 'opacity-0');
+        setTimeout(() => toast.classList.add('hidden'), 300);
+      }, 2200);
+    }
+
+    function getKijkwijzerBadge(rating) {
+      const styles = {
+        'AL': 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
+        '6':  'bg-lime-500/20 text-lime-300 border-lime-500/40',
+        '9':  'bg-amber-500/20 text-amber-300 border-amber-500/40',
+        '12': 'bg-orange-500/20 text-orange-300 border-orange-500/40',
+        '16': 'bg-red-500/20 text-red-300 border-red-500/40',
+      };
+      const cls = styles[rating] || 'bg-zinc-700 text-zinc-200 border-zinc-600';
+      return `<span class="inline-flex items-center justify-center px-2 py-0.5 rounded-md text-[11px] font-bold border ${cls}" title="Kijkwijzer rating: ${rating}">${rating}</span>`;
+    }
+
+    function getLanguageBadge(lang) {
+      if (lang === 'NL') {
+        return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold bg-sky-500/20 text-sky-300 border border-sky-500/35">🇳🇱 NL Dubbed</span>`;
+      }
+      if (lang === 'AL') {
+        return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold bg-teal-500/20 text-teal-300 border border-teal-500/35">No Dialogue</span>`;
+      }
+      return `<span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-bold bg-zinc-800 text-zinc-300 border border-zinc-700">OV Subtitled</span>`;
+    }
+
+    function getNormalizedScore(movie) {
+      const r = movie.ratings || {};
+      const scores = [];
+      if (typeof r.imdb === 'number') scores.push(r.imdb * 10);
+      if (typeof r.rt === 'number') scores.push(r.rt);
+      if (typeof r.metacritic === 'number') scores.push(r.metacritic);
+      if (typeof r.moviemeter === 'number') scores.push(r.moviemeter * 20);
+      if (scores.length === 0) return -1;
+      return scores.reduce((a, b) => a + b, 0) / scores.length;
+    }
+
+    function getRatingBadgeClasses(normalized100) {
+      if (normalized100 >= 78) return 'bg-emerald-500/15 text-emerald-300 border-emerald-500/40';
+      if (normalized100 >= 64) return 'bg-amber-500/15 text-amber-300 border-amber-500/40';
+      return 'bg-rose-500/15 text-rose-300 border-rose-500/40';
+    }
+
+    function getRatingBadgesHtml(ratings, compact = false) {
+      if (!ratings) return '';
+      const chips = [];
+      if (typeof ratings.imdb === 'number') {
+        const cls = getRatingBadgeClasses(ratings.imdb * 10);
+        chips.push(`<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold border ${cls}" title="IMDb Rating">★ ${ratings.imdb.toFixed(1)}<span class="opacity-65 font-medium">IMDb</span></span>`);
+      }
+      if (typeof ratings.moviemeter === 'number') {
+        const cls = getRatingBadgeClasses(ratings.moviemeter * 20);
+        chips.push(`<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold border ${cls}" title="MovieMeter (NL) Rating">MM ${ratings.moviemeter.toFixed(1)}<span class="opacity-65 font-medium">/5</span></span>`);
+      }
+      if (!compact && typeof ratings.rt === 'number') {
+        const cls = getRatingBadgeClasses(ratings.rt);
+        chips.push(`<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold border ${cls}" title="Rotten Tomatoes Tomatometer">🍅 ${ratings.rt}%</span>`);
+      }
+      if (!compact && typeof ratings.metacritic === 'number') {
+        const cls = getRatingBadgeClasses(ratings.metacritic);
+        chips.push(`<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold border ${cls}" title="Metacritic Metascore">MC ${ratings.metacritic}</span>`);
+      }
+      return chips.join('');
+    }
+
+    function formatDateLabel() {
+      const now = new Date();
+      const opts = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' };
+      return now.toLocaleDateString('en-GB', opts);
+    }
+
+    // =========================================================================
+    // FILTERING & RENDERING
+    // =========================================================================
+    function getFilteredMovies() {
+      const q = state.search.trim().toLowerCase();
+
+      return movies.map(movie => {
+        // 1. Kids Filter
+        const isKidsRating = ['AL', '6', '9'].includes(String(movie.kijkwijzer));
+        const isKidsGenre = movie.genres.some(g => ['family', 'kids', 'animation'].includes(g.toLowerCase()));
+        if (state.kidsOnly && !(movie.isKids || (isKidsRating && isKidsGenre))) {
+          return null;
+        }
+
+        // 2. Language Filter
+        if (state.language === 'NL' && movie.language !== 'NL' && movie.language !== 'AL') return null;
+        if (state.language === 'OV' && movie.language !== 'OV' && movie.language !== 'AL') return null;
+
+        // 3. Showtimes for selected date
+        const dayShowtimes = (movie.showtimes && movie.showtimes[state.date]) || {};
+        const filteredTheaters = {};
+
+        for (const [theaterId, times] of Object.entries(dayShowtimes)) {
+          if (!times || times.length === 0) continue;
+          const theater = getTheaterById(theaterId);
+          if (!theater) continue;
+
+          // Favorite theaters only filter
+          if (state.favsOnly && !favoriteTheaterIds.has(theaterId)) continue;
+
+          // Search match on movie OR theater
+          if (q) {
+            const movieMatch =
+              movie.title.toLowerCase().includes(q) ||
+              movie.genres.some(g => g.toLowerCase().includes(q)) ||
+              movie.synopsis.toLowerCase().includes(q);
+            const theaterMatch =
+              theater.name.toLowerCase().includes(q) ||
+              theater.city.toLowerCase().includes(q);
+            if (!movieMatch && !theaterMatch) continue;
+          }
+
+          filteredTheaters[theaterId] = times;
+        }
+
+        if (Object.keys(filteredTheaters).length === 0) return null;
+
+        return { ...movie, filteredTheaters };
+      }).filter(Boolean).sort((a, b) => {
+        if (state.sortBy === 'rating') {
+          return getNormalizedScore(b) - getNormalizedScore(a);
+        }
+        if (state.sortBy === 'showtimes') {
+          const countA = Object.values(a.filteredTheaters).reduce((sum, arr) => sum + arr.length, 0);
+          const countB = Object.values(b.filteredTheaters).reduce((sum, arr) => sum + arr.length, 0);
+          return countB - countA;
+        }
+        return a.title.localeCompare(b.title);
+      });
+    }
+
+    function updateControlStyles() {
+      // Search clear button
+      document.getElementById('clearSearchBtn').classList.toggle('hidden', !state.search);
+
+      // Date buttons
+      document.querySelectorAll('.date-btn').forEach(btn => {
+        const active = btn.dataset.date === state.date;
+        btn.className = `date-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap ${
+          active ? 'bg-amber-500 text-zinc-950 shadow' : 'text-zinc-400 hover:text-white'
+        }`;
+      });
+
+      // Kids toggle
+      const kidsToggle = document.getElementById('kidsToggle');
+      const kidsDot = document.getElementById('kidsStatusDot');
+      if (state.kidsOnly) {
+        kidsToggle.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold border transition cursor-pointer select-none bg-amber-500/20 border-amber-400 text-amber-300 shadow-lg shadow-amber-500/10';
+        kidsDot.className = 'w-2 h-2 rounded-full bg-amber-400';
+      } else {
+        kidsToggle.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold border transition cursor-pointer select-none bg-cinema-950 border-cinema-700 text-zinc-300 hover:border-zinc-500 hover:text-white';
+        kidsDot.className = 'w-2 h-2 rounded-full bg-zinc-600';
+      }
+
+      // Language buttons
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        const active = btn.dataset.lang === state.language;
+        btn.className = `lang-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
+          active ? 'bg-amber-500 text-zinc-950' : 'text-zinc-400 hover:text-white'
+        }`;
+      });
+
+      // Favorites toggle
+      const favToggle = document.getElementById('favToggle');
+      document.getElementById('favCountBadge').textContent = favoriteTheaterIds.size;
+      if (state.favsOnly) {
+        favToggle.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold border transition cursor-pointer select-none bg-amber-500/20 border-amber-400 text-amber-300 shadow-lg shadow-amber-500/10';
+      } else {
+        favToggle.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold border transition cursor-pointer select-none bg-cinema-950 border-cinema-700 text-zinc-300 hover:border-zinc-500 hover:text-white';
+      }
+
+      // View buttons
+      document.querySelectorAll('.view-btn').forEach(btn => {
+        const active = btn.dataset.view === state.view;
+        btn.className = `view-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 ${
+          active ? 'bg-amber-500 text-zinc-950' : 'text-zinc-400 hover:text-white'
+        }`;
+      });
+
+      // Sort dropdown
+      document.getElementById('sortSelect').value = state.sortBy;
+    }
+
+    function renderMovieCard(movie) {
+      const genresHtml = movie.genres.map(g =>
+        `<span class="px-2 py-0.5 rounded-md bg-cinema-850 border border-cinema-700/80 text-[11px] font-medium text-zinc-300">${g}</span>`
+      ).join('');
+
+      const theaterEntries = Object.entries(movie.filteredTheaters)
+        .map(([tid, times]) => ({ theater: getTheaterById(tid), times }))
+        .filter(e => e.theater)
+        .sort((a, b) => {
+          const favDiff = (favoriteTheaterIds.has(b.theater.id) ? 1 : 0) - (favoriteTheaterIds.has(a.theater.id) ? 1 : 0);
+          return favDiff !== 0 ? favDiff : a.theater.name.localeCompare(b.theater.name);
+        });
+
+      const theatersHtml = theaterEntries.map(({ theater, times }) => {
+        const isFav = favoriteTheaterIds.has(theater.id);
+        const pillsHtml = times.map(t =>
+          `<a href="${theater.url}" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-cinema-950 hover:bg-amber-500 hover:text-zinc-950 border border-cinema-700 hover:border-amber-400 text-xs font-semibold text-amber-300 transition tabular-nums">${t}</a>`
+        ).join('');
+
+        return `
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 py-3 border-t border-cinema-800/80 first:border-t-0">
+            <div class="flex items-center gap-2.5">
+              <button onclick="toggleFavorite('${theater.id}')" class="p-1 rounded-lg hover:bg-cinema-800 transition ${isFav ? 'text-amber-400' : 'text-zinc-600 hover:text-zinc-300'}" title="${isFav ? 'Remove from favorites' : 'Add to favorites'}">
+                <svg class="w-4 h-4" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+              </button>
+              <div>
+                <a href="${theater.url}" target="_blank" rel="noopener" class="text-sm font-semibold text-white hover:text-amber-400 transition">${theater.name}</a>
+                <span class="text-xs text-zinc-500 ml-1.5">${theater.city}</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 pl-8 sm:pl-0">
+              ${pillsHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <article class="bg-cinema-900 border border-cinema-800 hover:border-cinema-700 rounded-2xl p-5 sm:p-6 transition shadow-lg">
+          <div class="flex flex-col gap-3">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <h2 class="text-xl font-bold text-white tracking-tight">${movie.title}</h2>
+                <div class="flex flex-wrap items-center gap-2 mt-2">
+                  ${getRatingBadgesHtml(movie.ratings)}
+                </div>
+                <div class="flex flex-wrap items-center gap-2 mt-2">
+                  ${getKijkwijzerBadge(movie.kijkwijzer)}
+                  ${getLanguageBadge(movie.language)}
+                  <span class="text-xs text-zinc-400 font-medium">${movie.duration} min</span>
+                  <span class="text-zinc-700">•</span>
+                  <div class="flex flex-wrap gap-1.5">${genresHtml}</div>
+                </div>
+              </div>
+              ${movie.isKids ? `<span class="px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-[11px] font-bold">🧸 Kids Friendly</span>` : ''}
+            </div>
+            <p class="text-sm text-zinc-400 leading-relaxed max-w-3xl">${movie.synopsis}</p>
+            <div class="mt-2 bg-cinema-950/50 border border-cinema-800/80 rounded-xl px-4 py-1">
+              ${theatersHtml}
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderTheaterCard({ theater, items }) {
+      const isFav = favoriteTheaterIds.has(theater.id);
+      const moviesHtml = items.map(({ movie, times }) => {
+        const pillsHtml = times.map(t =>
+          `<a href="${theater.url}" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-cinema-950 hover:bg-amber-500 hover:text-zinc-950 border border-cinema-700 hover:border-amber-400 text-xs font-semibold text-amber-300 transition tabular-nums">${t}</a>`
+        ).join('');
+
+        return `
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-3 border-t border-cinema-800/80 first:border-t-0">
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-sm font-bold text-white">${movie.title}</span>
+                ${getRatingBadgesHtml(movie.ratings, true)}
+                ${getKijkwijzerBadge(movie.kijkwijzer)}
+                ${getLanguageBadge(movie.language)}
+              </div>
+              <p class="text-xs text-zinc-500 mt-0.5">${movie.duration} min · ${movie.genres.join(', ')}</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              ${pillsHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <article class="bg-cinema-900 border border-cinema-800 hover:border-cinema-700 rounded-2xl p-5 sm:p-6 transition shadow-lg">
+          <div class="flex items-start justify-between gap-3 mb-4">
+            <div class="flex items-center gap-3">
+              <button onclick="toggleFavorite('${theater.id}')" class="p-2 rounded-xl bg-cinema-950 border border-cinema-700 hover:border-amber-400 transition ${isFav ? 'text-amber-400' : 'text-zinc-500 hover:text-zinc-200'}" title="${isFav ? 'Remove from favorites' : 'Add to favorites'}">
+                <svg class="w-5 h-5" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+              </button>
+              <div>
+                <h2 class="text-lg font-bold text-white">${theater.name}</h2>
+                <p class="text-xs text-zinc-400">${theater.city}</p>
+              </div>
+            </div>
+            <a href="${theater.url}" target="_blank" rel="noopener" class="text-xs font-semibold text-amber-400 hover:text-amber-300 flex items-center gap-1 shrink-0">
+              filmladder.nl
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>
+          <div class="bg-cinema-950/50 border border-cinema-800/80 rounded-xl px-4 py-1">
+            ${moviesHtml}
+          </div>
+        </article>
+      `;
+    }
+
+    function render() {
+      updateControlStyles();
+
+      const filteredMovies = getFilteredMovies();
+      const container = document.getElementById('contentContainer');
+      const emptyState = document.getElementById('emptyState');
+      const summary = document.getElementById('resultSummary');
+      const notice = document.getElementById('activeFilterNotice');
+      const noticeText = document.getElementById('activeFilterText');
+
+      // Active filter hint
+      const activeHints = [];
+      if (state.kidsOnly) activeHints.push('Kids Movies Only');
+      if (state.language !== 'ALL') activeHints.push(state.language === 'NL' ? 'NL Dubbed' : 'OV Subtitled');
+      if (state.favsOnly) activeHints.push(`Favorite Theaters (${favoriteTheaterIds.size})`);
+      if (state.search.trim()) activeHints.push(`"${state.search.trim()}"`);
+
+      if (activeHints.length > 0) {
+        notice.classList.remove('hidden');
+        noticeText.textContent = `Active filters: ${activeHints.join(' · ')}`;
+      } else {
+        notice.classList.add('hidden');
+      }
+
+      if (filteredMovies.length === 0) {
+        container.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        summary.textContent = 'Showing 0 results';
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+
+      if (state.view === 'movie') {
+        summary.textContent = `Showing ${filteredMovies.length} movie${filteredMovies.length === 1 ? '' : 's'}`;
+        container.innerHTML = filteredMovies.map(renderMovieCard).join('');
+      } else {
+        // Group by theater
+        const theaterMap = new Map();
+        filteredMovies.forEach(movie => {
+          Object.entries(movie.filteredTheaters).forEach(([tid, times]) => {
+            const theater = getTheaterById(tid);
+            if (!theater) return;
+            if (!theaterMap.has(tid)) theaterMap.set(tid, { theater, items: [] });
+            theaterMap.get(tid).items.push({ movie, times });
+          });
+        });
+
+        const grouped = [...theaterMap.values()].sort((a, b) => {
+          const favDiff = (favoriteTheaterIds.has(b.theater.id) ? 1 : 0) - (favoriteTheaterIds.has(a.theater.id) ? 1 : 0);
+          return favDiff !== 0 ? favDiff : a.theater.name.localeCompare(b.theater.name);
+        });
+
+        summary.textContent = `Showing ${grouped.length} theater${grouped.length === 1 ? '' : 's'}`;
+        container.innerHTML = grouped.map(renderTheaterCard).join('');
+      }
+    }
+
+    // =========================================================================
+    // INTERACTIONS
+    // =========================================================================
+    function toggleKidsFilter() {
+      state.kidsOnly = !state.kidsOnly;
+      render();
+    }
+
+    function toggleFavFilter() {
+      state.favsOnly = !state.favsOnly;
+      render();
+    }
+
+    function toggleFavorite(theaterId) {
+      const theater = getTheaterById(theaterId);
+      if (favoriteTheaterIds.has(theaterId)) {
+        favoriteTheaterIds.delete(theaterId);
+        showToast(`Removed ${theater ? theater.name : 'theater'} from favorites`);
+      } else {
+        favoriteTheaterIds.add(theaterId);
+        showToast(`Added ${theater ? theater.name : 'theater'} to favorites`);
+      }
+      saveFavorites();
+      render();
+      if (!document.getElementById('theaterModal').classList.contains('hidden')) {
+        renderTheaterModalList();
+      }
+    }
+
+    function clearSearch() {
+      state.search = '';
+      document.getElementById('searchInput').value = '';
+      render();
+    }
+
+    function resetAllFilters() {
+      state.search = '';
+      state.kidsOnly = false;
+      state.language = 'ALL';
+      state.favsOnly = false;
+      document.getElementById('searchInput').value = '';
+      render();
+    }
+
+    // =========================================================================
+    // THEATER MANAGER MODAL
+    // =========================================================================
+    function openTheaterModal() {
+      document.getElementById('theaterModal').classList.remove('hidden');
+      document.getElementById('theaterSearchInput').value = '';
+      renderTheaterModalList();
+    }
+
+    function closeTheaterModal() {
+      document.getElementById('theaterModal').classList.add('hidden');
+    }
+
+    function renderTheaterModalList() {
+      const q = document.getElementById('theaterSearchInput').value.trim().toLowerCase();
+      const filtered = theaters.filter(t =>
+        !q || t.name.toLowerCase().includes(q) || t.city.toLowerCase().includes(q)
+      );
+
+      document.getElementById('theaterModalList').innerHTML = filtered.map(t => {
+        const isFav = favoriteTheaterIds.has(t.id);
+        return `
+          <button onclick="toggleFavorite('${t.id}')" class="flex items-center justify-between gap-3 p-3.5 rounded-xl border text-left transition ${
+            isFav
+              ? 'bg-amber-500/15 border-amber-400/60 text-white'
+              : 'bg-cinema-950/60 border-cinema-800 hover:border-cinema-600 text-zinc-300'
+          }">
+            <div>
+              <div class="text-sm font-bold leading-snug">${t.name}</div>
+              <div class="text-xs ${isFav ? 'text-amber-300/80' : 'text-zinc-500'}">${t.city}</div>
+            </div>
+            <span class="shrink-0 ${isFav ? 'text-amber-400' : 'text-zinc-600'}">
+              <svg class="w-5 h-5" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+            </span>
+          </button>
+        `;
+      }).join('');
+
+      document.getElementById('modalFavSummary').textContent = `${favoriteTheaterIds.size} of ${theaters.length} theaters favorited`;
+    }
+
+    function selectAllTheaters() {
+      theaters.forEach(t => favoriteTheaterIds.add(t.id));
+      saveFavorites();
+      renderTheaterModalList();
+      render();
+      showToast('All theaters added to favorites');
+    }
+
+    function clearAllTheaters() {
+      favoriteTheaterIds.clear();
+      saveFavorites();
+      renderTheaterModalList();
+      render();
+      showToast('Cleared favorite theaters');
+    }
+
+    // =========================================================================
+    // DATA / JSON IMPORT MODAL
+    // =========================================================================
+    function openDataModal() {
+      document.getElementById('importError').classList.add('hidden');
+      document.getElementById('dataModal').classList.remove('hidden');
+    }
+
+    function closeDataModal() {
+      document.getElementById('dataModal').classList.add('hidden');
+    }
+
+    function copySampleJson() {
+      const payload = JSON.stringify({ theaters: DEFAULT_THEATERS.slice(0, 2), movies: DEFAULT_MOVIES.slice(0, 1) }, null, 2);
+      const ta = document.getElementById('jsonImportInput');
+      ta.value = payload;
+      ta.select();
+      document.execCommand('copy');
+      showToast('Sample JSON schema copied!');
+    }
+
+    function importJsonSchedule() {
+      const raw = document.getElementById('jsonImportInput').value.trim();
+      const errEl = document.getElementById('importError');
+      errEl.classList.add('hidden');
+
+      if (!raw) {
+        errEl.textContent = 'Please paste a JSON object containing "theaters" and "movies" arrays.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      try {
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed.theaters) || !Array.isArray(parsed.movies)) {
+          throw new Error('JSON must have "theaters" and "movies" arrays.');
+        }
+        theaters = parsed.theaters;
+        movies = parsed.movies;
+        safeStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(parsed));
+        closeDataModal();
+        render();
+        showToast('Custom schedule imported!');
+      } catch (err) {
+        errEl.textContent = 'Invalid JSON: ' + err.message;
+        errEl.classList.remove('hidden');
+      }
+    }
+
+    function resetToDefaultData() {
+      safeStorage.removeItem(STORAGE_KEY_DATA);
+      theaters = [...DEFAULT_THEATERS];
+      movies = [...DEFAULT_MOVIES];
+      closeDataModal();
+      render();
+      showToast('Restored default sample schedule');
+    }
+
+    // =========================================================================
+    // INIT
+    // =========================================================================
+    async function tryLoadLiveSchedule() {
+      // Only fetch ./schedule.json when hosted over http/https (e.g. GitHub Pages)
+      if (!location.protocol.startsWith('http')) return;
+      try {
+        const res = await fetch('./schedule.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) return;
+        const parsed = await res.json();
+        if (Array.isArray(parsed.theaters) && Array.isArray(parsed.movies) && parsed.movies.length > 0) {
+          theaters = parsed.theaters;
+          movies = parsed.movies;
+          render();
+          showToast('Loaded latest daily schedule!');
+        }
+      } catch (e) {
+        // Silently fall back to built-in or previously imported schedule
+      }
+    }
+
+    function init() {
+      loadPersistedState();
+      document.getElementById('currentDateLabel').textContent = formatDateLabel();
+
+      // Search input
+      document.getElementById('searchInput').addEventListener('input', e => {
+        state.search = e.target.value;
+        render();
+      });
+
+      // Theater modal search
+      document.getElementById('theaterSearchInput').addEventListener('input', renderTheaterModalList);
+
+      // Date buttons
+      document.querySelectorAll('.date-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.date = btn.dataset.date;
+          render();
+        });
+      });
+
+      // Language buttons
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.language = btn.dataset.lang;
+          render();
+        });
+      });
+
+      // View buttons
+      document.querySelectorAll('.view-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.view = btn.dataset.view;
+          render();
+        });
+      });
+
+      // Sort dropdown
+      document.getElementById('sortSelect').addEventListener('change', e => {
+        state.sortBy = e.target.value;
+        render();
+      });
+
+      render();
+      tryLoadLiveSchedule();
+    }
+
+    init();
+  </script>
+</body>
+</html>
