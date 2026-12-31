@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:40:54.642160Z",
+  "updatedAt": "2026-12-31T05:41:01.696275Z",
   "theaters": [
     {
       "id": "pathe-arena",
@@ -125,6 +125,13 @@
             "20:15"
           ],
           "day": "2027-01-04"
+        },
+        {
+          "theaterId": "pathe-arena",
+          "times": [
+            "20:15"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -145,14 +152,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:15",
-            "14:20"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -203,13 +202,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "10:30",
-            "13:40",
-            "14:40"
+            "14:40",
+            "16:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -265,6 +263,13 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "pathe-noord",
+          "times": [
+            "13:40"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "pathe-tuschinski",
           "times": [
             "12:10"
@@ -286,13 +291,11 @@
           "day": "2027-01-03"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-tuschinski",
           "times": [
-            "10:20",
-            "12:05",
-            "15:40"
+            "15:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -313,7 +316,6 @@
         {
           "theaterId": "pathe-de-munt",
           "times": [
-            "10:40",
             "13:05",
             "17:20"
           ],
@@ -331,24 +333,18 @@
         {
           "theaterId": "pathe-de-munt",
           "times": [
-            "11:10"
+            "11:10",
+            "13:00"
           ],
           "day": "2027-01-04"
         },
         {
-          "theaterId": "filmhallen",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "11:45"
+            "13:20",
+            "15:45"
           ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "08:30",
-            "16:10"
-          ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "vue-hilversum",
@@ -380,13 +376,11 @@
           "day": "2027-01-03"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "vue-hilversum",
           "times": [
-            "10:40",
-            "12:40",
-            "16:10"
+            "14:50"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -437,6 +431,15 @@
             "15:10"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "10:50",
+            "13:40",
+            "15:30"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -457,13 +460,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "10:00"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -509,11 +505,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "11:45"
+            "13:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -544,12 +540,11 @@
           "day": "2027-01-03"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-noord",
           "times": [
-            "09:55",
-            "12:00"
+            "13:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -590,11 +585,11 @@
           "day": "2027-01-04"
         },
         {
-          "theaterId": "vue-hilversum",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "10:00"
+            "13:50"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "vue-hilversum",
@@ -611,11 +606,11 @@
           "day": "2027-01-02"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "vue-hilversum",
           "times": [
-            "10:40"
+            "12:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -645,6 +640,13 @@
             "10:50"
           ],
           "day": "2027-01-03"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "13:10"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -665,21 +667,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:40",
-            "12:00",
-            "13:10",
-            "15:30",
-            "16:40",
-            "18:15",
-            "19:00",
-            "20:10",
-            "21:45"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -755,17 +742,18 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "10:50",
-            "13:00",
-            "16:30",
-            "17:40",
-            "18:00",
-            "20:00",
+            "12:00",
+            "13:15",
+            "15:30",
+            "16:45",
+            "18:20",
+            "19:00",
+            "20:15",
             "21:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -843,16 +831,16 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-tuschinski",
+          "theaterId": "pathe-noord",
           "times": [
-            "09:50",
-            "11:30",
-            "14:15",
-            "16:40",
-            "17:50",
-            "19:45"
+            "11:10",
+            "13:00",
+            "16:30",
+            "17:30",
+            "20:00",
+            "20:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-tuschinski",
@@ -908,16 +896,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-tuschinski",
           "times": [
-            "10:10",
-            "15:25",
-            "16:15",
-            "17:15",
-            "19:45",
-            "20:50"
+            "10:45",
+            "15:45",
+            "19:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -985,19 +970,15 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "vue-hilversum",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "08:20",
-            "12:00",
-            "13:40",
-            "15:50",
-            "17:10",
-            "18:40",
-            "19:20",
-            "20:30",
-            "21:30"
+            "12:10",
+            "13:00",
+            "15:30",
+            "16:30",
+            "20:20"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "vue-hilversum",
@@ -1011,7 +992,6 @@
         {
           "theaterId": "vue-hilversum",
           "times": [
-            "09:30",
             "11:30",
             "12:15",
             "14:00",
@@ -1072,15 +1052,15 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "vue-hilversum",
           "times": [
-            "11:30",
             "13:30",
-            "15:50",
-            "18:00",
-            "20:20"
+            "16:00",
+            "17:00",
+            "19:20",
+            "20:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -1144,6 +1124,17 @@
             "19:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "12:00",
+            "14:00",
+            "15:40",
+            "17:00",
+            "19:30"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -1158,20 +1149,12 @@
       "language": "OV",
       "duration": "",
       "ratings": {
-        "imdb": 7.1,
+        "imdb": 7.0,
         "rt": null,
         "metacritic": null,
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:00",
-            "11:20"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -1218,21 +1201,20 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "10:10",
-            "12:00",
-            "14:10",
-            "16:00"
+            "10:30",
+            "12:50"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
           "times": [
             "10:00",
             "12:15",
-            "14:00"
+            "14:00",
+            "15:30"
           ],
           "day": "2026-12-31"
         },
@@ -1281,14 +1263,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-noord",
           "times": [
-            "10:00",
-            "10:45",
-            "13:10",
-            "14:50"
+            "11:00",
+            "13:00",
+            "15:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -1345,11 +1326,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhallen",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "14:30"
+            "11:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhallen",
@@ -1383,13 +1364,6 @@
         {
           "theaterId": "eye",
           "times": [
-            "11:00"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
             "10:45"
           ],
           "day": "2026-12-31"
@@ -1416,11 +1390,11 @@
           "day": "2027-01-03"
         },
         {
-          "theaterId": "rialto-de-pijp",
+          "theaterId": "eye",
           "times": [
-            "11:45"
+            "15:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "rialto-de-pijp",
@@ -1465,18 +1439,17 @@
           "day": "2027-01-03"
         },
         {
-          "theaterId": "vue-hilversum",
+          "theaterId": "filmhuis-bussum",
           "times": [
-            "08:10",
-            "11:00",
-            "11:50"
+            "15:35"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "vue-hilversum",
           "times": [
             "08:10",
+            "10:15",
             "11:20",
             "16:00"
           ],
@@ -1524,11 +1497,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmtheater-hilversum",
+          "theaterId": "vue-hilversum",
           "times": [
-            "10:30"
+            "12:50"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -1552,6 +1525,13 @@
             "12:30"
           ],
           "day": "2027-01-03"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "15:15"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -1579,15 +1559,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:50",
-            "12:10",
-            "15:10"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -1643,13 +1614,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "12:00",
-            "14:30",
-            "18:20"
+            "10:30",
+            "15:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -1700,12 +1670,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-tuschinski",
+          "theaterId": "pathe-noord",
           "times": [
-            "10:30",
-            "15:50"
+            "16:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-tuschinski",
@@ -1739,14 +1708,6 @@
         {
           "theaterId": "pathe-de-munt",
           "times": [
-            "10:30",
-            "12:45"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
             "10:00",
             "13:10"
           ],
@@ -1764,7 +1725,7 @@
         {
           "theaterId": "pathe-de-munt",
           "times": [
-            "11:00",
+            "10:30",
             "13:50",
             "15:00"
           ],
@@ -1784,24 +1745,23 @@
           "theaterId": "pathe-de-munt",
           "times": [
             "12:50",
-            "15:50"
+            "15:45"
           ],
           "day": "2027-01-04"
         },
         {
           "theaterId": "pathe-de-munt",
           "times": [
-            "15:50"
+            "15:45"
           ],
           "day": "2027-01-05"
         },
         {
-          "theaterId": "vue-hilversum",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "08:30",
-            "15:30"
+            "16:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "vue-hilversum",
@@ -1815,6 +1775,7 @@
           "theaterId": "vue-hilversum",
           "times": [
             "09:35",
+            "13:40",
             "15:40"
           ],
           "day": "2027-01-01"
@@ -1852,13 +1813,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "vue-hilversum",
           "times": [
-            "10:50",
-            "13:00",
-            "15:30"
+            "16:20"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -1911,6 +1870,15 @@
             "16:20"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "11:10",
+            "13:30",
+            "15:30"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -1936,22 +1904,7 @@
           "times": [
             "17:20"
           ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "17:20"
-          ],
           "day": "2027-01-02"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "10:00",
-            "17:20"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "pathe-noord",
@@ -1961,17 +1914,16 @@
           "day": "2027-01-02"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-tuschinski",
           "times": [
-            "11:20",
-            "14:15",
-            "16:45"
+            "17:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
           "times": [
+            "12:40",
             "14:40"
           ],
           "day": "2026-12-31"
@@ -2021,13 +1973,6 @@
           "times": [
             "12:00"
           ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "12:00"
-          ],
           "day": "2027-01-01"
         },
         {
@@ -2036,13 +1981,6 @@
             "12:00"
           ],
           "day": "2027-01-03"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "18:15"
-          ],
-          "day": "2026-12-30"
         }
       ]
     },
@@ -2063,16 +2001,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "13:30",
-            "15:15",
-            "17:00",
-            "20:30"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -2128,15 +2056,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "10:40",
-            "14:20",
-            "16:10",
-            "20:45",
-            "21:30"
+            "12:45",
+            "16:15",
+            "19:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -2204,15 +2130,15 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-tuschinski",
+          "theaterId": "pathe-noord",
           "times": [
-            "10:40",
-            "13:20",
-            "15:20",
-            "20:20",
-            "21:10"
+            "13:00",
+            "13:50",
+            "17:40",
+            "19:30",
+            "21:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-tuschinski",
@@ -2275,17 +2201,15 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-tuschinski",
           "times": [
-            "10:30",
-            "11:50",
-            "15:10",
-            "18:40",
-            "18:50",
-            "20:10",
-            "21:10"
+            "09:50",
+            "12:00",
+            "14:00",
+            "17:20",
+            "20:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -2342,7 +2266,6 @@
           "theaterId": "pathe-de-munt",
           "times": [
             "11:20",
-            "12:30",
             "13:40",
             "14:40",
             "16:20",
@@ -2357,7 +2280,6 @@
           "theaterId": "pathe-de-munt",
           "times": [
             "11:20",
-            "12:30",
             "13:40",
             "14:40",
             "17:00",
@@ -2368,14 +2290,16 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhallen",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "12:15",
-            "15:30",
-            "18:15",
-            "21:00"
+            "12:45",
+            "13:40",
+            "16:00",
+            "17:00",
+            "18:35",
+            "20:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhallen",
@@ -2428,12 +2352,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "eye",
+          "theaterId": "filmhallen",
           "times": [
-            "16:30",
-            "20:15"
+            "12:15",
+            "15:30",
+            "20:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "eye",
@@ -2485,12 +2410,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "the-movies",
+          "theaterId": "eye",
           "times": [
-            "15:30",
-            "21:00"
+            "17:00",
+            "20:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "the-movies",
@@ -2528,13 +2453,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "lab111",
+          "theaterId": "the-movies",
           "times": [
-            "10:20",
-            "18:35",
-            "20:50"
+            "21:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "lab111",
@@ -2587,12 +2510,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kriterion",
+          "theaterId": "lab111",
           "times": [
-            "15:00",
-            "21:00"
+            "10:30",
+            "15:55",
+            "20:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kriterion",
@@ -2630,15 +2554,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "vue-hilversum",
+          "theaterId": "kriterion",
           "times": [
-            "08:10",
-            "11:30",
-            "15:00",
-            "18:10",
-            "20:00"
+            "18:05"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "vue-hilversum",
@@ -2701,12 +2621,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmtheater-hilversum",
+          "theaterId": "vue-hilversum",
           "times": [
-            "16:00",
-            "20:30"
+            "13:10",
+            "17:40",
+            "19:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -2753,14 +2674,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "filmtheater-hilversum",
           "times": [
-            "10:50",
-            "14:10",
-            "17:40",
-            "21:00"
+            "20:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -2815,6 +2733,15 @@
             "19:40"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "12:00",
+            "15:30",
+            "19:40"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -2835,15 +2762,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "10:15",
-            "15:30",
-            "19:50"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -2898,12 +2816,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "19:20",
-            "21:20"
+            "15:30",
+            "18:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -2954,19 +2872,17 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-noord",
           "times": [
-            "10:50",
-            "13:40",
-            "18:30"
+            "16:30",
+            "18:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
           "times": [
-            "10:50",
-            "12:35"
+            "10:50"
           ],
           "day": "2026-12-31"
         },
@@ -3013,37 +2929,9 @@
         {
           "theaterId": "vue-hilversum",
           "times": [
-            "08:50"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "09:00"
-          ],
-          "day": "2026-12-31"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "17:20"
-          ],
-          "day": "2027-01-01"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
             "11:10"
           ],
           "day": "2027-01-02"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "21:20"
-          ],
-          "day": "2026-12-30"
         }
       ]
     },
@@ -3070,6 +2958,13 @@
             "18:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "pathe-arena",
+          "times": [
+            "10:50"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -3122,11 +3017,11 @@
           "day": "2027-01-03"
         },
         {
-          "theaterId": "vue-hilversum",
+          "theaterId": "rialto-de-pijp",
           "times": [
-            "22:10"
+            "21:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "vue-hilversum",
@@ -3148,6 +3043,13 @@
             "13:20"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "vue-hilversum",
+          "times": [
+            "20:10"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -3194,6 +3096,13 @@
             "20:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "20:30"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -3214,16 +3123,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:15",
-            "11:15",
-            "13:15",
-            "15:15"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -3279,13 +3178,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "10:00",
-            "12:40",
-            "14:50"
+            "10:30",
+            "15:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -3336,13 +3234,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-noord",
           "times": [
-            "09:55",
-            "11:40",
-            "13:45"
+            "14:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -3395,16 +3291,16 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "vue-hilversum",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "11:10",
-            "15:10"
+            "15:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "vue-hilversum",
           "times": [
+            "08:05",
             "12:00",
             "15:20"
           ],
@@ -3450,13 +3346,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "vue-hilversum",
           "times": [
-            "10:40",
-            "12:50",
-            "16:00"
+            "14:10"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -3506,6 +3400,14 @@
             "15:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "11:00",
+            "13:20"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -3526,21 +3428,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:20",
-            "10:20",
-            "11:35",
-            "13:00",
-            "16:40",
-            "18:30",
-            "19:30",
-            "22:30",
-            "22:35"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -3623,17 +3510,17 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "10:20",
-            "13:20",
-            "14:30",
-            "16:10",
+            "10:45",
+            "12:00",
+            "15:00",
+            "16:30",
             "18:00",
-            "19:00",
-            "21:45"
+            "19:15",
+            "20:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -3707,16 +3594,15 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-noord",
           "times": [
-            "10:00",
-            "14:00",
-            "15:00",
-            "15:45",
-            "21:00",
-            "22:00"
+            "11:00",
+            "16:20",
+            "18:00",
+            "19:00",
+            "21:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -3789,16 +3675,15 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "vue-hilversum",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "08:30",
-            "12:50",
-            "14:30",
-            "17:30",
-            "18:30",
-            "21:40"
+            "12:20",
+            "13:30",
+            "15:20",
+            "18:15",
+            "20:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "vue-hilversum",
@@ -3866,14 +3751,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "vue-hilversum",
           "times": [
-            "13:10",
-            "15:00",
-            "18:30",
-            "21:40"
+            "13:00",
+            "16:40",
+            "20:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -3934,6 +3818,17 @@
             "20:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "11:00",
+            "13:50",
+            "16:20",
+            "18:00",
+            "20:30"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -3954,14 +3849,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "20:00",
-            "21:15"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -4009,11 +3896,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "19:45"
+            "10:30",
+            "19:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -4044,11 +3932,18 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "pathe-noord",
+          "times": [
+            "17:30"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "kinepolis-almere",
           "times": [
-            "19:40"
+            "13:30"
           ],
-          "day": "2026-12-30"
+          "day": "2026-12-31"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -4083,14 +3978,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "17:45",
-            "20:15"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -4140,13 +4027,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "10:00",
-            "16:20",
-            "18:50"
+            "10:30",
+            "13:30",
+            "17:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -4199,12 +4086,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-noord",
           "times": [
-            "16:40",
-            "19:10"
+            "19:10",
+            "21:10"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -4243,7 +4130,6 @@
           "theaterId": "pathe-de-munt",
           "times": [
             "11:00",
-            "15:45",
             "18:10",
             "21:20"
           ],
@@ -4253,19 +4139,21 @@
           "theaterId": "pathe-de-munt",
           "times": [
             "11:00",
-            "15:45",
             "18:10",
             "21:20"
           ],
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "pathe-de-munt",
           "times": [
+            "11:30",
+            "14:45",
             "17:00",
-            "21:20"
+            "18:10",
+            "21:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -4303,6 +4191,13 @@
             "20:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "20:30"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -4323,14 +4218,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:10",
-            "13:00"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -4378,12 +4265,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "13:50",
-            "16:00"
+            "14:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -4412,13 +4298,6 @@
             "13:30"
           ],
           "day": "2027-01-03"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "12:20"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "vue-hilversum",
@@ -4464,11 +4343,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "vue-hilversum",
           "times": [
-            "13:50"
+            "15:10"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -4497,6 +4376,13 @@
             "10:50"
           ],
           "day": "2027-01-03"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "11:20"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -4517,16 +4403,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "15:20",
-            "17:40",
-            "19:10",
-            "22:30"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -4588,14 +4464,14 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "12:30",
+            "10:30",
             "17:00",
-            "19:50",
+            "19:15",
             "22:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -4656,12 +4532,14 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-noord",
           "times": [
-            "19:00",
-            "22:15"
+            "11:10",
+            "17:10",
+            "18:40",
+            "21:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -4711,11 +4589,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "19:20"
+            "11:15",
+            "16:45",
+            "19:10"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -4763,6 +4643,14 @@
             "20:40"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "18:10",
+            "20:40"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -4783,14 +4671,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "11:10",
-            "16:50"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -4840,12 +4720,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "10:40",
-            "17:20"
+            "12:30",
+            "17:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -4860,13 +4740,6 @@
             "18:40"
           ],
           "day": "2027-01-02"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "16:30"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -4906,11 +4779,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhallen",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "11:45"
+            "11:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhallen",
@@ -4955,14 +4828,6 @@
         {
           "theaterId": "pathe-arena",
           "times": [
-            "09:20",
-            "12:50"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
             "09:00",
             "12:45"
           ],
@@ -4998,11 +4863,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "10:00"
+            "12:50"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -5028,13 +4893,6 @@
         {
           "theaterId": "pathe-tuschinski",
           "times": [
-            "13:35"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
             "13:00"
           ],
           "day": "2026-12-31"
@@ -5045,13 +4903,6 @@
             "12:40"
           ],
           "day": "2027-01-02"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "14:30"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -5086,13 +4937,6 @@
         {
           "theaterId": "vue-hilversum",
           "times": [
-            "13:20"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
             "13:10"
           ],
           "day": "2026-12-31"
@@ -5100,7 +4944,7 @@
         {
           "theaterId": "vue-hilversum",
           "times": [
-            "13:40"
+            "10:10"
           ],
           "day": "2027-01-01"
         },
@@ -5117,13 +4961,6 @@
             "10:50"
           ],
           "day": "2027-01-03"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "11:00"
-          ],
-          "day": "2026-12-30"
         }
       ]
     },
@@ -5138,23 +4975,12 @@
       "language": "OV",
       "duration": "",
       "ratings": {
-        "imdb": 7.4,
+        "imdb": 7.3,
         "rt": null,
         "metacritic": null,
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "09:15",
-            "12:20",
-            "15:50",
-            "19:30",
-            "22:00"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-arena",
           "times": [
@@ -5213,15 +5039,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "10:00",
-            "12:30",
-            "15:30",
-            "19:40",
-            "21:00"
+            "12:15",
+            "15:50",
+            "20:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -5278,13 +5102,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-tuschinski",
+          "theaterId": "pathe-noord",
           "times": [
-            "10:00",
-            "15:30",
-            "20:40"
+            "13:00",
+            "16:15",
+            "19:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-tuschinski",
@@ -5338,13 +5162,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-tuschinski",
           "times": [
-            "13:30",
-            "17:00",
-            "20:30"
+            "09:55",
+            "15:20"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -5385,7 +5208,6 @@
           "theaterId": "pathe-de-munt",
           "times": [
             "12:15",
-            "16:10",
             "19:40"
           ],
           "day": "2027-01-04"
@@ -5400,11 +5222,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhallen",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "21:00"
+            "11:40",
+            "14:20",
+            "20:10"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhallen",
@@ -5426,14 +5250,6 @@
             "11:00"
           ],
           "day": "2027-01-03"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
-            "11:40",
-            "20:40"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "vue-hilversum",
@@ -5484,12 +5300,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "vue-hilversum",
           "times": [
-            "15:10",
-            "20:40"
+            "12:40",
+            "16:30",
+            "19:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kinepolis-almere",
@@ -5536,6 +5353,14 @@
             "19:40"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "16:30",
+            "19:20"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -5659,6 +5484,13 @@
             "18:20"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "pathe-tuschinski",
+          "times": [
+            "20:00"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -5684,21 +5516,7 @@
           "times": [
             "23:00"
           ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "pathe-arena",
-          "times": [
-            "23:00"
-          ],
           "day": "2027-01-02"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "21:50"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "pathe-noord",
@@ -5739,11 +5557,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-noord",
           "times": [
-            "22:10"
+            "21:50"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -5782,6 +5600,15 @@
             "21:55"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "pathe-de-munt",
+          "times": [
+            "11:00",
+            "17:45",
+            "21:45"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -5796,7 +5623,7 @@
       "language": "OV",
       "duration": "",
       "ratings": {
-        "imdb": 6.4,
+        "imdb": 6.3,
         "rt": null,
         "metacritic": null,
         "moviemeter": null
@@ -5838,11 +5665,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "22:10"
+            "21:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -5873,11 +5700,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-noord",
           "times": [
-            "22:05"
+            "21:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -5909,11 +5736,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kinepolis-almere",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "21:40"
+            "11:50"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         }
       ]
     },
@@ -5928,7 +5755,7 @@
       "language": "OV",
       "duration": "",
       "ratings": {
-        "imdb": 7.6,
+        "imdb": 7.5,
         "rt": null,
         "metacritic": null,
         "moviemeter": null
@@ -5966,11 +5793,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-noord",
+          "theaterId": "pathe-arena",
           "times": [
-            "15:30"
+            "12:30",
+            "17:45",
+            "21:30"
           ],
-          "day": "2026-12-31"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-noord",
@@ -6011,6 +5840,13 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "pathe-noord",
+          "times": [
+            "20:40"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "pathe-de-munt",
           "times": [
             "12:15",
@@ -6022,6 +5858,7 @@
         {
           "theaterId": "pathe-de-munt",
           "times": [
+            "10:50",
             "16:25",
             "22:50",
             "23:00"
@@ -6041,6 +5878,8 @@
           "theaterId": "pathe-de-munt",
           "times": [
             "11:00",
+            "15:30",
+            "16:50",
             "21:20"
           ],
           "day": "2027-01-04"
@@ -6049,9 +5888,19 @@
           "theaterId": "pathe-de-munt",
           "times": [
             "11:00",
+            "15:30",
             "21:20"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "pathe-de-munt",
+          "times": [
+            "11:00",
+            "13:55",
+            "17:15"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhallen",
@@ -6087,6 +5936,13 @@
             "21:15"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmhallen",
+          "times": [
+            "21:45"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "eye",
@@ -6138,8 +5994,16 @@
           "day": "2027-01-03"
         },
         {
+          "theaterId": "kriterion",
+          "times": [
+            "21:00"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "vue-hilversum",
           "times": [
+            "17:20",
             "22:15"
           ],
           "day": "2027-01-01"
@@ -6173,6 +6037,14 @@
             "21:00"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "vue-hilversum",
+          "times": [
+            "17:30",
+            "21:10"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -6230,6 +6102,14 @@
             "20:10"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kinepolis-almere",
+          "times": [
+            "17:40",
+            "20:20"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -6291,20 +6171,12 @@
       "language": "OV",
       "duration": "",
       "ratings": {
-        "imdb": 3.9,
+        "imdb": 4.0,
         "rt": null,
         "metacritic": null,
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-noord",
-          "times": [
-            "13:00",
-            "19:20"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-noord",
           "times": [
@@ -6348,6 +6220,13 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "pathe-noord",
+          "times": [
+            "17:20"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "pathe-de-munt",
           "times": [
             "17:55"
@@ -6371,13 +6250,6 @@
         {
           "theaterId": "vue-hilversum",
           "times": [
-            "17:20"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "vue-hilversum",
-          "times": [
             "13:20"
           ],
           "day": "2026-12-31"
@@ -6388,13 +6260,6 @@
             "17:30"
           ],
           "day": "2027-01-02"
-        },
-        {
-          "theaterId": "kinepolis-almere",
-          "times": [
-            "19:00"
-          ],
-          "day": "2026-12-30"
         }
       ]
     },
@@ -6418,13 +6283,6 @@
         {
           "theaterId": "pathe-noord",
           "times": [
-            "10:00"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "pathe-noord",
-          "times": [
             "10:05"
           ],
           "day": "2027-01-02"
@@ -6437,11 +6295,11 @@
           "day": "2027-01-03"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-noord",
           "times": [
-            "09:55"
+            "11:25"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
@@ -6470,6 +6328,13 @@
             "09:55"
           ],
           "day": "2027-01-03"
+        },
+        {
+          "theaterId": "pathe-de-munt",
+          "times": [
+            "11:15"
+          ],
+          "day": "2027-01-04"
         }
       ]
     },
@@ -6500,13 +6365,6 @@
         {
           "theaterId": "filmhallen",
           "times": [
-            "16:00"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
             "13:00",
             "21:00"
           ],
@@ -6545,6 +6403,14 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "filmhallen",
+          "times": [
+            "13:00",
+            "21:00"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "eye",
           "times": [
             "15:15"
@@ -6557,13 +6423,6 @@
             "12:30"
           ],
           "day": "2027-01-02"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "15:30"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "rialto-de-pijp",
@@ -6594,11 +6453,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "the-movies",
+          "theaterId": "rialto-de-pijp",
           "times": [
-            "13:45"
+            "21:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "the-movies",
@@ -6643,11 +6502,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "lab111",
+          "theaterId": "the-movies",
           "times": [
-            "21:00"
+            "16:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "lab111",
@@ -6678,11 +6537,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kriterion",
+          "theaterId": "lab111",
           "times": [
-            "16:00"
+            "18:20"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kriterion",
@@ -6713,11 +6572,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhuis-bussum",
+          "theaterId": "kriterion",
           "times": [
-            "20:25"
+            "21:20"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -6739,13 +6598,6 @@
             "15:15"
           ],
           "day": "2027-01-05"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "15:15"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -6788,6 +6640,55 @@
             "20:40"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "13:45"
+          ],
+          "day": "2027-01-06"
+        }
+      ]
+    },
+    {
+      "id": "la-bola-negra",
+      "title": "La Bola Negra",
+      "genres": [
+        "Feature"
+      ],
+      "ageRating": "12",
+      "isKids": false,
+      "language": "OV",
+      "duration": "",
+      "ratings": {
+        "imdb": 8.0,
+        "rt": null,
+        "metacritic": null,
+        "moviemeter": null
+      },
+      "showtimes": [
+        {
+          "theaterId": "pathe-noord",
+          "times": [
+            "19:30"
+          ],
+          "day": "2027-01-06"
+        },
+        {
+          "theaterId": "pathe-de-munt",
+          "times": [
+            "19:20",
+            "19:30",
+            "19:40"
+          ],
+          "day": "2027-01-06"
+        },
+        {
+          "theaterId": "rialto-de-pijp",
+          "times": [
+            "19:15"
+          ],
+          "day": "2027-01-01"
         }
       ]
     },
@@ -6841,13 +6742,6 @@
           "times": [
             "11:00"
           ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "11:00"
-          ],
           "day": "2027-01-02"
         },
         {
@@ -6870,6 +6764,13 @@
             "11:00"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmhallen",
+          "times": [
+            "11:00"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -6896,14 +6797,6 @@
             "19:00"
           ],
           "day": "2027-01-04"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "14:00",
-            "19:00"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "filmhallen",
@@ -6952,12 +6845,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "the-movies",
+          "theaterId": "filmhallen",
           "times": [
             "11:00",
-            "19:00"
+            "21:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "the-movies",
@@ -6999,11 +6892,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmtheater-hilversum",
+          "theaterId": "the-movies",
           "times": [
-            "13:15"
+            "11:00",
+            "18:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -7031,14 +6925,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "12:50",
-            "19:00"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-tuschinski",
           "times": [
@@ -7091,12 +6977,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhallen",
+          "theaterId": "pathe-tuschinski",
           "times": [
-            "13:30",
-            "21:15"
+            "10:10",
+            "13:00",
+            "21:10"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhallen",
@@ -7155,12 +7042,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "rialto-de-pijp",
+          "theaterId": "filmhallen",
           "times": [
-            "13:15",
-            "18:30"
+            "11:15",
+            "15:50",
+            "21:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "rialto-de-pijp",
@@ -7201,12 +7089,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "the-movies",
+          "theaterId": "rialto-de-pijp",
           "times": [
-            "13:45",
-            "18:50"
+            "11:45",
+            "19:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "the-movies",
@@ -7237,7 +7125,8 @@
           "theaterId": "the-movies",
           "times": [
             "13:45",
-            "20:45"
+            "19:00",
+            "21:15"
           ],
           "day": "2027-01-03"
         },
@@ -7258,6 +7147,15 @@
             "21:20"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "the-movies",
+          "times": [
+            "13:45",
+            "18:45",
+            "21:00"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -7302,12 +7200,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmtheater-hilversum",
+          "theaterId": "filmhuis-bussum",
           "times": [
-            "14:05",
-            "18:45"
+            "20:50"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -7356,6 +7253,14 @@
             "18:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "16:15",
+            "18:45"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -7382,20 +7287,6 @@
             "21:30"
           ],
           "day": "2027-01-04"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:10"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "11:00"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "the-movies",
@@ -7426,11 +7317,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhuis-bussum",
+          "theaterId": "the-movies",
           "times": [
-            "13:45"
+            "11:10"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -7440,11 +7331,25 @@
           "day": "2027-01-04"
         },
         {
+          "theaterId": "filmhuis-bussum",
+          "times": [
+            "13:10"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "filmtheater-hilversum",
           "times": [
             "16:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "21:15"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -7513,18 +7418,18 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "pathe-de-munt",
+          "theaterId": "pathe-tuschinski",
           "times": [
-            "19:30",
-            "21:45"
+            "13:15",
+            "20:50"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "pathe-de-munt",
           "times": [
             "20:25",
-            "22:00"
+            "21:55"
           ],
           "day": "2027-01-01"
         },
@@ -7561,13 +7466,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhallen",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "16:00",
-            "18:30",
-            "20:45"
+            "12:00",
+            "16:55"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhallen",
@@ -7625,11 +7529,14 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "eye",
+          "theaterId": "filmhallen",
           "times": [
-            "20:45"
+            "11:15",
+            "16:00",
+            "18:30",
+            "21:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "eye",
@@ -7641,24 +7548,9 @@
         {
           "theaterId": "rialto-de-pijp",
           "times": [
-            "21:30"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
             "11:45"
           ],
           "day": "2027-01-05"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "13:15",
-            "21:00"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "the-movies",
@@ -7708,11 +7600,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kriterion",
+          "theaterId": "the-movies",
           "times": [
-            "12:10"
+            "16:00",
+            "20:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kriterion",
@@ -7735,6 +7628,13 @@
             "21:20"
           ],
           "day": "2027-01-03"
+        },
+        {
+          "theaterId": "kriterion",
+          "times": [
+            "13:15"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -7755,13 +7655,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "18:30"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-tuschinski",
           "times": [
@@ -7799,12 +7692,13 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhallen",
+          "theaterId": "pathe-tuschinski",
           "times": [
-            "14:00",
-            "18:50"
+            "12:40",
+            "14:50",
+            "18:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhallen",
@@ -7856,6 +7750,15 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "filmhallen",
+          "times": [
+            "12:00",
+            "14:00",
+            "18:50"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "eye",
           "times": [
             "12:30"
@@ -7868,13 +7771,6 @@
             "18:45"
           ],
           "day": "2027-01-05"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "19:45"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "rialto-de-pijp",
@@ -7898,13 +7794,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "the-movies",
+          "theaterId": "rialto-de-pijp",
           "times": [
-            "11:15",
-            "16:45",
-            "21:15"
+            "17:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "the-movies",
@@ -7954,18 +7848,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "lab111",
+          "theaterId": "the-movies",
           "times": [
-            "10:00"
+            "11:15",
+            "19:00"
           ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "14:40"
-          ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kriterion",
@@ -7973,13 +7861,6 @@
             "14:30"
           ],
           "day": "2027-01-02"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "16:30"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -8001,6 +7882,13 @@
             "19:20"
           ],
           "day": "2027-01-03"
+        },
+        {
+          "theaterId": "filmhuis-bussum",
+          "times": [
+            "21:05"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -8029,6 +7917,13 @@
             "13:45"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "13:30"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -8049,13 +7944,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "21:25"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-tuschinski",
           "times": [
@@ -8128,16 +8016,6 @@
         {
           "theaterId": "pathe-tuschinski",
           "times": [
-            "10:10",
-            "13:15",
-            "16:20",
-            "21:30"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
             "11:30"
           ],
           "day": "2026-12-31"
@@ -8189,13 +8067,14 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhallen",
+          "theaterId": "pathe-tuschinski",
           "times": [
-            "11:00",
-            "15:50",
-            "18:40"
+            "10:20",
+            "12:50",
+            "16:00",
+            "18:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhallen",
@@ -8245,12 +8124,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "the-movies",
+          "theaterId": "filmhallen",
           "times": [
-            "13:10",
-            "18:40"
+            "13:30",
+            "18:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "the-movies",
@@ -8298,11 +8177,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "lab111",
+          "theaterId": "the-movies",
           "times": [
+            "16:15",
             "18:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "lab111",
@@ -8349,13 +8229,6 @@
         {
           "theaterId": "kriterion",
           "times": [
-            "21:20"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
             "17:10"
           ],
           "day": "2026-12-31"
@@ -8391,6 +8264,13 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "kriterion",
+          "times": [
+            "18:55"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "12:25"
@@ -8424,14 +8304,6 @@
             "20:55"
           ],
           "day": "2027-01-04"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:30",
-            "21:00"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -8480,6 +8352,14 @@
             "18:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "16:15",
+            "21:15"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -8506,13 +8386,6 @@
             "18:00"
           ],
           "day": "2027-01-02"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "16:00"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "filmhallen",
@@ -8557,6 +8430,13 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "filmhallen",
+          "times": [
+            "18:15"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "12:50"
@@ -8564,11 +8444,11 @@
           "day": "2027-01-03"
         },
         {
-          "theaterId": "filmtheater-hilversum",
+          "theaterId": "filmhuis-bussum",
           "times": [
-            "15:15"
+            "13:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -8597,6 +8477,13 @@
             "13:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "15:30"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -8617,13 +8504,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-tuschinski",
-          "times": [
-            "18:50"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-tuschinski",
           "times": [
@@ -8650,13 +8530,6 @@
           "times": [
             "19:20"
           ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "19:20"
-          ],
           "day": "2027-01-03"
         },
         {
@@ -8674,13 +8547,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhallen",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "16:00",
-            "18:30",
-            "21:15"
+            "11:10"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhallen",
@@ -8735,18 +8606,20 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "filmhallen",
+          "times": [
+            "16:00",
+            "18:30",
+            "21:15"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "11:30"
           ],
           "day": "2027-01-04"
-        },
-        {
-          "theaterId": "the-movies",
-          "times": [
-            "21:15"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "the-movies",
@@ -8784,6 +8657,13 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "the-movies",
+          "times": [
+            "16:15"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "kriterion",
           "times": [
             "18:40"
@@ -8812,18 +8692,18 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "kriterion",
+          "times": [
+            "12:50"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "21:15"
           ],
           "day": "2027-01-03"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "13:15"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -8952,13 +8832,6 @@
         {
           "theaterId": "kriterion",
           "times": [
-            "20:00"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "kriterion",
-          "times": [
             "15:00"
           ],
           "day": "2027-01-03"
@@ -8976,6 +8849,13 @@
             "19:45"
           ],
           "day": "2027-01-02"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "19:00"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -8996,13 +8876,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
-            "21:20"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "pathe-de-munt",
           "times": [
@@ -9048,13 +8921,6 @@
         {
           "theaterId": "pathe-de-munt",
           "times": [
-            "16:50"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
             "21:30"
           ],
           "day": "2027-01-04"
@@ -9088,13 +8954,6 @@
         {
           "theaterId": "pathe-de-munt",
           "times": [
-            "17:10"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "pathe-de-munt",
-          "times": [
             "14:00"
           ],
           "day": "2026-12-31"
@@ -9122,11 +8981,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhallen",
+          "theaterId": "pathe-de-munt",
           "times": [
-            "11:00"
+            "14:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhallen",
@@ -9169,6 +9028,13 @@
             "14:00"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmhallen",
+          "times": [
+            "14:00"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -9192,13 +9058,6 @@
         {
           "theaterId": "filmhallen",
           "times": [
-            "19:00"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
             "11:45"
           ],
           "day": "2026-12-31"
@@ -9239,11 +9098,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhuis-bussum",
+          "theaterId": "filmhallen",
           "times": [
-            "11:45"
+            "16:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -9260,13 +9119,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmtheater-hilversum",
+          "theaterId": "filmhuis-bussum",
           "times": [
-            "11:15",
-            "16:15",
-            "18:30"
+            "19:10"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -9315,6 +9172,40 @@
             "19:15"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "14:00",
+            "19:15"
+          ],
+          "day": "2027-01-06"
+        }
+      ]
+    },
+    {
+      "id": "de-eerste-zone",
+      "title": "De Eerste Zone",
+      "genres": [
+        "Feature"
+      ],
+      "ageRating": "12",
+      "isKids": false,
+      "language": "OV",
+      "duration": "",
+      "ratings": {
+        "imdb": 7.2,
+        "rt": null,
+        "metacritic": null,
+        "moviemeter": null
+      },
+      "showtimes": [
+        {
+          "theaterId": "filmhallen",
+          "times": [
+            "19:30"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -9335,14 +9226,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "13:30",
-            "21:00"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "filmhallen",
           "times": [
@@ -9398,12 +9281,14 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "eye",
+          "theaterId": "filmhallen",
           "times": [
+            "11:15",
             "14:00",
-            "18:30"
+            "16:15",
+            "18:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "eye",
@@ -9450,11 +9335,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "rialto-de-pijp",
+          "theaterId": "eye",
           "times": [
-            "16:30"
+            "14:15",
+            "18:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "rialto-de-pijp",
@@ -9492,11 +9378,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "the-movies",
+          "theaterId": "rialto-de-pijp",
           "times": [
-            "19:00"
+            "16:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "the-movies",
@@ -9546,11 +9432,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kriterion",
+          "theaterId": "the-movies",
           "times": [
-            "17:55"
+            "14:00",
+            "21:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kriterion",
@@ -9589,11 +9476,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhuis-bussum",
+          "theaterId": "kriterion",
           "times": [
-            "16:15"
+            "21:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -9631,11 +9518,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmtheater-hilversum",
+          "theaterId": "filmhuis-bussum",
           "times": [
-            "18:30"
+            "18:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -9678,6 +9565,13 @@
             "21:15"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "18:15"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -9701,23 +9595,9 @@
         {
           "theaterId": "filmhallen",
           "times": [
-            "16:15"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
             "14:45"
           ],
           "day": "2026-12-31"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "17:45"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "rialto-de-pijp",
@@ -9748,11 +9628,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kriterion",
+          "theaterId": "rialto-de-pijp",
           "times": [
-            "16:30"
+            "18:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kriterion",
@@ -9790,11 +9670,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhuis-bussum",
+          "theaterId": "kriterion",
           "times": [
-            "10:10"
+            "14:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -9820,13 +9700,6 @@
         {
           "theaterId": "filmtheater-hilversum",
           "times": [
-            "20:45"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
             "16:45"
           ],
           "day": "2027-01-01"
@@ -9837,32 +9710,6 @@
             "13:45"
           ],
           "day": "2027-01-04"
-        }
-      ]
-    },
-    {
-      "id": "ghost-dog-the-way-of-the-samurai",
-      "title": "Ghost Dog: The Way of the Samurai",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 7.5,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "21:15"
-          ],
-          "day": "2026-12-30"
         }
       ]
     },
@@ -9886,13 +9733,6 @@
         {
           "theaterId": "filmhallen",
           "times": [
-            "11:15"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
             "11:30"
           ],
           "day": "2026-12-31"
@@ -9926,6 +9766,13 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "filmhallen",
+          "times": [
+            "11:30"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "eye",
           "times": [
             "11:15"
@@ -9933,11 +9780,11 @@
           "day": "2026-12-31"
         },
         {
-          "theaterId": "the-movies",
+          "theaterId": "eye",
           "times": [
-            "11:15"
+            "10:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "the-movies",
@@ -9968,6 +9815,13 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "the-movies",
+          "times": [
+            "13:15"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "lab111",
           "times": [
             "10:00"
@@ -9989,37 +9843,25 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "lab111",
+          "times": [
+            "16:05"
+          ],
+          "day": "2027-01-06"
+        },
+        {
+          "theaterId": "filmhuis-bussum",
+          "times": [
+            "16:15"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "filmtheater-hilversum",
           "times": [
             "13:45"
           ],
           "day": "2027-01-02"
-        }
-      ]
-    },
-    {
-      "id": "les-amants-du-pont-neuf",
-      "title": "Les Amants Du Pont-Neuf",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 7.6,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "18:40"
-          ],
-          "day": "2026-12-30"
         }
       ]
     },
@@ -10040,14 +9882,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "15:30",
-            "20:45"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "filmhallen",
           "times": [
@@ -10096,6 +9930,14 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "filmhallen",
+          "times": [
+            "15:30",
+            "20:45"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "eye",
           "times": [
             "12:15"
@@ -10110,11 +9952,11 @@
           "day": "2027-01-03"
         },
         {
-          "theaterId": "rialto-de-pijp",
+          "theaterId": "eye",
           "times": [
-            "21:00"
+            "15:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "rialto-de-pijp",
@@ -10152,11 +9994,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "the-movies",
+          "theaterId": "rialto-de-pijp",
           "times": [
-            "16:00"
+            "20:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "the-movies",
@@ -10201,6 +10043,13 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "the-movies",
+          "times": [
+            "13:00"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "lab111",
           "times": [
             "13:45"
@@ -10229,11 +10078,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kriterion",
+          "theaterId": "lab111",
           "times": [
-            "13:10"
+            "13:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kriterion",
@@ -10250,11 +10099,11 @@
           "day": "2027-01-03"
         },
         {
-          "theaterId": "filmhuis-bussum",
+          "theaterId": "kriterion",
           "times": [
-            "20:55"
+            "15:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -10334,13 +10183,6 @@
         {
           "theaterId": "filmhallen",
           "times": [
-            "13:15"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
             "11:45"
           ],
           "day": "2026-12-31"
@@ -10381,11 +10223,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "eye",
+          "theaterId": "filmhallen",
           "times": [
-            "20:30"
+            "13:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "eye",
@@ -10430,11 +10272,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "rialto-de-pijp",
+          "theaterId": "eye",
           "times": [
-            "18:35"
+            "11:30",
+            "16:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "rialto-de-pijp",
@@ -10465,11 +10308,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "the-movies",
+          "theaterId": "rialto-de-pijp",
           "times": [
-            "16:15"
+            "16:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "the-movies",
@@ -10493,11 +10336,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "lab111",
+          "theaterId": "the-movies",
           "times": [
-            "16:10"
+            "11:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "lab111",
@@ -10535,11 +10378,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "kriterion",
+          "theaterId": "lab111",
           "times": [
-            "18:50"
+            "16:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "kriterion",
@@ -10570,11 +10413,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhuis-bussum",
+          "theaterId": "kriterion",
           "times": [
-            "18:35"
+            "16:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -10589,13 +10432,6 @@
             "20:40"
           ],
           "day": "2027-01-04"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "18:15"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -10631,6 +10467,13 @@
             "16:00"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "13:45"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -10654,13 +10497,6 @@
         {
           "theaterId": "filmhallen",
           "times": [
-            "13:45"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
             "21:00"
           ],
           "day": "2027-01-03"
@@ -10678,6 +10514,13 @@
             "21:00"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmhallen",
+          "times": [
+            "21:00"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -10727,14 +10570,6 @@
         {
           "theaterId": "filmhallen",
           "times": [
-            "11:00",
-            "18:30"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
             "11:45"
           ],
           "day": "2026-12-31"
@@ -10780,11 +10615,12 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmtheater-hilversum",
+          "theaterId": "filmhallen",
           "times": [
-            "12:00"
+            "13:15",
+            "18:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -10815,13 +10651,6 @@
         {
           "theaterId": "filmhallen",
           "times": [
-            "11:15"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
             "14:00"
           ],
           "day": "2027-01-04"
@@ -10832,6 +10661,13 @@
             "14:00"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmhallen",
+          "times": [
+            "14:00"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "eye",
@@ -10850,13 +10686,6 @@
         {
           "theaterId": "rialto-de-pijp",
           "times": [
-            "15:45"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
             "18:30"
           ],
           "day": "2027-01-03"
@@ -10869,11 +10698,18 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "rialto-de-pijp",
+          "times": [
+            "13:45"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "filmtheater-hilversum",
           "times": [
-            "13:00"
+            "16:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         }
       ]
     },
@@ -10894,13 +10730,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "filmhallen",
-          "times": [
-            "13:15"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "filmhallen",
           "times": [
@@ -10944,11 +10773,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "rialto-de-pijp",
+          "theaterId": "filmhallen",
           "times": [
-            "14:15"
+            "16:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "rialto-de-pijp",
@@ -10974,16 +10803,16 @@
         {
           "theaterId": "filmhuis-bussum",
           "times": [
-            "12:20"
+            "17:20"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-03"
         },
         {
           "theaterId": "filmhuis-bussum",
           "times": [
-            "17:20"
+            "17:15"
           ],
-          "day": "2027-01-03"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -11014,13 +10843,6 @@
         {
           "theaterId": "filmhallen",
           "times": [
-            "16:15"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "filmhallen",
-          "times": [
             "14:30"
           ],
           "day": "2026-12-31"
@@ -11061,11 +10883,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "eye",
+          "theaterId": "filmhallen",
           "times": [
-            "18:30"
+            "16:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "eye",
@@ -11096,11 +10918,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "rialto-de-pijp",
+          "theaterId": "eye",
           "times": [
-            "12:15"
+            "21:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "rialto-de-pijp",
@@ -11124,11 +10946,11 @@
           "day": "2027-01-05"
         },
         {
-          "theaterId": "filmhuis-bussum",
+          "theaterId": "rialto-de-pijp",
           "times": [
-            "18:25"
+            "12:30"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -11192,6 +11014,13 @@
             "19:00"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "13:30"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -11249,6 +11078,14 @@
             "19:00"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmhallen",
+          "times": [
+            "11:30",
+            "19:00"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -11269,13 +11106,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "eye",
-          "times": [
-            "10:30"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "eye",
           "times": [
@@ -11307,32 +11137,6 @@
       ]
     },
     {
-      "id": "b-se-spiele-rimini-sparta",
-      "title": "Böse Spiele Rimini Sparta",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 7.3,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:30"
-          ],
-          "day": "2026-12-30"
-        }
-      ]
-    },
-    {
       "id": "de-kerst-van-ernest-c-lestine",
       "title": "De Kerst van Ernest & Célestine",
       "genres": [
@@ -11349,13 +11153,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "eye",
-          "times": [
-            "12:30"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "eye",
           "times": [
@@ -11376,13 +11173,6 @@
             "11:15"
           ],
           "day": "2027-01-02"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "11:30"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "rialto-de-pijp",
@@ -11430,6 +11220,13 @@
             "13:30"
           ],
           "day": "2027-01-04"
+        },
+        {
+          "theaterId": "eye",
+          "times": [
+            "12:15"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -11453,13 +11250,6 @@
         {
           "theaterId": "eye",
           "times": [
-            "16:00"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
             "16:15"
           ],
           "day": "2027-01-01"
@@ -11472,6 +11262,13 @@
           "day": "2027-01-02"
         },
         {
+          "theaterId": "eye",
+          "times": [
+            "13:15"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "rialto-de-pijp",
           "times": [
             "13:45"
@@ -11481,16 +11278,16 @@
         {
           "theaterId": "lab111",
           "times": [
-            "11:45"
+            "14:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-01"
         },
         {
           "theaterId": "lab111",
           "times": [
-            "14:15"
+            "18:40"
           ],
-          "day": "2027-01-01"
+          "day": "2027-01-06"
         }
       ]
     },
@@ -11514,13 +11311,6 @@
         {
           "theaterId": "eye",
           "times": [
-            "19:15"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
             "14:30"
           ],
           "day": "2027-01-04"
@@ -11533,11 +11323,44 @@
           "day": "2027-01-03"
         },
         {
+          "theaterId": "kriterion",
+          "times": [
+            "15:40"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "11:00"
           ],
           "day": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "hen",
+      "title": "Hen",
+      "genres": [
+        "Feature"
+      ],
+      "ageRating": "12",
+      "isKids": false,
+      "language": "OV",
+      "duration": "",
+      "ratings": {
+        "imdb": 6.9,
+        "rt": null,
+        "metacritic": null,
+        "moviemeter": null
+      },
+      "showtimes": [
+        {
+          "theaterId": "eye",
+          "times": [
+            "11:00"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -11587,13 +11410,6 @@
         {
           "theaterId": "eye",
           "times": [
-            "10:15"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
             "18:45"
           ],
           "day": "2027-01-01"
@@ -11634,13 +11450,6 @@
         {
           "theaterId": "eye",
           "times": [
-            "12:15"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
             "16:00"
           ],
           "day": "2027-01-02"
@@ -11665,6 +11474,13 @@
             "17:45"
           ],
           "day": "2027-01-04"
+        },
+        {
+          "theaterId": "rialto-de-pijp",
+          "times": [
+            "14:00"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "lab111",
@@ -11700,12 +11516,19 @@
             "16:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "lab111",
+          "times": [
+            "21:00"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
     {
-      "id": "leviathan",
-      "title": "Leviathan",
+      "id": "killer-of-sheep",
+      "title": "Killer of Sheep",
       "genres": [
         "Feature"
       ],
@@ -11714,7 +11537,7 @@
       "language": "OV",
       "duration": "",
       "ratings": {
-        "imdb": 7.6,
+        "imdb": 7.2,
         "rt": null,
         "metacritic": null,
         "moviemeter": null
@@ -11723,9 +11546,9 @@
         {
           "theaterId": "eye",
           "times": [
-            "10:45"
+            "17:15"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         }
       ]
     },
@@ -11746,13 +11569,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "eye",
-          "times": [
-            "14:15"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "eye",
           "times": [
@@ -11780,13 +11596,6 @@
             "15:15"
           ],
           "day": "2027-01-03"
-        },
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "14:20"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -11919,6 +11728,13 @@
             "11:30"
           ],
           "day": "2027-01-04"
+        },
+        {
+          "theaterId": "rialto-de-pijp",
+          "times": [
+            "12:00"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -11942,13 +11758,6 @@
         {
           "theaterId": "eye",
           "times": [
-            "15:00"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "eye",
-          "times": [
             "10:15"
           ],
           "day": "2027-01-03"
@@ -11959,6 +11768,13 @@
             "20:45"
           ],
           "day": "2027-01-04"
+        },
+        {
+          "theaterId": "eye",
+          "times": [
+            "15:15"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "lab111",
@@ -12074,6 +11890,13 @@
           "day": "2027-01-04"
         },
         {
+          "theaterId": "eye",
+          "times": [
+            "19:15"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "lab111",
           "times": [
             "14:20"
@@ -12107,6 +11930,13 @@
             "16:20"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "lab111",
+          "times": [
+            "20:30"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -12204,6 +12034,13 @@
             "21:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "lab111",
+          "times": [
+            "18:30"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -12345,6 +12182,13 @@
           "day": "2027-01-04"
         },
         {
+          "theaterId": "eye",
+          "times": [
+            "21:00"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "lab111",
           "times": [
             "18:45"
@@ -12378,32 +12222,13 @@
             "14:20"
           ],
           "day": "2027-01-05"
-        }
-      ]
-    },
-    {
-      "id": "the-silence-tystnaden",
-      "title": "The Silence (Tystnaden)",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 7.7,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
+        },
         {
-          "theaterId": "eye",
+          "theaterId": "lab111",
           "times": [
-            "17:00"
+            "14:05"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         }
       ]
     },
@@ -12472,6 +12297,13 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "eye",
+          "times": [
+            "13:00"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "lab111",
           "times": [
             "17:35"
@@ -12507,6 +12339,14 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "lab111",
+          "times": [
+            "10:00",
+            "18:50"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "kriterion",
           "times": [
             "14:10"
@@ -12540,6 +12380,13 @@
             "16:30"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "kriterion",
+          "times": [
+            "12:30"
+          ],
+          "day": "2027-01-06"
         },
         {
           "theaterId": "filmhuis-bussum",
@@ -12629,46 +12476,6 @@
       ]
     },
     {
-      "id": "la-bola-negra",
-      "title": "La Bola Negra",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 8.0,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "20:45"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "19:15"
-          ],
-          "day": "2027-01-01"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "19:00"
-          ],
-          "day": "2026-12-30"
-        }
-      ]
-    },
-    {
       "id": "la-vie-d-une-femme",
       "title": "La vie d'une femme",
       "genres": [
@@ -12685,13 +12492,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "rialto-de-pijp",
-          "times": [
-            "13:30"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "rialto-de-pijp",
           "times": [
@@ -12721,6 +12521,13 @@
           "day": "2027-01-05"
         },
         {
+          "theaterId": "rialto-de-pijp",
+          "times": [
+            "18:30"
+          ],
+          "day": "2027-01-06"
+        },
+        {
           "theaterId": "filmhuis-bussum",
           "times": [
             "12:40"
@@ -12740,13 +12547,6 @@
             "18:40"
           ],
           "day": "2027-01-04"
-        },
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "15:45"
-          ],
-          "day": "2026-12-30"
         },
         {
           "theaterId": "filmtheater-hilversum",
@@ -12789,6 +12589,13 @@
             "13:45"
           ],
           "day": "2027-01-05"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "21:00"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -12871,8 +12678,8 @@
       ]
     },
     {
-      "id": "monster",
-      "title": "Monster",
+      "id": "daisies",
+      "title": "Daisies",
       "genres": [
         "Feature"
       ],
@@ -12881,7 +12688,7 @@
       "language": "OV",
       "duration": "",
       "ratings": {
-        "imdb": 7.8,
+        "imdb": 7.2,
         "rt": null,
         "metacritic": null,
         "moviemeter": null
@@ -12890,9 +12697,9 @@
         {
           "theaterId": "the-movies",
           "times": [
-            "21:00"
+            "19:00"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         }
       ]
     },
@@ -12913,13 +12720,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "15:35"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -13044,6 +12844,13 @@
             "21:20"
           ],
           "day": "2027-01-03"
+        },
+        {
+          "theaterId": "lab111",
+          "times": [
+            "16:10"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -13077,6 +12884,13 @@
             "14:05"
           ],
           "day": "2027-01-04"
+        },
+        {
+          "theaterId": "lab111",
+          "times": [
+            "11:50"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -13192,32 +13006,6 @@
       ]
     },
     {
-      "id": "love-actually",
-      "title": "Love Actually",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 7.5,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "18:10"
-          ],
-          "day": "2026-12-30"
-        }
-      ]
-    },
-    {
       "id": "marie-antoinette",
       "title": "Marie Antoinette",
       "genres": [
@@ -13237,13 +13025,6 @@
         {
           "theaterId": "lab111",
           "times": [
-            "13:05"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
             "10:30"
           ],
           "day": "2026-12-31"
@@ -13254,32 +13035,13 @@
             "13:20"
           ],
           "day": "2027-01-04"
-        }
-      ]
-    },
-    {
-      "id": "nosferatu",
-      "title": "Nosferatu",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 7.1,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
+        },
         {
           "theaterId": "lab111",
           "times": [
-            "19:00"
+            "13:25"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         }
       ]
     },
@@ -13350,6 +13112,32 @@
       ]
     },
     {
+      "id": "the-howling",
+      "title": "The Howling",
+      "genres": [
+        "Feature"
+      ],
+      "ageRating": "12",
+      "isKids": false,
+      "language": "OV",
+      "duration": "",
+      "ratings": {
+        "imdb": 6.5,
+        "rt": null,
+        "metacritic": null,
+        "moviemeter": null
+      },
+      "showtimes": [
+        {
+          "theaterId": "lab111",
+          "times": [
+            "21:15"
+          ],
+          "day": "2027-01-06"
+        }
+      ]
+    },
+    {
       "id": "the-italian-job",
       "title": "The Italian Job",
       "genres": [
@@ -13366,13 +13154,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "14:05"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -13397,58 +13178,6 @@
       ]
     },
     {
-      "id": "the-lighthouse",
-      "title": "The Lighthouse",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 7.3,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "21:40"
-          ],
-          "day": "2026-12-30"
-        }
-      ]
-    },
-    {
-      "id": "the-northman",
-      "title": "The Northman",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 7.0,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "16:20"
-          ],
-          "day": "2026-12-30"
-        }
-      ]
-    },
-    {
       "id": "the-tree-of-life",
       "title": "The Tree of Life",
       "genres": [
@@ -13468,9 +13197,9 @@
         {
           "theaterId": "lab111",
           "times": [
-            "10:20"
+            "10:45"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         }
       ]
     },
@@ -13527,14 +13256,6 @@
         {
           "theaterId": "lab111",
           "times": [
-            "16:35",
-            "21:30"
-          ],
-          "day": "2026-12-30"
-        },
-        {
-          "theaterId": "lab111",
-          "times": [
             "15:00"
           ],
           "day": "2026-12-31"
@@ -13585,6 +13306,13 @@
             "13:05"
           ],
           "day": "2027-01-02"
+        },
+        {
+          "theaterId": "lab111",
+          "times": [
+            "13:40"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -13605,14 +13333,6 @@
         "moviemeter": null
       },
       "showtimes": [
-        {
-          "theaterId": "lab111",
-          "times": [
-            "10:15",
-            "13:15"
-          ],
-          "day": "2026-12-30"
-        },
         {
           "theaterId": "lab111",
           "times": [
@@ -13647,32 +13367,13 @@
             "10:50"
           ],
           "day": "2027-01-05"
-        }
-      ]
-    },
-    {
-      "id": "de-verloedering-van-de-swieps",
-      "title": "De verloedering van de Swieps",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": null,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
+        },
         {
-          "theaterId": "kriterion",
+          "theaterId": "lab111",
           "times": [
-            "12:30"
+            "10:20"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         }
       ]
     },
@@ -13699,32 +13400,6 @@
             "21:00"
           ],
           "day": "2027-01-04"
-        }
-      ]
-    },
-    {
-      "id": "supermarket-woman",
-      "title": "Supermarket Woman",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": null,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
-        {
-          "theaterId": "kriterion",
-          "times": [
-            "18:30"
-          ],
-          "day": "2026-12-30"
         }
       ]
     },
@@ -13765,7 +13440,7 @@
       "language": "OV",
       "duration": "",
       "ratings": {
-        "imdb": 8.7,
+        "imdb": 8.8,
         "rt": null,
         "metacritic": null,
         "moviemeter": null
@@ -13798,6 +13473,13 @@
             "16:15"
           ],
           "day": "2027-01-02"
+        },
+        {
+          "theaterId": "filmtheater-hilversum",
+          "times": [
+            "18:45"
+          ],
+          "day": "2027-01-06"
         }
       ]
     },
@@ -13842,58 +13524,6 @@
       ]
     },
     {
-      "id": "vier-feest-met-dikkie-dik-en-de-verdwenen-knuffel",
-      "title": "Vier feest met Dikkie Dik en de verdwenen knuffel",
-      "genres": [
-        "Family / Kids"
-      ],
-      "ageRating": "AL",
-      "isKids": true,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 7.2,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
-        {
-          "theaterId": "filmhuis-bussum",
-          "times": [
-            "10:00"
-          ],
-          "day": "2026-12-30"
-        }
-      ]
-    },
-    {
-      "id": "backbeat",
-      "title": "Backbeat",
-      "genres": [
-        "Feature"
-      ],
-      "ageRating": "12",
-      "isKids": false,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 6.7,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
-        {
-          "theaterId": "filmtheater-hilversum",
-          "times": [
-            "20:45"
-          ],
-          "day": "2026-12-30"
-        }
-      ]
-    },
-    {
       "id": "george-michael-the-faith-tour",
       "title": "George Michael: The Faith Tour",
       "genres": [
@@ -13916,32 +13546,13 @@
             "16:15"
           ],
           "day": "2027-01-02"
-        }
-      ]
-    },
-    {
-      "id": "missie-muizenjacht",
-      "title": "Missie Muizenjacht",
-      "genres": [
-        "Family / Kids"
-      ],
-      "ageRating": "AL",
-      "isKids": true,
-      "language": "OV",
-      "duration": "",
-      "ratings": {
-        "imdb": 6.0,
-        "rt": null,
-        "metacritic": null,
-        "moviemeter": null
-      },
-      "showtimes": [
+        },
         {
           "theaterId": "filmtheater-hilversum",
           "times": [
-            "10:45"
+            "16:40"
           ],
-          "day": "2026-12-30"
+          "day": "2027-01-06"
         }
       ]
     },
